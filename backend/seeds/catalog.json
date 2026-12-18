@@ -1,0 +1,348 @@
+{
+  "products": [
+    {
+      "source_key": "maple-oat-crunch",
+      "name": "Maple Oat Crunch",
+      "brand": "Field & Spoon",
+      "variant": "Maple • 350 g",
+      "category": "cereals",
+      "label": {
+        "name": "Maple Oat Crunch",
+        "category": "cereals",
+        "ingredients_text": "Whole grain oats, wheat flakes, cane sugar, maple syrup, sunflower oil, salt.",
+        "allergens_text": "Contains oats and wheat.",
+        "nutrition": [
+          {
+            "basis": "per_100_g",
+            "values": {
+              "energy": 385,
+              "protein": 8,
+              "carbohydrate": 71,
+              "total_sugars": 21,
+              "added_sugars": 16,
+              "total_fat": 7,
+              "saturated_fat": 3,
+              "trans_fat": 0,
+              "fibre": 5,
+              "sodium": 280
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "plain-rolled-oats",
+      "name": "Plain Rolled Oats",
+      "brand": "Mill House",
+      "variant": "Original • 500 g",
+      "category": "cereals",
+      "label": {
+        "name": "Plain Rolled Oats",
+        "category": "cereals",
+        "ingredients_text": "Whole grain rolled oats.",
+        "allergens_text": "Contains oats. May contain wheat.",
+        "nutrition": [
+          {
+            "basis": "per_100_g",
+            "values": {
+              "energy": 375,
+              "protein": 13,
+              "carbohydrate": 62,
+              "total_sugars": 1,
+              "added_sugars": 0,
+              "total_fat": 7,
+              "saturated_fat": 1.2,
+              "trans_fat": 0,
+              "fibre": 10,
+              "sodium": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "cocoa-flakes",
+      "name": "Cocoa Breakfast Flakes",
+      "brand": "Morning Grove",
+      "variant": "Cocoa • 300 g",
+      "category": "cereals",
+      "label": {
+        "name": "Cocoa Breakfast Flakes",
+        "category": "cereals",
+        "ingredients_text": "Corn, sugar, cocoa, coconut oil, salt.",
+        "allergens_text": "May contain milk and wheat.",
+        "nutrition": [
+          {
+            "basis": "per_100_g",
+            "values": {
+              "energy": 395,
+              "protein": 7,
+              "carbohydrate": 75,
+              "total_sugars": 28,
+              "added_sugars": 24,
+              "total_fat": 6,
+              "saturated_fat": 5,
+              "trans_fat": 0,
+              "fibre": 4,
+              "sodium": 510
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "butter-biscuits",
+      "name": "Golden Butter Biscuits",
+      "brand": "Biscuit Bench",
+      "variant": "Butter • 180 g",
+      "category": "biscuits",
+      "label": {
+        "name": "Golden Butter Biscuits",
+        "category": "biscuits",
+        "ingredients_text": "Wheat flour, butter, sugar, milk powder, raising agents, salt.",
+        "allergens_text": "Contains wheat and milk.",
+        "nutrition": [
+          {
+            "basis": "per_100_g",
+            "values": {
+              "energy": 480,
+              "protein": 6,
+              "carbohydrate": 67,
+              "total_sugars": 22,
+              "added_sugars": 20,
+              "total_fat": 20,
+              "saturated_fat": 11,
+              "trans_fat": 0,
+              "fibre": 2,
+              "sodium": 370
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "oat-cookies",
+      "name": "Oat & Date Cookies",
+      "brand": "Biscuit Bench",
+      "variant": "Oat & date • 150 g",
+      "category": "biscuits",
+      "label": {
+        "name": "Oat & Date Cookies",
+        "category": "biscuits",
+        "ingredients_text": "Oat flour, date pieces, wheat flour, sunflower oil, sugar, salt.",
+        "allergens_text": "Contains oats and wheat.",
+        "nutrition": [
+          {
+            "basis": "per_100_g",
+            "values": {
+              "energy": 435,
+              "protein": 8,
+              "carbohydrate": 62,
+              "total_sugars": 10,
+              "added_sugars": 3,
+              "total_fat": 16,
+              "saturated_fat": 3,
+              "trans_fat": 0,
+              "fibre": 6,
+              "sodium": 115
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "sea-salt-crisps",
+      "name": "Sea Salt Potato Crisps",
+      "brand": "Crisp Co.",
+      "variant": "Sea salt • 55 g",
+      "category": "snacks",
+      "label": {
+        "name": "Sea Salt Potato Crisps",
+        "category": "snacks",
+        "ingredients_text": "Potatoes, sunflower oil, sea salt.",
+        "allergens_text": "May contain milk.",
+        "nutrition": [
+          {
+            "basis": "per_100_g",
+            "values": {
+              "energy": 530,
+              "protein": 6,
+              "carbohydrate": 52,
+              "total_sugars": 1.5,
+              "added_sugars": 0,
+              "total_fat": 34,
+              "saturated_fat": 8,
+              "trans_fat": 0,
+              "fibre": 4,
+              "sodium": 670
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "roasted-chickpeas",
+      "name": "Roasted Chickpeas",
+      "brand": "Pantry Project",
+      "variant": "Lightly salted • 100 g",
+      "category": "snacks",
+      "label": {
+        "name": "Roasted Chickpeas",
+        "category": "snacks",
+        "ingredients_text": "Chickpeas, sunflower oil, salt.",
+        "allergens_text": "May contain peanuts.",
+        "nutrition": [
+          {
+            "basis": "per_100_g",
+            "values": {
+              "energy": 370,
+              "protein": 17,
+              "carbohydrate": 53,
+              "total_sugars": 3,
+              "added_sugars": 0,
+              "total_fat": 9,
+              "saturated_fat": 1.2,
+              "trans_fat": 0,
+              "fibre": 12,
+              "sodium": 105
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "lemon-fizz",
+      "name": "Lemon Fizz",
+      "brand": "Citrus Club",
+      "variant": "Lemon • 300 mL",
+      "category": "beverages",
+      "label": {
+        "name": "Lemon Fizz",
+        "category": "beverages",
+        "ingredients_text": "Carbonated water, sugar, lemon juice, acidity regulator.",
+        "allergens_text": null,
+        "nutrition": [
+          {
+            "basis": "per_100_ml",
+            "values": {
+              "energy": 44,
+              "protein": 0,
+              "carbohydrate": 11,
+              "total_sugars": 10.8,
+              "added_sugars": 10.8,
+              "total_fat": 0,
+              "saturated_fat": 0,
+              "trans_fat": 0,
+              "fibre": 0,
+              "sodium": 12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "source_key": "sparkling-lime",
+      "name": "Sparkling Lime Water",
+      "brand": "Citrus Club",
+      "variant": "Lime • 330 mL",
+      "category": "beverages",
+      "label": {
+        "name": "Sparkling Lime Water",
+        "category": "beverages",
+        "ingredients_text": "Carbonated water, lime juice.",
+        "allergens_text": null,
+        "nutrition": [
+          {
+            "basis": "per_100_ml",
+            "values": {
+              "energy": 2,
+              "protein": 0,
+              "carbohydrate": 0.3,
+              "total_sugars": 0.3,
+              "added_sugars": 0,
+              "total_fat": 0,
+              "saturated_fat": 0,
+              "trans_fat": 0,
+              "fibre": 0,
+              "sodium": 8
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "recipes": [
+    {
+      "slug": "apple-cinnamon-oats",
+      "category": "cereals",
+      "title": "Apple cinnamon oats",
+      "minutes": 12,
+      "ingredients": [
+        "½ cup rolled oats",
+        "1 cup water or milk",
+        "1 small apple, diced",
+        "A pinch of cinnamon"
+      ],
+      "steps": [
+        "Simmer the oats and liquid for 5–7 minutes.",
+        "Stir in the apple and cinnamon. Cook until the apple softens."
+      ],
+      "allergens": [
+        "Oats",
+        "Milk if used"
+      ]
+    },
+    {
+      "slug": "banana-oat-bites",
+      "category": "biscuits",
+      "title": "Banana oat bites",
+      "minutes": 22,
+      "ingredients": [
+        "1 ripe banana",
+        "¾ cup rolled oats",
+        "½ tsp cinnamon"
+      ],
+      "steps": [
+        "Heat the oven to 180°C. Mash the banana and mix with the oats and cinnamon.",
+        "Spoon small rounds onto a lined tray and bake for 15 minutes."
+      ],
+      "allergens": [
+        "Oats"
+      ]
+    },
+    {
+      "slug": "paprika-chickpeas",
+      "category": "snacks",
+      "title": "Paprika roasted chickpeas",
+      "minutes": 30,
+      "ingredients": [
+        "1 cup cooked chickpeas",
+        "1 tsp oil",
+        "½ tsp paprika"
+      ],
+      "steps": [
+        "Pat the chickpeas dry and toss with oil and paprika.",
+        "Roast at 200°C for 20–25 minutes, shaking the tray once."
+      ],
+      "allergens": [
+        "Chickpeas"
+      ]
+    },
+    {
+      "slug": "mint-lime-sparkler",
+      "category": "beverages",
+      "title": "Mint and lime sparkler",
+      "minutes": 5,
+      "ingredients": [
+        "1 glass sparkling water",
+        "½ lime",
+        "4 mint leaves"
+      ],
+      "steps": [
+        "Lightly crush the mint in a glass and add lime juice.",
+        "Top with sparkling water and stir."
+      ],
+      "allergens": []
+    }
+  ]
+}

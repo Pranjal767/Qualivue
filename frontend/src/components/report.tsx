@@ -1,0 +1,139 @@
+import { lazy, Suspense, useState } from 'react'
+import { ArrowUpRight, BookOpen, Clock3, Leaf, ShieldCheck } from 'lucide-react'
+import { basisNames, nutrients, type Assessment, type ClaimInput, type Panel } from '@/lib/api'
+import { Card } from '@/components/ui/primitives'
+import { ProductCard } from '@/components/catalog'
+import { EvidenceStandards } from '@/components/evidence-standards'
+import { ClaimChecker } from '@/components/claim-checker'
+import { Stars } from '@/components/stars'
+
+const NutritionChart = lazy(() => import('./nutrition-chart'))
+
+const number = new Intl.NumberFormat('en', { maximumFractionDigits: 3 })
+const sourceNames = {
+  demo: 'Fictional QualiVue demo label',
+  open_food_facts: 'Open Food Facts',
+  manual_label: 'Manually entered label',
+  confirmed_ocr: 'Reviewed label extraction',
+}
+
+function Nutrition({ panels }: { panels: Panel[] }) {
+  const [selected, setSelected] = useState(panels[0]?.basis)
+  const panel = panels.find(item => item.basis === selected) ?? panels[0]
+  if (!panel) return <p className="text-muted-foreground">Nutrition values are unavailable.</p>
+
+  const chart = nutrients.flatMap(([key, label, unit]) => {
+    const value = panel.values[key]
+    return unit === 'g' && ['protein', 'total_sugars', 'total_fat', 'fibre'].includes(key) && value != null
+      ? [{ nutrient: label, grams: value }] : []
+  })
+  return <>
+    <div className="my-4 flex flex-wrap items-center gap-2">
+      {panels.map(item => <button className={'basis-tab ' + (panel.basis === item.basis ? 'selected' : '')}
+        aria-pressed={panel.basis === item.basis} key={item.basis} onClick={() => setSelected(item.basis)}>
+        {basisNames[item.basis]}
+      </button>)}
+      {panel.serving_size && <span className="text-sm text-muted-foreground">{number.format(panel.serving_size.value)} {panel.serving_size.unit}</span>}
+    </div>
+    <div className="grid gap-5 xl:grid-cols-2">
+      <table className="nutrition-table w-full">
+        <caption className="sr-only">{basisNames[panel.basis]} nutrition values</caption>
+        <thead><tr><th scope="col">Nutrient</th><th scope="col">Amount</th></tr></thead>
+        <tbody>{nutrients.map(([key, label, unit]) => {
+          const value = panel.values[key]
+          return <tr key={key}><th scope="row">{label}</th><td>{value == null ? 'Unavailable' : number.format(value) + ' ' + unit}</td></tr>
+        })}</tbody>
+      </table>
+      {chart.length > 1 && <div className="rounded-xl bg-muted p-3" aria-hidden="true">
+        <div className="mb-3 text-sm font-semibold">Nutrient amounts in grams</div>
+        <Suspense fallback={<div className="h-[210px]" />}><NutritionChart data={chart} /></Suspense>
+      </div>}
+    </div>
+  </>
+}
+
+export function Report({ assessment, claimInput }: { assessment: Assessment; claimInput: ClaimInput }) {
+  const { rating, child_guidance: child, ingredients, references } = assessment
+  const sourceLinks = (ids: string[]) => ids.map(id => {
+    const reference = references.find(item => item.id === id)
+    return reference && <a key={id} className="text-link secondary text-xs" href={reference.url}>{reference.title}<ArrowUpRight size={12} aria-hidden="true" /></a>
+  })
+
+  const labelSource = assessment.provenance[0]
+  return <div className="report space-y-6">
+    <ClaimChecker input={claimInput} source={labelSource ? sourceNames[labelSource.source] : 'Available label'}
+      sourceUrl={labelSource?.source_url} />
+    <EvidenceStandards comparisons={assessment.standards ?? []} />
+    <div className="grid gap-4 lg:grid-cols-2">
+      <Card className="report-card">
+        <h2>QualiVue rating</h2>
+        {rating.stars != null
+          ? <div className="my-3 flex flex-wrap items-center gap-3"><Stars rating={rating.stars} /><span className="font-bold">{rating.stars} out of 5 stars</span></div>
+          : <p className="my-3 font-semibold text-caution">Insufficient data for a rating</p>}
+        {assessment.missing_fields.length > 0 && <p className="mb-3 text-sm text-muted-foreground">
+          Missing {assessment.missing_fields.map(field => field.replaceAll('_', ' ')).join(', ')}.
+        </p>}
+        {rating.reasons.length > 0 && <ul className="list-disc space-y-1 pl-5 text-sm text-muted-foreground">
+          {rating.reasons.map(reason => <li key={reason.code}>{reason.message}</li>)}
+        </ul>}
+        <p className="mt-3 text-xs text-muted-foreground">QualiVue comparison rubric {rating.rubric_version} · based on declared nutrients</p>
+      </Card>
+      <Card className="report-card">
+        <h2 className="flex items-center gap-2"><ShieldCheck size={21} className="text-primary" aria-hidden="true" />For children</h2>
+        <p className={'my-3 font-bold ' + (child.status === 'limit_frequency' ? 'text-caution' : 'text-primary')}>
+          {child.status === 'limit_frequency' ? 'Occasional option' : child.status === 'general_guidance' ? 'General guidance' : 'Insufficient information'}
+        </p>
+        <p>{child.summary}</p>
+        {child.scope && <p className="mt-2 text-sm text-muted-foreground">{child.scope}</p>}
+        {child.reasons.map(reason => <p key={reason.code} className="mt-3 text-sm text-muted-foreground">{reason.message} {sourceLinks(reason.reference_ids)}</p>)}
+      </Card>
+    </div>
+
+    <Card className="report-card"><h2>Nutrition facts</h2><Nutrition panels={assessment.nutrition} /></Card>
+
+    <Card className="report-card">
+      <h2>Ingredients and allergens</h2>
+      <p className="my-3 whitespace-pre-wrap text-muted-foreground">{ingredients.text || 'Ingredient declaration unavailable.'}</p>
+      <p className="notice"><strong>Allergen declaration</strong><span>{ingredients.allergens_text || 'Unavailable. Check the package for allergens.'}</span></p>
+      {ingredients.findings.length > 0 && <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+        {ingredients.findings.map(finding => <li className="rounded-xl bg-muted p-4" key={finding.code}>
+          <h3 className="font-bold">{finding.label}</h3>
+          <p className="mt-1 text-sm">{finding.explanation}</p>
+          {sourceLinks(finding.reference_ids)}
+        </li>)}
+      </ul>}
+    </Card>
+
+    {assessment.alternatives.length > 0 && <section>
+      <h2 className="mb-1 text-2xl font-bold">Product alternatives</h2>
+      <p className="mb-4 text-sm text-muted-foreground">{assessment.alternatives[0].comparison_reason}</p>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{assessment.alternatives.map(item => (
+        <ProductCard key={item.product.id} product={item.product} stars={item.stars} />
+      ))}</div>
+    </section>}
+
+    {assessment.recipes.length > 0 && <section>
+      <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold"><Leaf size={22} className="text-primary" aria-hidden="true" />Make it at home</h2>
+      {assessment.recipes.map(recipe => <details key={recipe.slug} className="recipe">
+        <summary><span>{recipe.title}</span><span className="inline-flex items-center gap-1 text-sm text-muted-foreground"><Clock3 size={15} aria-hidden="true" />{recipe.minutes} min</span></summary>
+        <div className="grid gap-4 p-5 sm:grid-cols-2">
+          <div><h3 className="font-bold">Ingredients</h3><ul className="mt-2 list-disc space-y-1 pl-5">{recipe.ingredients.map(item => <li key={item}>{item}</li>)}</ul></div>
+          <div><h3 className="font-bold">Method</h3><ol className="mt-2 list-decimal space-y-1 pl-5">{recipe.steps.map(item => <li key={item}>{item}</li>)}</ol></div>
+          {recipe.allergens.length > 0 && <p className="text-sm text-muted-foreground">Allergens to check: {recipe.allergens.join(', ')}.</p>}
+        </div>
+      </details>)}
+    </section>}
+
+    <Card className="report-card">
+      <h2 className="flex items-center gap-2"><BookOpen size={21} className="text-primary" aria-hidden="true" />Data and references</h2>
+      <ul className="mt-3 space-y-2 text-sm">
+        {assessment.provenance.map(source => <li key={source.source}>
+          {source.source_url ? <a className="text-link" href={source.source_url}>{sourceNames[source.source]}<ArrowUpRight size={14} aria-hidden="true" /></a> : sourceNames[source.source]}
+        </li>)}
+        {references.map(reference => <li key={reference.id}>
+          {sourceLinks([reference.id])}<p className="text-muted-foreground">{reference.locator}</p>
+        </li>)}
+      </ul>
+    </Card>
+  </div>
+}
