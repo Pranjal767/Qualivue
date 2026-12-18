@@ -1,0 +1,33 @@
+[
+  {
+    "id":"MO-E001",
+    "evidence_type":"government_standard",
+    "subject":{"product":"Mustard oil","category":"edible_oils"},
+    "source_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "source_revision_id":"MO-S001",
+    "finding":"FSSAI edible-oil regulations are applicable, but the exact mustard-oil clause and limits require direct verification.",
+    "interpretation":"No numerical limit is claimed."
+  },
+  {
+    "id":"MO-E002",
+    "evidence_type":"independent_laboratory_report",
+    "subject":{"product":"Mustard oil","category":"edible_oils"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No original brand/batch-specific laboratory report was located.",
+    "interpretation":"No measured result is claimed."
+  },
+  {
+    "id":"MO-E003",
+    "evidence_type":"official_enforcement",
+    "subject":{"product":"Mustard oil","category":"edible_oils"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No current brand/batch-specific enforcement or recall record was located.",
+    "interpretation":"No enforcement finding is claimed."
+  }
+]

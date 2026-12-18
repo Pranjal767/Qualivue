@@ -1,0 +1,15 @@
+[
+  {
+    "id":"MO-S001",
+    "source_type":"government_standard",
+    "organization":"Food Safety and Standards Authority of India",
+    "title":"Food Safety and Standards Regulations - Fats and Oils",
+    "url":"https://www.fssai.gov.in/food-law/regulations/compendium/food-products-standards",
+    "effective_date":null,
+    "retrieved_at":"2026-12-19",
+    "source_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "notes":"Official compendium directory located; direct mustard-oil PDF/clause pending verification."
+  }
+]

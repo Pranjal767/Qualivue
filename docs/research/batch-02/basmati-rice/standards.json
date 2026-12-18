@@ -1,0 +1,51 @@
+[
+  {
+    "id":"fssai-2-4-26-basmati-rice",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards Regulations - Cereal and Cereal Products",
+    "section":"26. Basmati Rice",
+    "document_version":"Version 2",
+    "effective_date":"2023-10-05",
+    "source_revision_id":"BR-S001",
+    "parameters":[
+      {"parameter":"average_length","unit":"mm","basis":"uncooked_kernels","applicable_categories":["milled_basmati","parboiled_basmati"],"operator":"gte","limit_numeric":6.61},
+      {"parameter":"average_length","unit":"mm","basis":"uncooked_kernels","applicable_categories":["brown_basmati","parboiled_brown_basmati"],"operator":"gte","limit_numeric":7.0},
+      {"parameter":"length_breadth_ratio","unit":"ratio","basis":"uncooked_kernels","operator":"gte","limit_numeric":3.5},
+      {"parameter":"cooked_rice_length","unit":"mm","basis":"cooked_kernels","operator":"gte","limit_numeric":12.0},
+      {"parameter":"volume_expansion_ratio","unit":"ratio","basis":"cooked_vs_raw","operator":"gt","limit_numeric":3.5},
+      {"parameter":"pre_cooked_milled_rice_breadth","unit":"mm","basis":"uncooked_milled_rice","operator":"lte","limit_numeric":2.0},
+      {"parameter":"elongation_ratio","unit":"ratio","basis":"cooked_vs_uncooked","applicable_categories":["milled_basmati","brown_basmati"],"operator":"gte","limit_numeric":1.7},
+      {"parameter":"elongation_ratio","unit":"ratio","basis":"cooked_vs_uncooked","applicable_categories":["parboiled_basmati","parboiled_brown_basmati"],"operator":"gte","limit_numeric":1.5},
+      {"parameter":"moisture","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":14.0},
+      {"parameter":"organic_extraneous_matter","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":1.0},
+      {"parameter":"inorganic_extraneous_matter","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":0.1},
+      {"parameter":"paddy_grains","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":0.8,"applicable_categories":["brown_basmati"]},
+      {"parameter":"paddy_grains","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":0.3,"applicable_categories":["milled_basmati","parboiled_basmati","parboiled_brown_basmati"]},
+      {"parameter":"other_non_basmati_varieties","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":15.0},
+      {"parameter":"under_milled_or_red_grains","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":3.5},
+      {"parameter":"broken_fragments","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":5.0},
+      {"parameter":"damaged_discoloured_grains","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":1.0},
+      {"parameter":"amylose","unit":"%","basis":"dry_matter","operator":"range","lower_limit":20.0,"upper_limit":25.0},
+      {"parameter":"alkali_spreading_value","unit":"index","basis":"grain","operator":"range","lower_limit":4.0,"upper_limit":7.0},
+      {"parameter":"uric_acid","unit":"mg/kg","basis":"as_received","operator":"lte","limit_numeric":100.0}
+    ],
+    "identity_method":"PCR confirmation may be used when required.",
+    "labelling_requirements":[
+      "Broken Basmati types must prominently state the type name.",
+      "Blended Rice packages must state the names and percentages of the rice types."
+    ]
+  },
+  {
+    "id":"fssai-2-4-27-blended-rice",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards Regulations - Cereal and Cereal Products",
+    "section":"27. Blended Rice",
+    "effective_date":"2023-10-05",
+    "source_revision_id":"BR-S001",
+    "requirements":[
+      "Blended Rice is a mixture of Basmati and/or non-Basmati rice.",
+      "Every package must carry the names and percentages of the rice types.",
+      "Applicable general rice specifications and microbiological requirements apply."
+    ]
+  }
+]

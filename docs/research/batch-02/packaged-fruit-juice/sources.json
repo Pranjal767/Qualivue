@@ -1,0 +1,28 @@
+[
+  {
+    "id":"J-S001",
+    "source_type":"official_testing_report",
+    "organization":"Department of Consumer Affairs / Consumer Voice",
+    "title":"Mixed Fruit Juices and Drinks",
+    "url":"https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/Mixed_Fruit_Juices_consumer_products.pdf",
+    "publication_date":"2018-02",
+    "retrieved_at":"2026-12-19",
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "notes":"Original accessible PDF inspected. It states tests used an NABL-accredited laboratory but omits laboratory identity and batch/test details."
+  },
+  {
+    "id":"J-S002",
+    "source_type":"official_testing_report",
+    "organization":"Department of Consumer Affairs / Consumer Voice",
+    "title":"Orange Juices and Beverages",
+    "url":"https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/Orange_Juice_consumer_products.pdf",
+    "publication_date":"2013-05",
+    "retrieved_at":"2026-12-19",
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "notes":"Original accessible PDF inspected. It documents DGHS-method limitations and NABL accreditation only at a general level."
+  }
+]

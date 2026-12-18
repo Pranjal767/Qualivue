@@ -1,0 +1,34 @@
+[
+  {
+    "id":"BR-E001",
+    "evidence_type":"government_standard",
+    "subject":{"product":"Basmati rice","category":"cereals"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "publication_status":"published",
+    "source_revision_id":"BR-S001",
+    "finding":"FSSAI Basmati Rice section defines physical, identity and composition requirements.",
+    "original_source_excerpt":"Basmati Rice shall be mature kernels of varieties notified under the Seeds Act, 1966.",
+    "interpretation":"A tested sample must be compared with the applicable Basmati or broken/Blended type."
+  },
+  {
+    "id":"BR-E002",
+    "evidence_type":"independent_laboratory_report",
+    "subject":{"product":"Basmati rice","category":"cereals"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No original brand/batch-specific laboratory report was verified.",
+    "interpretation":"No authenticity or blend result is claimed."
+  },
+  {
+    "id":"BR-E003",
+    "evidence_type":"official_enforcement",
+    "subject":{"product":"Basmati rice","category":"cereals"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No current brand/batch-specific enforcement or recall record was verified.",
+    "interpretation":"No enforcement finding is claimed."
+  }
+]

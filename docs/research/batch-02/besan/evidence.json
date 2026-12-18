@@ -1,0 +1,34 @@
+[
+  {
+    "id":"B-E001",
+    "evidence_type":"government_standard",
+    "subject":{"product":"Besan","category":"pulses"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "publication_status":"published",
+    "source_revision_id":"B-S001",
+    "finding":"FSSAI 2.4.4 defines besan and sets moisture, ash, acidity, protein and uric-acid limits.",
+    "original_source_excerpt":"Besan means the product obtained by grinding dehusked Bengal gram.",
+    "interpretation":"A tested sample must preserve the dry/as-received basis for each parameter."
+  },
+  {
+    "id":"B-E002",
+    "evidence_type":"independent_laboratory_report",
+    "subject":{"product":"Besan","category":"pulses"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No original brand/batch-specific laboratory report was verified.",
+    "interpretation":"No measured result is claimed."
+  },
+  {
+    "id":"B-E003",
+    "evidence_type":"official_enforcement",
+    "subject":{"product":"Besan","category":"pulses"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No current brand/batch-specific enforcement or recall record was verified.",
+    "interpretation":"No enforcement finding is claimed."
+  }
+]

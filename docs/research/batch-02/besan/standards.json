@@ -1,0 +1,18 @@
+[
+  {
+    "id":"fssai-2-4-4-besan",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards Regulations - Cereal and Cereal Products",
+    "section":"2.4.4 BESAN",
+    "effective_date":"2023-10-05",
+    "source_revision_id":"B-S001",
+    "parameters":[
+      {"parameter":"moisture","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":12.0},
+      {"parameter":"acid_insoluble_ash","unit":"%","basis":"dry_matter","operator":"lte","limit_numeric":0.3},
+      {"parameter":"alcoholic_acidity","unit":"% as H2SO4","basis":"90_percent_alcohol_extract","operator":"lte","limit_numeric":0.18},
+      {"parameter":"protein","unit":"% m/m","basis":"dry_matter","operator":"gte","limit_numeric":20.0,"calculation":"N x 6.25"},
+      {"parameter":"uric_acid","unit":"mg/kg","basis":"as_received","operator":"lte","limit_numeric":100.0}
+    ],
+    "forbidden":["added_colouring_matter"]
+  }
+]

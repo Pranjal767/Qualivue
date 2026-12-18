@@ -1,0 +1,15 @@
+[
+  {
+    "id":"BR-S001",
+    "source_type":"government_standard",
+    "organization":"Food Safety and Standards Authority of India",
+    "title":"Chapter 2.4 Cereals and Cereal Products",
+    "url":"https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals%20and%20Cereal%20products.pdf",
+    "effective_date":"2023-10-05",
+    "retrieved_at":"2026-12-19",
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "publication_status":"published",
+    "notes":"Primary FSSAI PDF downloaded and text-extracted. Sections 26 and 27 contain Basmati and blended-rice requirements."
+  }
+]

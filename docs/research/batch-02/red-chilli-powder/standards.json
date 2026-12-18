@@ -1,0 +1,21 @@
+[
+  {
+    "id":"fssai-chilli-powder-current-review-required",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards Regulations - Spices and Condiments",
+    "section":"Chilli/chilli powder exact clause pending verification",
+    "effective_date":null,
+    "source_revision_id":"RC-S001",
+    "status":"verification_required",
+    "parameters":[
+      {"parameter":"moisture","unit":"% m/m","basis":"as_received","requirement_status":"unknown"},
+      {"parameter":"extraneous_matter","unit":"% m/m","basis":"as_received","requirement_status":"unknown"},
+      {"parameter":"total_ash","unit":"% m/m","basis":"dry_matter","requirement_status":"unknown"},
+      {"parameter":"acid_insoluble_ash","unit":"% m/m","basis":"dry_matter","requirement_status":"unknown"},
+      {"parameter":"aflatoxin","unit":"ug/kg","basis":"as_received","requirement_status":"unknown"},
+      {"parameter":"unauthorized_sudan_dyes","unit":"presence","basis":"analytical_result","requirement_status":"unknown"},
+      {"parameter":"foreign_material","unit":"presence","basis":"analytical_result","requirement_status":"unknown"}
+    ],
+    "note":"No numerical limit is asserted until the exact chilli powder clause is inspected."
+  }
+]

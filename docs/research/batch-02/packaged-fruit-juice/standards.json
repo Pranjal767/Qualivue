@@ -1,0 +1,19 @@
+[
+  {
+    "id":"packaged-fruit-juice-report-parameters",
+    "issuer":"Food Safety and Standards Authority of India / Department of Consumer Affairs testing report",
+    "document_title":"Mixed Fruit Juices and Drinks / Orange Juices and Beverages",
+    "section":"Consumer comparative reports and cited FSS requirements",
+    "effective_date":null,
+    "source_revision_ids":["J-S001","J-S002"],
+    "verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "parameters":[
+      {"parameter":"tss","unit":"degrees Brix","basis":"product","requirement":"minimum 10"},
+      {"parameter":"titratable_acidity","unit":"% as citric acid","basis":"product","requirement":"maximum 3.5"},
+      {"parameter":"sulphur_dioxide","unit":"ppm","basis":"product","requirement":"maximum 350"},
+      {"parameter":"benzoic_acid","unit":"ppm","basis":"product","requirement":"maximum 600"},
+      {"parameter":"added_sugar","unit":"declaration/result","basis":"category","requirement":"not permitted in pure 100 percent juice"}
+    ],
+    "note":"These values are transcribed from official-consumer comparative reports. The final notified FSSAI standard clauses and analytical methods require primary-source confirmation."
+  }
+]

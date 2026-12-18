@@ -1,0 +1,33 @@
+[
+  {
+    "id":"RC-E001",
+    "evidence_type":"government_standard",
+    "subject":{"product":"Red chilli powder","category":"spices"},
+    "source_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "source_revision_id":"RC-S001",
+    "finding":"The FSSAI spices and condiments compendium exists, but the exact chilli-powder clause was not fully inspected.",
+    "interpretation":"Numerical limits remain unknown."
+  },
+  {
+    "id":"RC-E002",
+    "evidence_type":"independent_laboratory_report",
+    "subject":{"product":"Red chilli powder","category":"spices"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No original brand/batch laboratory report was located.",
+    "interpretation":"No measured result is claimed."
+  },
+  {
+    "id":"RC-E003",
+    "evidence_type":"official_enforcement",
+    "subject":{"product":"Red chilli powder","category":"spices"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No current brand/batch enforcement or recall record was located.",
+    "interpretation":"No enforcement finding is claimed."
+  }
+]

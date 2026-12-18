@@ -1,0 +1,75 @@
+[
+  {
+    "id":"J-E001",
+    "evidence_type":"official_testing_report",
+    "subject":{"product":"Mixed fruit juices and ready-to-serve fruit drinks","category":"beverages"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "source_revision_id":"J-S001",
+    "report_date":"2018-02",
+    "laboratory":{"name":null,"accreditation":"NABL-accredited laboratory stated","scope":null},
+    "finding":"Nine brands were tested. All brands passed the report's heavy-metal, pesticide and microbiological interpretations.",
+    "interpretation":"Historical report; no exact batch or laboratory report identifier in the accessible PDF."
+  },
+  {
+    "id":"J-E002",
+    "evidence_type":"official_testing_report",
+    "subject":{"product":"Orange juices and beverages","category":"beverages"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "source_revision_id":"J-S002",
+    "report_date":"2013-05",
+    "laboratory":{"name":null,"accreditation":"NABL-accredited for DGHS method stated","scope":null},
+    "sample":{"brand":"Real Activ","variant":"100 percent orange fruit juice","batch_code":null,"collection_date":null,"test_date":null},
+    "results":[
+      {"parameter":"juice_content","reported_value":"99.18","unit":"% by mass","basis":"product","method":"DGHS method cited","result_status":"reported"},
+      {"parameter":"vitamin_c","reported_value":"23.53","unit":"mg/100 g","basis":"product","result_status":"reported"},
+      {"parameter":"tss","reported_value":"13.5","unit":"degrees Brix","basis":"product","result_status":"reported"}
+    ],
+    "interpretation":"Historical sample-level result only."
+  },
+  {
+    "id":"J-E003",
+    "evidence_type":"official_testing_report",
+    "subject":{"product":"Orange juices and beverages","category":"beverages"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "source_revision_id":"J-S002",
+    "sample":{"brand":"Ceres","variant":"100 percent orange fruit juice","batch_code":null,"collection_date":null,"test_date":null},
+    "results":[
+      {"parameter":"juice_content","reported_value":"43.85","unit":"% by mass","basis":"product","method":"DGHS method cited","result_status":"reported"},
+      {"parameter":"vitamin_c","reported_value":"32.01","unit":"mg/100 g","basis":"product","result_status":"reported"},
+      {"parameter":"tss","reported_value":"12.5","unit":"degrees Brix","basis":"product","result_status":"reported"}
+    ],
+    "interpretation":"Historical sample-level result only."
+  },
+  {
+    "id":"J-E004",
+    "evidence_type":"official_testing_report",
+    "subject":{"product":"Orange juices and beverages","category":"beverages"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "source_revision_id":"J-S002",
+    "sample":{"brand":"Real Fruit Power","variant":"Fruit beverage","batch_code":null,"collection_date":null,"test_date":null},
+    "results":[
+      {"parameter":"juice_content","reported_value":"11.48","unit":"% by mass","basis":"product","method":"DGHS method cited","result_status":"reported"},
+      {"parameter":"vitamin_c","reported_value":"76.43","unit":"mg/100 g","basis":"product","result_status":"reported"},
+      {"parameter":"tss","reported_value":"14","unit":"degrees Brix","basis":"product","result_status":"reported"}
+    ],
+    "interpretation":"Historical sample-level result only."
+  },
+  {
+    "id":"J-E005",
+    "evidence_type":"independent_laboratory_report",
+    "subject":{"product":"Packaged fruit juice","category":"beverages"},
+    "source_verification_status":"NOT_FOUND",
+    "evidence_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No newer original laboratory report or current brand/batch enforcement record was located.",
+    "interpretation":"No current brand-wide or batch finding is claimed."
+  }
+]

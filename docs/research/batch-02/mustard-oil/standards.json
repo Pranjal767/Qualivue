@@ -1,0 +1,22 @@
+[
+  {
+    "id":"fssai-mustard-oil-current-review-required",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards Regulations - Fats and Oils",
+    "section":"Mustard oil exact clause pending PDF verification",
+    "effective_date":null,
+    "source_revision_id":"MO-S001",
+    "status":"verification_required",
+    "parameters":[
+      {"parameter":"acid_value","unit":"mg KOH/g","basis":"oil","requirement_status":"unknown"},
+      {"parameter":"refractive_index","unit":"index","basis":"oil","requirement_status":"unknown"},
+      {"parameter":"iodine_value","unit":"g I2/100 g","basis":"oil","requirement_status":"unknown"},
+      {"parameter":"saponification_value","unit":"mg KOH/g","basis":"oil","requirement_status":"unknown"},
+      {"parameter":"butyro_refractometer_reading","unit":"BR reading","basis":"oil","requirement_status":"unknown"},
+      {"parameter":"argemone_oil","unit":"presence","basis":"oil","requirement_status":"unknown"},
+      {"parameter":"mineral_oil","unit":"presence","basis":"oil","requirement_status":"unknown"},
+      {"parameter":"erucic_acid","unit":"% total fatty acids","basis":"fatty_acid_profile","requirement_status":"unknown"}
+    ],
+    "note":"No numerical limit is asserted until the exact notified mustard-oil standard is inspected."
+  }
+]
