@@ -12,7 +12,7 @@ from app.ocr import OcrError, prepare_image
 from app.open_food_facts import normalize
 
 
-class QualiVueApiTests(unittest.TestCase):
+class Talk4FoodApiTests(unittest.TestCase):
     def setUp(self):
         environment = patch.dict(os.environ, {
             "OFF_ENABLED": "false", "SUPABASE_URL": "", "SUPABASE_SECRET_KEY": "", "GEMINI_API_KEY": "",

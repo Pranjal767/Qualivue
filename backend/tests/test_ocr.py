@@ -161,7 +161,7 @@ class OcrTests(unittest.TestCase):
         self.assertEqual(self.requests, [])
 
     def test_streaming_upload_limit_without_content_length(self):
-        boundary = "qualivue-test"
+        boundary = "talk4food-test"
         opening = (
             f"--{boundary}\r\nContent-Disposition: form-data; name=\"image\"; filename=\"label.png\"\r\n"
             "Content-Type: image/png\r\n\r\n"

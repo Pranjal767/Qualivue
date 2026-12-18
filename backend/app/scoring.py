@@ -16,7 +16,7 @@ FSSAI = Reference(
     url="https://fssai.gov.in/food-law/regulations/amendments/labelling-display",
     locator="Labelling and Display Regulations and amendments",
 )
-# QualiVue comparison bands. They are product heuristics, separate from NIN guidance.
+# Talk4Food comparison bands. They are product heuristics, separate from NIN guidance.
 BANDS = {
     "per_100_g": {"total_sugars": (5, 15), "saturated_fat": (1.5, 5), "sodium": (120, 500)},
     "per_100_ml": {"total_sugars": (2.5, 7.5), "saturated_fat": (0.75, 2.5), "sodium": (60, 200)},
@@ -92,7 +92,7 @@ def assess(label: LabelInput, provenance: Provenance) -> Assessment:
             name, unit = NAMES[nutrient]
             band = ("lower", "middle", "upper")[penalty]
             reasons.append(Reason(
-                code=nutrient, message=f"{name}: {value:.3g} {unit} per {basis_label}. QualiVue {band} band.",
+                code=nutrient, message=f"{name}: {value:.3g} {unit} per {basis_label}. Talk4Food {band} band.",
                 reference_ids=[],
             ))
 
@@ -106,9 +106,9 @@ def assess(label: LabelInput, provenance: Provenance) -> Assessment:
         stars = (5, 4, 4, 3, 2, 2, 1)[points]
         rating = Rating(status="rated", stars=stars, rubric_version=VERSION, reasons=reasons)
         summary = (
-            "Consider this an occasional option. At least one measured nutrient falls in the upper QualiVue band."
+            "Consider this an occasional option. At least one measured nutrient falls in the upper Talk4Food band."
             if elevated else
-            "The measured nutrients fall below the upper QualiVue bands. Check the portion and allergen declaration for your family."
+            "The measured nutrients fall below the upper Talk4Food bands. Check the portion and allergen declaration for your family."
         )
         guidance = ChildGuidance(
             status="limit_frequency" if elevated else "general_guidance",

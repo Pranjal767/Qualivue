@@ -1,6 +1,6 @@
-# QualiVue
+# Talk4Food
 
-QualiVue helps Indian consumers interpret packaged-food labels before buying. Search by product, category, brand, or barcode, or upload a label photo and review its transcription. Reports show declared nutrition, ingredients, allergens, claim checks, standards comparisons, a nutrition rating, child guidance, and alternatives where available.
+Talk4Food helps Indian consumers investigate packaged-food labels before buying. Search by product, category, brand, or barcode, or upload a label photo and review its transcription. Reports show declared nutrition, ingredients, allergens, claim checks, standards comparisons, a nutrition rating, child guidance, and alternatives where available.
 
 ## Local setup in VS Code
 
@@ -25,7 +25,7 @@ if (!(Test-Path .env)) { Copy-Item .env.example .env }
 npm run dev
 ~~~
 
-Open [QualiVue](http://localhost:5173) or the [API reference](http://127.0.0.1:8000/docs). Choose **Try a demo product** for a credential-free walkthrough. In VS Code, select backend/.venv/Scripts/python.exe using **Python: Select Interpreter**.
+Open [Talk4Food](http://localhost:5173) or the [API reference](http://127.0.0.1:8000/docs). Choose **Try a demo product** for a credential-free walkthrough. In VS Code, select backend/.venv/Scripts/python.exe using **Python: Select Interpreter**.
 
 ## Environment variables
 

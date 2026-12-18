@@ -1,4 +1,4 @@
-# QualiVue development status
+# Talk4Food development status
 
 ## Implemented
 

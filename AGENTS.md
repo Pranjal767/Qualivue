@@ -1,4 +1,4 @@
-# QualiVue repository instructions
+# Talk4Food repository instructions
 
 ## Scope and structure
 

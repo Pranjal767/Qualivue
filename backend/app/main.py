@@ -63,13 +63,13 @@ async def lifespan(app: FastAPI):
     async with httpx.AsyncClient(
         timeout=httpx.Timeout(5, connect=3),
         follow_redirects=True,
-        headers={"User-Agent": "QualiVue/0.1 (https://github.com/Pranjal767/Qualivue)"},
+        headers={"User-Agent": "Talk4Food/0.1 (https://github.com/Pranjal767/Qualivue)"},
     ) as client:
         app.state.http = client
         yield
 
 
-app = FastAPI(title="QualiVue", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="Talk4Food", version="0.1.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[origin.strip() for origin in os.getenv(

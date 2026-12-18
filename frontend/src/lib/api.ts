@@ -124,7 +124,7 @@ async function request<T>(path: string, options?: RequestInit): Promise<T> {
     response = await fetch(base + '/api/v1' + path, options)
   } catch (error) {
     if (options?.signal?.aborted) throw error
-    throw new Error('Could not reach QualiVue. Check your connection and try again.')
+    throw new Error('Could not reach Talk4Food. Check your connection and try again.')
   }
   const payload = await response.json().catch(() => null)
   if (!response.ok) {

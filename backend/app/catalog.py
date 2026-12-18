@@ -278,7 +278,7 @@ class Catalog:
                 continue
             found.append(Alternative(
                 product=candidate, stars=rating.stars, rubric_version=rating.rubric_version,
-                comparison_reason="Higher QualiVue rating in the same category." if result.rating.stars else "Rated option in the same category.",
+                comparison_reason="Higher Talk4Food rating in the same category." if result.rating.stars else "Rated option in the same category.",
             ))
         result.alternatives = sorted(found, key=lambda item: (-item.stars, str(item.product.id)))[:3]
         result.recipes = self._recipes(category)[:2]

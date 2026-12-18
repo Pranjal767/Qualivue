@@ -1,4 +1,4 @@
-# QualiVue MVP architecture
+# Talk4Food MVP architecture
 
 ## Repository inspection
 
@@ -82,7 +82,7 @@ The FastAPI database adapter uses a bounded Supabase client and idempotent upser
 
 Use Open Food Facts (OFF) through a single server-side adapter. Use a verified full-text endpoint for names and structured category filters for category-only searches. Smoke-test the adapter with the intended Indian categories before freezing mappings. Send an identifying User-Agent, request only needed fields, call search on submission, cache the search feed position and product order by normalized query and filters for 15 minutes, and respect the provider's limits. Cache product snapshots in Supabase. Use local seed and last-known catalog records when upstream is unavailable. Start a fresh first page when switching from live to cached mode so the UI can replace previous pages and label their provenance. Return 503 when the fallback lookup has no matches during an outage, so users can distinguish incomplete coverage from a live empty search. Keep OFF attribution and applicable data and image license notices. [OFF API guidance](https://openfoodfacts.github.io/openfoodfacts-server/api/) · [OFF endpoint reference](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-cheatsheet/)
 
-Normalize units only when supported by declared quantities, and keep per-100 g and per-100 mL comparisons separate. Use one deterministic rubric for both flows, with documented input requirements, bands and boundary fixtures before publishing stars. Limit the first rubric to seeded categories with reviewed evidence. Use FSSAI rules for interpreting label declarations, and ICMR-NIN for general dietary context. Link to specific references in a report and describe stars as QualiVue's own rating. Review the current FSSAI amendments before making a regulatory statement. [FSSAI labelling regulations](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf) · [FSSAI amendments](https://fssai.gov.in/food-law/regulations/amendments/labelling-display) · [ICMR-NIN Dietary Guidelines for Indians](https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf)
+Normalize units only when supported by declared quantities, and keep per-100 g and per-100 mL comparisons separate. Use one deterministic rubric for both flows, with documented input requirements, bands and boundary fixtures before publishing stars. Limit the first rubric to seeded categories with reviewed evidence. Use FSSAI rules for interpreting label declarations, and ICMR-NIN for general dietary context. Link to specific references in a report and describe stars as Talk4Food's own rating. Review the current FSSAI amendments before making a regulatory statement. [FSSAI labelling regulations](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf) · [FSSAI amendments](https://fssai.gov.in/food-law/regulations/amendments/labelling-display) · [ICMR-NIN Dietary Guidelines for Indians](https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf)
 
 Use Gemini for structured draft extraction only and validate the response before returning it. Tell users before upload that the image is sent to Gemini. Send the image inline, discard request bytes after extraction, and keep label content out of logs. Use the same editable form for manual entry. [Gemini image input](https://ai.google.dev/gemini-api/docs/image-understanding) · [Gemini structured outputs](https://ai.google.dev/gemini-api/docs/structured-output)
 
@@ -90,7 +90,7 @@ Use Gemini for structured draft extraction only and validate the response before
 
 Search traverses the India-filtered Open Food Facts feed first and then the worldwide feed when more results are needed. A search keeps its feed positions and seen product IDs for up to 15 minutes so next and previous pages retain their order. Category and keyword search use the existing provider endpoints with the same filters. Barcode lookup still opens a specific variant and carries its country metadata. An upstream India-query server error can fall back to global results when no India rows have been returned, with a notice about the unavailable India search. [Open Food Facts search reference](https://openfoodfacts.github.io/openfoodfacts-server/api/ref-cheatsheet/)
 
-Only an explicit `en:india` entry in `countries_tags` qualifies an item for the India feed. Brand, factory location, origin and barcode prefix leave market status unchanged. QualiVue preserves the provider's country tags and evidence URL, source, and observation time with the snapshot. “India market · OFF reported” denotes a source-reported country of sale. Global fallback may include products with another reported market or insufficient country data. Migration 003 adds nullable evidence and India-first ordering to saved catalog search. Older rows have unknown market status until refreshed from the source. [Open Food Facts product tags schema](https://openfoodfacts.github.io/documentation/docs/Product-Opener/schemas/schemas/product_tags/)
+Only an explicit `en:india` entry in `countries_tags` qualifies an item for the India feed. Brand, factory location, origin and barcode prefix leave market status unchanged. Talk4Food preserves the provider's country tags and evidence URL, source, and observation time with the snapshot. “India market · OFF reported” denotes a source-reported country of sale. Global fallback may include products with another reported market or insufficient country data. Migration 003 adds nullable evidence and India-first ordering to saved catalog search. Older rows have unknown market status until refreshed from the source. [Open Food Facts product tags schema](https://openfoodfacts.github.io/documentation/docs/Product-Opener/schemas/schemas/product_tags/)
 
 ### Build a curated India catalog
 
@@ -101,7 +101,7 @@ Only an explicit `en:india` entry in `countries_tags` qualifies an item for the 
 
 ## Implemented rating rubric
 
-QualiVue version qualivue-1 uses three declared nutrients within a supported category. The first categories are breakfast cereals, biscuits, savoury snacks and beverages. Foods use a per-100 g comparison and beverages use per 100 mL. Convert a serving only when the label specifies the matching mass or volume. The report shows the original and converted panels when conversion was needed.
+Talk4Food compatibility version qualivue-1 uses three declared nutrients within a supported category. The first categories are breakfast cereals, biscuits, savoury snacks and beverages. Foods use a per-100 g comparison and beverages use per 100 mL. Convert a serving only when the label specifies the matching mass or volume. The report shows the original and converted panels when conversion was needed.
 
 | Nutrient | Per 100 g lower / upper | Per 100 mL lower / upper |
 | --- | --- | --- |
@@ -109,7 +109,7 @@ QualiVue version qualivue-1 uses three declared nutrients within a supported cat
 | Saturated fat | 1.5 g / 5 g | 0.75 g / 2.5 g |
 | Sodium | 120 mg / 500 mg | 60 mg / 200 mg |
 
-Each value earns zero points at or below the lower threshold, one point above the lower threshold and below the upper threshold, or two points at or above the upper threshold. Point totals 0 through 6 map to 5, 4, 4, 3, 2, 2 and 1 stars. A missing required metric leaves the product unscored. These thresholds are QualiVue's demo comparison criteria. ICMR–NIN supplies general dietary context in the report.
+Each value earns zero points at or below the lower threshold, one point above the lower threshold and below the upper threshold, or two points at or above the upper threshold. Point totals 0 through 6 map to 5, 4, 4, 3, 2, 2 and 1 stars. A missing required metric leaves the product unscored. These thresholds are Talk4Food's demo comparison criteria. ICMR–NIN supplies general dietary context in the report.
 
 Fictional products compare with other fictional products. Live catalog items compare with live records in the same category. User-entered label reports use real catalog variants if available and offer a category recipe when configured.
 

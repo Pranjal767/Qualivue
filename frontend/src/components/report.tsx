@@ -11,7 +11,7 @@ const NutritionChart = lazy(() => import('./nutrition-chart'))
 
 const number = new Intl.NumberFormat('en', { maximumFractionDigits: 3 })
 const sourceNames = {
-  demo: 'Fictional QualiVue demo label',
+  demo: 'Fictional Talk4Food demo label',
   open_food_facts: 'Open Food Facts',
   manual_label: 'Manually entered label',
   confirmed_ocr: 'Reviewed label extraction',
@@ -66,7 +66,7 @@ export function Report({ assessment, claimInput }: { assessment: Assessment; cla
     <EvidenceStandards comparisons={assessment.standards ?? []} />
     <div className="grid gap-4 lg:grid-cols-2">
       <Card className="report-card">
-        <h2>QualiVue rating</h2>
+        <h2>Talk4Food rating</h2>
         {rating.stars != null
           ? <div className="my-3 flex flex-wrap items-center gap-3"><Stars rating={rating.stars} /><span className="font-bold">{rating.stars} out of 5 stars</span></div>
           : <p className="my-3 font-semibold text-caution">Insufficient data for a rating</p>}
@@ -76,7 +76,7 @@ export function Report({ assessment, claimInput }: { assessment: Assessment; cla
         {rating.reasons.length > 0 && <ul className="list-disc space-y-1 pl-5 text-sm text-muted-foreground">
           {rating.reasons.map(reason => <li key={reason.code}>{reason.message}</li>)}
         </ul>}
-        <p className="mt-3 text-xs text-muted-foreground">QualiVue comparison rubric {rating.rubric_version} · based on declared nutrients</p>
+        <p className="mt-3 text-xs text-muted-foreground">Talk4Food comparison rubric {rating.rubric_version} · based on declared nutrients</p>
       </Card>
       <Card className="report-card">
         <h2 className="flex items-center gap-2"><ShieldCheck size={21} className="text-primary" aria-hidden="true" />For children</h2>
