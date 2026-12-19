@@ -1,3 +1,4 @@
+import { ScannerResearch } from './core'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { useMutation } from '@tanstack/react-query'
 import { ArrowDown, FileImage, Plus, ScanLine, Trash2, UploadCloud } from 'lucide-react'
@@ -45,6 +46,11 @@ export function LabelPage() {
   })
 
   function choose(file: File | null) {
+    setDraft(null)
+    setConfirmed(false)
+    form.reset(labelToForm(emptyLabel))
+    analyze.reset()
+
     if (file && (!imageTypes.includes(file.type) || file.size > 5 * 1024 * 1024)) {
       setImageError('Choose a JPEG, PNG or WebP image of 5 MiB or less.')
       setImage(null)
@@ -90,7 +96,7 @@ export function LabelPage() {
     <section ref={manual} tabIndex={-1} className="scroll-mt-6 outline-none">
       <Card className="p-5 sm:p-6">
         <h2 className="text-xl font-bold">{draft ? 'Review the extracted label' : 'Label details'}</h2>
-        <p className="mt-2 text-sm text-muted-foreground">For a star rating, include total sugars, saturated fat and sodium. Leave unavailable values blank.</p>
+        <p className="mt-2 text-sm text-muted-foreground">Leave unavailable values blank.</p>
         {draft && <div role="status" className="notice notice-caution my-4 flex-col items-start">
           <strong>Review every extracted value before analysis.</strong>
           {draft.warnings.map(warning => <p key={warning.field}>{warning.message}</p>)}
@@ -168,7 +174,8 @@ export function LabelPage() {
     </section>
     {analyze.data && analyze.variables && <section ref={report} tabIndex={-1} className="mt-7 scroll-mt-6 outline-none">
       <h2 className="mb-4 text-2xl font-bold">{form.getValues('name') || 'Your label report'}</h2>
-      <Report assessment={analyze.data}
+      <ScannerResearch name={analyze.variables.label.name}/>
+      <Report category={analyze.variables.label.category} productName={analyze.variables.label.name ?? undefined} assessment={analyze.data}
         claimInput={{ label: analyze.variables.label, label_source: analyze.variables.source }} />
     </section>}
   </div>

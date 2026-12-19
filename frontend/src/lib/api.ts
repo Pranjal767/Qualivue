@@ -5,6 +5,7 @@ export const categories = [
   { slug: 'beverages', name: 'Beverages' },
 ] as const
 export type Category = typeof categories[number]['slug']
+export type CatalogCategory = { slug: string; name: string }
 export type Basis = 'per_100_g' | 'per_100_ml' | 'per_serving'
 export const basisNames: Record<Basis, string> = {
   per_100_g: 'Per 100 g', per_100_ml: 'Per 100 mL', per_serving: 'Per serving',
@@ -31,13 +32,17 @@ export type Label = {
 }
 export type Product = {
   id: string
+  standard_count?: number | null
+  evidence_count?: number | null
+  product_code: string | null
   name: string
   brand: string | null
   variant: string | null
   barcode: string | null
-  category: Category | null
+  category: string | null
+  category_name: string | null
   image_url: string | null
-  source: 'demo' | 'open_food_facts'
+  source: 'demo' | 'open_food_facts' | 'talk4food_research'
   source_url: string | null
   market?: {
     country_tags: string[]
@@ -89,7 +94,45 @@ export type Assessment = {
   alternatives: { product: Product; stars: number; rubric_version: string; comparison_reason: string }[]
   recipes: { slug: string; title: string; minutes: number; ingredients: string[]; steps: string[]; allergens: string[] }[]
 }
-export type ProductDetail = { product: Product; assessment: Assessment }
+type ResearchRecordBase = {
+  id: string | null
+  source_revision_ids: string[]
+  source_verification_status: string | null
+  evidence_verification_status: string | null
+  publication_status: string | null
+  raw: Record<string, unknown>
+}
+export type ResearchSource = {
+  id: string | null
+  title: string | null
+  source_type: string | null
+  url: string | null
+  publication_date: string | null
+  retrieved_at: string | null
+  source_verification_status: string | null
+  evidence_verification_status: string | null
+  publication_status: string | null
+  raw: Record<string, unknown>
+}
+export type ResearchStandard = ResearchRecordBase & {
+  issuer: string | null
+  title: string | null
+  section: string | null
+}
+export type ResearchEvidence = ResearchRecordBase & {
+  evidence_type: string | null
+  subject: string | null
+  report_date: string | null
+  laboratory: string | null
+  finding: string | null
+  interpretation: string | null
+}
+export type ProductResearch = {
+  standards: ResearchStandard[]
+  evidence: ResearchEvidence[]
+  sources: ResearchSource[]
+}
+export type ProductDetail = { product: Product; assessment: Assessment; research: ProductResearch }
 export type LabelDetails = {
   brand: string | null
   net_quantity: string | null
@@ -118,7 +161,7 @@ export class ApiError extends Error {
 
 const base = (import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000').replace(/\/$/, '')
 
-async function request<T>(path: string, options?: RequestInit): Promise<T> {
+export async function apiResponse(path: string, options?: RequestInit): Promise<Response> {
   let response: Response
   try {
     response = await fetch(base + '/api/v1' + path, options)
@@ -126,32 +169,88 @@ async function request<T>(path: string, options?: RequestInit): Promise<T> {
     if (options?.signal?.aborted) throw error
     throw new Error('Could not reach Talk4Food. Check your connection and try again.')
   }
-  const payload = await response.json().catch(() => null)
   if (!response.ok) {
+    const payload = await response.json().catch(() => null)
     throw new ApiError(
       response.status,
-      payload?.error?.message ?? 'Something went wrong. Try again in a moment.',
+      payload?.error?.message ?? (typeof payload?.detail === 'string' ? payload.detail : 'Something went wrong. Try again in a moment.'),
       payload?.error?.fields,
     )
   }
+  return response
+}
+
+export async function request<T>(path: string, options?: RequestInit): Promise<T> {
+  const response = await apiResponse(path, options)
+  const payload = await response.json().catch(() => null)
   if (payload == null) throw new Error('The server returned an empty response. Try again.')
   return payload as T
 }
 
 export type ClaimInput = { product_id: string } | { label: Label; label_source: LabelSource }
+export type ClaimCheck = {
+  claim: string | null
+  product_form?: 'solid' | 'liquid'
+  fortification_marking?: 'both_present' | 'missing_required_marking'
+}
 export type ClaimResult = {
   claim: string
   status: 'supported' | 'potential_discrepancy' | 'insufficient_evidence'
   explanation: string
   evidence: { field: string; value: string }[]
-  reference: { title: string; url: string; locator: string } | null
+  reference: { id?: string; title: string; url: string; locator: string } | null
   additional_references?: { title: string; url: string; locator: string }[]
+  ingredient_review: {
+    ingredients?: {declared:string; normalized:string}[]
+    status: 'reviewed' | 'insufficient_evidence'
+    issues: {
+      kind: 'duplicate' | 'synonym' | 'inconsistent_declaration' | 'category_mismatch'
+      entries: string[]
+      explanation: string
+      reference: ClaimResult['reference']
+    }[]
+  }
+}
+
+type LabEvidence = {
+  record: {
+    product: string; batch: string; laboratory: string; report_date: string;
+    parameter: string; value: string; unit: string; method: string;
+    reported_standard: string | null; source: string | null; source_url: string | null;
+  }
+  attachment_name: string | null
+  verification_status: 'unverified_user_submission' | 'verified_report'
+  outcome: 'within_limit' | 'above_limit' | 'insufficient_evidence'
+  explanation: string
+  limit: string | null
+  standard: { url: string; locator: string } | null
+  limitations: string[]
+}
+
+export type FoodSafetyResult = {
+  status: 'match_found' | 'no_match' | 'insufficient_information'
+  explanation: string
+  records: {
+    id: string; product: string; published_on: string; authority: string; source_url: string;
+    kind: 'import_rejection' | 'recall' | 'advisory' | 'enforcement_notice' | 'food_alert';
+    brand: string | null; manufacturer: string | null; batches: string[]
+  }[]
+  sources: { name: string; url: string; coverage: string }[]
 }
 
 export const api = {
-  checkClaim: (claim: string, input: ClaimInput) => request<ClaimResult>('/labels/check-claim', {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ claim, ...input }),
+  foodSafetyRecords: (terms: { product: string; brand: string; manufacturer: string; batch: string }) =>
+    request<FoodSafetyResult>('/food-safety/records', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(terms),
+    }),
+  compareLaboratory: (body: FormData) => request<LabEvidence>('/laboratory/compare', { method: 'POST', body }),
+  checkClaim: (check: ClaimCheck, input: ClaimInput) => request<ClaimResult>('/labels/check-claim', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...input, ...check }),
   }),
+  categories: (signal?: AbortSignal) => request<CatalogCategory[]>('/categories', { signal }),
+  catalogue: (signal?: AbortSignal) => request<Product[]>('/catalogue', { signal }),
   products: (params: string, signal?: AbortSignal) => request<ProductPage>('/products?' + params, { signal }),
   product: (id: string, signal?: AbortSignal) => request<ProductDetail>('/products/' + encodeURIComponent(id), { signal }),
   extract: (file: File) => {

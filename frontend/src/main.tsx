@@ -1,22 +1,30 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { ArrowUpRight, ScanLine, Search, Sprout } from 'lucide-react'
+import { Menu, X, MessageCircle, Wheat } from 'lucide-react'
 import { MotionConfig } from 'framer-motion'
 import { BrowserRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router'
 import '@fontsource-variable/dm-sans'
 import './index.css'
-import { Home, SearchPage } from '@/routes/explore'
+import './publication.css'
+import './portal.css'
+import { Community, Reviewer } from './routes/community'
+
+import { useWatchAuth, WatchAuth } from './lib/watch-api'
+
+import { PhotoCredits } from '@/routes/photo-credits'
+import { Home } from '@/routes/explore'
+import { CoreSearch as SearchPage, CoreProduct } from '@/routes/core'
 import { Loading } from '@/components/status'
 import { buttonVariants } from '@/components/ui/primitives'
-
-const ProductPage = React.lazy(() => import('@/routes/product').then(module => ({ default: module.ProductPage })))
-const LabelPage = React.lazy(() => import('@/routes/label').then(module => ({ default: module.LabelPage })))
 
 const queryClient = new QueryClient({ defaultOptions: { queries: { staleTime: 60_000, retry: false } } })
 
 function Layout() {
   const location = useLocation()
+  const { session, signOut } = useWatchAuth()
+  const [open, setOpen] = React.useState(false)
+  React.useEffect(() => setOpen(false), [location])
   const main = React.useRef<HTMLElement>(null)
   const lastPath = React.useRef(location.pathname)
   React.useEffect(() => {
@@ -27,48 +35,101 @@ function Layout() {
     }
   }, [location.pathname])
 
-  return <>
-    <a href="#main" className="skip-link">Skip to content</a>
-    <header className="site-header">
-      <div className="shell flex min-h-[72px] items-center justify-between gap-2 py-2">
-        <Link to="/" className="brand">
-          <span className="brand-mark"><Sprout size={22} aria-hidden="true" /></span>Quali<span>Vue</span>
-        </Link>
-        <nav aria-label="Main navigation" className="flex items-center gap-1 sm:gap-3">
-          <NavLink to="/search" className="nav-link"><Search className="hidden min-[420px]:block" size={17} aria-hidden="true" />Explore</NavLink>
-          <NavLink to="/label" className={buttonVariants({ className: 'px-3 sm:px-4' })}>
-            <ScanLine size={18} aria-hidden="true" />Scan label
-          </NavLink>
-        </nav>
-      </div>
-    </header>
-    <main ref={main} id="main" tabIndex={-1} className="flex-1 outline-none">
-      <React.Suspense fallback={<div className="shell"><Loading /></div>}>
-        <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/search" element={<SearchPage />} />
-        <Route path="/products/:id" element={<ProductPage />} />
-        <Route path="/label" element={<LabelPage />} />
-        <Route path="*" element={<div className="shell page"><h1>Page unavailable</h1><Link to="/" className="text-link">Return home</Link></div>} />
-        </Routes>
-      </React.Suspense>
-    </main>
-    <footer className="site-footer">
-      <div className="shell flex flex-wrap items-center justify-between gap-3 py-5 text-sm text-muted-foreground">
-        <span>QualiVue · Food label insights</span>
-        <a href="https://world.openfoodfacts.org/" className="text-link inline-flex items-center gap-1">
-          Product data from Open Food Facts <ArrowUpRight size={13} aria-hidden="true" />
-        </a>
-      </div>
-    </footer>
-  </>
+  return (
+    <>
+      <a href="#main" className="skip-link">
+        Skip to content
+      </a>
+      <header
+        className="mast"
+        onKeyDown={(event) => {
+          if (open && event.key === 'Escape') {
+            setOpen(false)
+            event.currentTarget.querySelector<HTMLButtonElement>('.menu')?.focus()
+          }
+        }}
+      >
+        <div className="shell mast-inner">
+          <Link to="/" className="wordmark">
+            <Wheat aria-hidden="true" />
+            Talk<span>4</span>Food
+          </Link>
+          <nav className={open ? 'opened' : ''} aria-label="Main navigation" id="navigation">
+            {[
+              ['/search', 'Food Products'],
+              ['/community', 'Community Support'],
+            ].map(([path, title]) => (
+              <NavLink key={path} to={path}>
+                {title}
+              </NavLink>
+            ))}
+          </nav>
+          <Link to="/?ask=1" className={buttonVariants({ className: 'report-action' })}>
+            <MessageCircle size={17} />
+            Ask FoodBot
+          </Link>
+          <button
+            className="menu"
+            aria-controls="navigation"
+            aria-expanded={open}
+            aria-label="Toggle navigation"
+            onClick={() => setOpen(!open)}
+          >
+            {open ? <X /> : <Menu />}
+          </button>
+        </div>
+      </header>
+      <main ref={main} id="main" tabIndex={-1} className="flex-1 outline-none">
+        <React.Suspense
+          fallback={
+            <div className="shell">
+              <Loading />
+            </div>
+          }
+        >
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/search" element={<SearchPage />} />
+            <Route path="/core/:code" element={<CoreProduct />} />
+            <Route path="/products/:code" element={<CoreProduct />} />
+            <Route path="/community/:section?" element={<Community />} />
+            <Route path="/review" element={<Reviewer />} />
+            <Route path="/photo-credits" element={<PhotoCredits />} />
+            <Route
+              path="*"
+              element={
+                <div className="shell page">
+                  <h1>Page unavailable</h1>
+                  <Link to="/" className="text-link">
+                    Return home
+                  </Link>
+                </div>
+              }
+            />
+          </Routes>
+        </React.Suspense>
+      </main>
+      <footer className="site-footer">
+        <div className="shell flex flex-wrap items-center justify-between gap-3 py-5 text-sm text-muted-foreground">
+          <Link to="/" className="wordmark">
+            Talk<span>4</span>Food
+          </Link>
+          <Link to="/review">Reviewer access</Link>
+          <Link to="/photo-credits">Photo credits</Link>
+          {session && <button type="button" className="text-link" onClick={signOut}>Sign out</button>}
+        </div>
+      </footer>
+    </>
+  )
 }
 
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <MotionConfig reducedMotion="user">
       <QueryClientProvider client={queryClient}>
-        <BrowserRouter><Layout /></BrowserRouter>
+        <BrowserRouter>
+          <WatchAuth><Layout /></WatchAuth>
+        </BrowserRouter>
       </QueryClientProvider>
     </MotionConfig>
   </React.StrictMode>,

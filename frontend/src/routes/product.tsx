@@ -1,3 +1,4 @@
+import photos from '@/lib/catalogue-images.json'
 import { useQuery } from '@tanstack/react-query'
 import { ArrowLeft, ScanLine } from 'lucide-react'
 import { Link, useParams } from 'react-router'
@@ -25,17 +26,33 @@ export function ProductPage() {
         <ProductImage product={query.data.product} />
         <div className="min-w-0 flex-1">
           <div className="mb-2 flex flex-wrap items-center gap-2 text-sm font-medium text-muted-foreground">
-            <span>{query.data.product.brand || 'Brand unavailable'}</span>
-            <span className="pill">{query.data.product.source === 'demo' ? 'Fictional demo product' : 'Open Food Facts'}</span>
+            {query.data.product.source !== 'talk4food_research' && <span>{query.data.product.brand || 'Brand unavailable'}</span>}
+            <span className="pill">
+              {query.data.product.source === 'demo'
+                ? 'Fictional demo product'
+                : query.data.product.source === 'talk4food_research'
+                  ? 'Talk4Food research catalogue'
+                  : 'Open Food Facts'}
+            </span>
           </div>
           <h1>{query.data.product.name}</h1>
           <p className="mt-2 text-muted-foreground">
-            {[query.data.product.variant, categories.find(category => category.slug === query.data.product.category)?.name].filter(Boolean).join(' · ')}
+            {[query.data.product.variant, query.data.product.category_name || categories.find(category => category.slug === query.data.product.category)?.name].filter(Boolean).join(' · ')}
           </p>
         </div>
         <Link to="/label" className={buttonVariants({ variant: 'outline' })}><ScanLine size={18} aria-hidden="true" />Check a label</Link>
       </div>
-      <Report assessment={query.data.assessment} claimInput={{ product_id: query.data.product.id }} />
+      {query.data.product.source === 'talk4food_research' && <p className="photo-caption">
+        {(photos as Record<string, { caption: string }>)[query.data.product.product_code ?? '']?.caption || 'Illustrative food photograph'}. Packaging shown does not identify a tested brand or batch. <Link className="text-link" to={'/photo-credits#' + query.data.product.product_code}>Photo credit</Link>
+      </p>}
+      <Report
+        code={query.data.product.product_code ?? undefined} categoryName={query.data.product.category_name}
+        category={query.data.product.category}
+        productName={query.data.product.name}
+        assessment={query.data.assessment}
+        claimInput={{ product_id: query.data.product.id }}
+        research={query.data.product.source === 'talk4food_research' ? query.data.research : undefined}
+      />
     </div>}
   </div>
 }

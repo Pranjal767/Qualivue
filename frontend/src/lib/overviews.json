@@ -1,0 +1,42 @@
+{
+  "TF-P001": {
+    "finding": "FSSAI 2.1.16 defines paneer and specifies composition, food-additive, contaminant, hygiene, labelling and sampling requirements.",
+    "summary": "FSSAI regulations define paneer and outline its composition, additive, contaminant, hygiene, labelling, and sampling rules."
+  },
+  "TF-P002": {
+    "finding": "FSSAI 2.1.2 establishes milk classes and independent minimum fat and SNF requirements.",
+    "summary": "FSSAI standards establish different milk classes along with their independent minimum fat and solid-not-fat requirements."
+  },
+  "TF-P003": {
+    "finding": "FSSAI 2.1.8 specifies ghee composition and adulteration-related parameters.",
+    "summary": "FSSAI specifies the composition and adulteration-related parameters for ghee."
+  },
+  "TF-P004": {
+    "finding": "The 2021 Gazette amendment replaces the honey definition, parameters, limits, processing and labelling provisions in regulation 2.8.3; the values are also present in the 2023 FSSAI Chapter 2.8 compendium.",
+    "summary": "The 2021 amendment covers how honey is defined, processed and labelled, and sets limits for its composition."
+  },
+  "TF-P005": {
+    "finding": "FSSAI Chapter 2.9 Version 4, regulation 2.9.18(2), specifies moisture not more than 10.0%, total ash not more than 9.0% on dry basis, acid-insoluble ash not more than 1.5% on dry basis, curcuminoid content at least 2.0% on dry basis, total starch not more than 60.0% by weight, and a negative lead-chromate test.",
+    "summary": "The cited turmeric powder standard sets a moisture ceiling of 10% and requires a negative lead chromate test."
+  },
+  "TF-P006": {
+    "finding": "The FSSAI spices and condiments compendium exists, but the exact chilli-powder clause was not fully inspected.",
+    "summary": "The FSSAI spices and condiments compendium exists, but the specific chilli powder clause was not fully inspected."
+  },
+  "TF-P007": {
+    "finding": "FSSAI edible-oil regulations are applicable, but the exact mustard-oil clause and limits require direct verification.",
+    "summary": "FSSAI edible oil regulations apply, but the exact mustard oil clause and limits require direct verification."
+  },
+  "TF-P008": {
+    "finding": "FSSAI Basmati Rice section defines physical, identity and composition requirements.",
+    "summary": "The FSSAI Basmati Rice section outlines physical, identity, and composition requirements."
+  },
+  "TF-P009": {
+    "finding": "FSSAI 2.4.4 defines besan and sets moisture, ash, acidity, protein and uric-acid limits.",
+    "summary": "FSSAI regulations define besan and establish limits for moisture, ash, acidity, protein, and uric acid."
+  },
+  "TF-P010": {
+    "finding": "Nine brands were tested. All brands passed the report's heavy-metal, pesticide and microbiological interpretations.",
+    "summary": "Across the nine tested brands, all samples passed the report's interpretations for heavy metals, pesticides, and microbiology."
+  }
+}

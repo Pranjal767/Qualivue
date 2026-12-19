@@ -1,6 +1,7 @@
 import asyncio
 import json
 import logging
+import re
 from collections import OrderedDict, deque
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -128,12 +129,28 @@ class Catalog:
                 if barcode != product.barcode:
                     continue
             else:
-                words = " ".join(filter(None, (product.name, product.brand, product.variant, product.category)))
+                words = " ".join(filter(None, (
+                    product.name, product.brand, product.variant, product.category,
+                    product.category_name, product.product_code,
+                )))
                 if not all(token in words.casefold() for token in terms):
                     continue
             matches.append(product)
-        matches.sort(key=lambda item: (item.source == "demo", not item.in_india_market, item.name.casefold(), str(item.id)))
+        matches.sort(key=lambda item: (
+            item.source != "talk4food_research", item.source == "demo",
+            not item.in_india_market,
+            item.product_code if item.source == "talk4food_research" else item.name.casefold(),
+            str(item.id),
+        ))
         return matches, database_failed
+
+    def curated_products(self):
+        if self.database is None:
+            raise CatalogUnavailable
+        try:
+            return self.database.curated_products()
+        except DatabaseUnavailable:
+            raise CatalogUnavailable from None
 
     def _claim_search_request(self):
         now = monotonic()
@@ -219,8 +236,19 @@ class Catalog:
         )
 
     async def search(self, client, q, category, brand, page, page_size, *, demo_only=False):
+        local, database_failed = await run_in_threadpool(
+            self._local, category, q, brand, demo_only, limit=page * page_size + 1,
+        )
+        start = (page - 1) * page_size
+        if any(product.source == "talk4food_research" for product in local):
+            return ProductPage(
+                items=local[start:start + page_size], page=page, page_size=page_size,
+                has_more=len(local) > start + page_size, catalog_mode="cached",
+            )
+
         live_empty = True
-        if self.live_enabled and not demo_only:
+        supports_live_category = category is None or category in off.CATEGORIES
+        if self.live_enabled and not demo_only and supports_live_category:
             async with self.upstream_lock:
                 try:
                     if off.BARCODE.fullmatch(q):
@@ -232,18 +260,29 @@ class Catalog:
                 except (httpx.HTTPError, ValueError, CatalogUnavailable):
                     live_empty = False
 
-        local, database_failed = await run_in_threadpool(
-            self._local, category, q, brand, demo_only, limit=page * page_size + 1,
-        )
         if not local and (not live_empty or database_failed):
             raise CatalogUnavailable
-        start = (page - 1) * page_size
         return ProductPage(
             items=local[start:start + page_size], page=page, page_size=page_size,
             has_more=len(local) > start + page_size, catalog_mode="cached",
         )
 
-    def get(self, product_id: UUID):
+    def get(self, product_id: UUID | str):
+        if isinstance(product_id, str):
+            if re.fullmatch(r"TF-P\d{3}", product_id):
+                if self.database_misconfigured:
+                    raise CatalogUnavailable
+                if self.database is None:
+                    return None
+                try:
+                    return self.database.get_product_by_code(product_id)
+                except DatabaseUnavailable as exc:
+                    logger.warning("%s", exc)
+                    raise CatalogUnavailable from None
+            try:
+                product_id = UUID(product_id)
+            except ValueError:
+                return None
         with self.recent_lock:
             found = self.demo_products.get(product_id) or self.recent.get(product_id)
         if found is not None:

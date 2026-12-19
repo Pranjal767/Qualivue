@@ -22,7 +22,7 @@ class Talk4FoodApiTests(unittest.TestCase):
         self.client = self.enterContext(TestClient(app))
 
     def test_catalog_variant_and_recommendations(self):
-        response = self.client.get("/api/v1/products", params={"q": "maple oat", "catalog": "demo"})
+        response = self.client.get("/api/v1/archive/products", params={"q": "maple oat", "catalog": "demo"})
         self.assertEqual(response.status_code, 200)
         page = response.json()
         self.assertEqual(page["catalog_mode"], "cached")
@@ -30,7 +30,7 @@ class Talk4FoodApiTests(unittest.TestCase):
         product = page["items"][0]
         self.assertEqual(product["name"], "Maple Oat Crunch")
 
-        detail = self.client.get(f'/api/v1/products/{product["id"]}').json()["assessment"]
+        detail = self.client.get(f'/api/v1/archive/products/{product["id"]}').json()["assessment"]
         self.assertEqual(detail["rating"]["stars"], 2)
         self.assertEqual(detail["child_guidance"]["status"], "limit_frequency")
         self.assertEqual(detail["alternatives"][0]["product"]["name"], "Plain Rolled Oats")
@@ -39,8 +39,8 @@ class Talk4FoodApiTests(unittest.TestCase):
 
     def test_brand_filter_and_pagination(self):
         params = {"category": "biscuits", "brand": "biscuit bench", "page_size": 1}
-        first = self.client.get("/api/v1/products", params=params).json()
-        second = self.client.get("/api/v1/products", params={**params, "page": 2}).json()
+        first = self.client.get("/api/v1/archive/products", params=params).json()
+        second = self.client.get("/api/v1/archive/products", params={**params, "page": 2}).json()
         self.assertTrue(first["has_more"])
         self.assertFalse(second["has_more"])
         self.assertNotEqual(first["items"][0]["id"], second["items"][0]["id"])
@@ -100,10 +100,10 @@ class Talk4FoodApiTests(unittest.TestCase):
     def test_provider_failure_uses_demo_and_reports_unavailable_for_unknown_query(self):
         app.state.catalog.live_enabled = True
         with patch("app.open_food_facts.search", side_effect=httpx.ConnectError("offline")):
-            response = self.client.get("/api/v1/products", params={"category": "cereals"})
+            response = self.client.get("/api/v1/archive/products", params={"category": "cereals"})
             self.assertEqual(response.json()["catalog_mode"], "cached")
             self.assertTrue(response.json()["items"])
-            unavailable = self.client.get("/api/v1/products", params={"q": "absent matching product"})
+            unavailable = self.client.get("/api/v1/archive/products", params={"q": "absent matching product"})
             self.assertEqual(unavailable.status_code, 503)
 
     def test_live_import_keeps_a_deep_link_and_normalizes_sodium(self):
@@ -115,10 +115,10 @@ class Talk4FoodApiTests(unittest.TestCase):
         self.assertIsNotNone(record)
         app.state.catalog.live_enabled = True
         with patch("app.open_food_facts.search", return_value=([record], False)):
-            response = self.client.get("/api/v1/products", params={"q": "test flakes"})
+            response = self.client.get("/api/v1/archive/products", params={"q": "test flakes"})
             self.assertEqual(response.json()["catalog_mode"], "live")
             self.assertNotIn("label", response.json()["items"][0])
-            detail = self.client.get(f"/api/v1/products/{record.id}").json()
+            detail = self.client.get(f"/api/v1/archive/products/{record.id}").json()
             self.assertEqual(detail["assessment"]["nutrition"][0]["values"]["sodium"], 300)
 
 

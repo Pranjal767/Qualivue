@@ -1,0 +1,22 @@
+{
+  "Mango": {
+    "src": "/catalogue/mango.webp",
+    "title": "Mango (illustrative food photograph)",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "caption": "Mango",
+    "changes": "Resized and converted to WebP. No packaging generated."
+  },
+  "Watermelon": {
+    "src": "/catalogue/watermelon.webp",
+    "title": "Watermelon (illustrative food photograph)",
+    "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "caption": "Watermelon",
+    "changes": "Resized and converted to WebP. No packaging generated."
+  }
+}
