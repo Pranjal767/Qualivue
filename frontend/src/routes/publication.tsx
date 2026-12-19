@@ -140,30 +140,130 @@ export function About() {
 }
 
 export function Awareness() {
+  const badNews = [
+    {
+      date: '18 April 2024',
+      title: 'Hong Kong suspends sales of several Indian spice mixes',
+      summary: 'Reuters reported action following pesticide concerns in named spice-mix consignments. The report concerns particular consignments and jurisdictions, not every pack or brand.',
+      source: 'Reuters',
+      url: 'https://www.reuters.com/world/india/hong-kong-suspends-sales-three-spice-mixes-made-by-indias-mdh-everest-2024-04-18/',
+    },
+    {
+      date: '30 April 2024',
+      title: 'Singapore orders recall of an Everest spice mix',
+      summary: 'Reuters reported a recall after Singapore authorities cited pesticide residue concerns for a fish-curry spice-mix product.',
+      source: 'Reuters',
+      url: 'https://www.reuters.com/world/india/singapore-orders-recall-indias-everest-fish-curry-spice-mix-over-pesticide-2024-04-30/',
+    },
+    {
+      date: '23 April 2024',
+      title: 'FSSAI surveillance and compliance work follows overseas spice concerns',
+      summary: 'FSSAI published official press and enforcement material around spice sampling and compliance. Read the exact product, parameter, jurisdiction and result in the original notice.',
+      source: 'FSSAI press releases',
+      url: 'https://www.fssai.gov.in/cms/press-releases.php',
+    },
+    {
+      date: '2024',
+      title: 'FSSAI publishes spice-safety and surveillance work',
+      summary: 'Official FSSAI materials document sampling, testing and compliance action. Read the exact product, parameter and result before comparing jurisdictions or brands.',
+      source: 'FSSAI',
+      url: 'https://fssai.gov.in/',
+    },
+    {
+      date: '18 March 2026',
+      title: 'Food Recall functionality introduced in FoSCoS',
+      summary: 'FSSAI issued an order establishing recall functionality in FoSCoS. A recall notice is specific to the product, lot and circumstances identified in the order.',
+      source: 'FSSAI order',
+      url: 'https://www.fssai.gov.in/upload/advisories/2026/03/69bbb3b762053Order%20dt.%2018.03.2026_Implementation%20of%20Food%20Recall%20functionality%20in%20FoSCoS.pdf',
+    },
+  ]
+
+  const goodWork = [
+    {
+      date: 'Ongoing',
+      title: 'Eat Right India consumer awareness programme',
+      summary: 'A public initiative promoting safe, healthy and sustainable food practices, with training and awareness resources for consumers and institutions.',
+      source: 'Eat Right India',
+      url: 'https://eatrightindia.gov.in/',
+    },
+    {
+      date: 'Ongoing',
+      title: 'Food Safety Training and Certification (FoSTaC)',
+      summary: 'An FSSAI training system for food businesses and handlers, focused on hygiene, safe handling and regulatory understanding.',
+      source: 'FoSTaC',
+      url: 'https://fostac.fssai.gov.in/',
+    },
+    {
+      date: 'Ongoing',
+      title: 'Food fortification programme',
+      summary: 'FSSAI information and standards support fortification of staple foods to address micronutrient deficiencies.',
+      source: 'FSSAI',
+      url: 'https://fssai.gov.in/cms/food-fortification.php',
+    },
+    {
+      date: 'Ongoing',
+      title: 'Food Safety on Wheels outreach',
+      summary: 'Mobile food-safety awareness units are used for outreach and basic education on safe food practices.',
+      source: 'FSSAI',
+      url: 'https://fssai.gov.in/cms/food-safety-on-wheels.php',
+    },
+    {
+      date: 'Ongoing',
+      title: 'Digital FoSCoS compliance and recall systems',
+      summary: 'The FSSAI digital licensing and compliance platform provides searchable official systems for businesses, enforcement and, increasingly, recall workflows.',
+      source: 'FoSCoS',
+      url: 'https://foscos.fssai.gov.in/',
+    },
+  ]
+
   return (
     <article className="shell page reading">
       <div className="kicker">News & awareness</div>
       <h1>Food watch briefing</h1>
-      <h2>Where to check for a recall</h2>
-      <time>18 March 2026 · FSSAI order</time>
-      <p>
-        FSSAI announced the Food Recall facility on FoSCoS. Check the product and lot details in the official
-        notice against your packet.
+      <p className="intro">
+        Recent reports and public programmes, with links to the source. Enforcement and recall items are
+        jurisdiction- and sample-specific; a name match is not evidence about your pack.
       </p>
-      <a
-        className="text-link"
-        href="https://www.fssai.gov.in/upload/advisories/2026/03/69bbb3b762053Order%20dt.%2018.03.2026_Implementation%20of%20Food%20Recall%20functionality%20in%20FoSCoS.pdf"
-      >
-        Read the order ↗
-      </a>
-      <h2>What an import rejection tells you</h2>
-      <p>
-        A rejection concerns a particular consignment. A name match cannot identify the pack in your kitchen.
-        Check the published reason, date and identifiers before drawing conclusions.
-      </p>
-      <Link className="text-link" to="/food-safety">
-        Browse official sources →
-      </Link>
+      <section className="mt-8">
+        <h2>Recent adverse and enforcement news</h2>
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          {badNews.map((item) => (
+            <article className="paper" key={item.title}>
+              <p className="kicker">{item.date}</p>
+              <h3>{item.title}</h3>
+              <p>{item.summary}</p>
+              <a className="text-link" href={item.url} target="_blank" rel="noreferrer">
+                {item.source} · Read source ↗
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section className="mt-10">
+        <h2>Recent positive work in food safety</h2>
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          {goodWork.map((item) => (
+            <article className="paper" key={item.title}>
+              <p className="kicker">{item.date}</p>
+              <h3>{item.title}</h3>
+              <p>{item.summary}</p>
+              <a className="text-link" href={item.url} target="_blank" rel="noreferrer">
+                {item.source} · Read source ↗
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section className="paper mt-10">
+        <h2>Where to check for a recall</h2>
+        <p>
+          Check the product and lot details in an official notice against your packet. A rejection or recall
+          may concern a particular consignment; a name match cannot identify the pack in your kitchen.
+        </p>
+        <Link className="text-link" to="/food-safety">
+          Browse official sources →
+        </Link>
+      </section>
     </article>
   )
 }

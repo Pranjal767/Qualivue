@@ -1,6 +1,7 @@
 ﻿"""Focused catalogue and source-restricted retrieval. Legacy identities stay unchanged."""
 import hashlib
 import json
+import logging
 import math
 import os
 import re
@@ -19,6 +20,7 @@ from .schemas import ProductResearch
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 BUCKET = "talk4food-research"
+logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/api/v1/mvp", tags=["Focused research"])
 slots = BoundedSemaphore(2)
 requests = deque()
@@ -111,7 +113,8 @@ def release(database):
         for p in products:
             CoreProduct.model_validate(p)
         return payload
-    except Exception:
+    except Exception as exc:
+        logger.warning("Could not load hosted food research release (%s).", type(exc).__name__)
         raise HTTPException(503, "Food research is unavailable. Please retry.") from None
 
 

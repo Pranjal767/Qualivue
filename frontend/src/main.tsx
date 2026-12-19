@@ -15,6 +15,7 @@ import { useWatchAuth, WatchAuth } from './lib/watch-api'
 import { PhotoCredits } from '@/routes/photo-credits'
 import { Home } from '@/routes/explore'
 import { CoreSearch as SearchPage, CoreProduct } from '@/routes/core'
+import { Awareness } from '@/routes/publication'
 import { Loading } from '@/components/status'
 import { buttonVariants } from '@/components/ui/primitives'
 
@@ -58,6 +59,7 @@ function Layout() {
             {[
               ['/search', 'Food Products'],
               ['/community', 'Community Support'],
+              ['/news', 'News & Awareness'],
             ].map(([path, title]) => (
               <NavLink key={path} to={path}>
                 {title}
@@ -93,6 +95,7 @@ function Layout() {
             <Route path="/core/:code" element={<CoreProduct />} />
             <Route path="/products/:code" element={<CoreProduct />} />
             <Route path="/community/:section?" element={<Community />} />
+            <Route path="/news" element={<Awareness />} />
             <Route path="/review" element={<Reviewer />} />
             <Route path="/photo-credits" element={<PhotoCredits />} />
             <Route

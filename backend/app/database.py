@@ -1,6 +1,7 @@
 import base64
 import json
 import os
+import ssl
 from urllib.parse import urlsplit
 from uuid import UUID
 
@@ -59,12 +60,17 @@ def open_catalog_database() -> "CatalogDatabase | None":
     ):
         raise DatabaseConfigurationError("SUPABASE_URL must be a project root URL using HTTPS or local HTTP.")
 
+    http_client = None
     try:
+        http_client = httpx.Client(verify=ssl.create_default_context(), timeout=15)
         client = create_client(url, key, options=ClientOptions(
             auto_refresh_token=False, persist_session=False, postgrest_client_timeout=3,
-            postgrest_client_retry=False,
+            storage_client_timeout=15,
+            postgrest_client_retry=False, httpx_client=http_client,
         ))
     except (SupabaseException, ValueError):
+        if http_client is not None:
+            http_client.close()
         raise DatabaseConfigurationError("Could not initialize the Supabase client.") from None
     return CatalogDatabase(client)
 

@@ -192,4 +192,4 @@ npm run build
 
 ## Repository
 
-[Pranjal767/Qualivue](https://github.com/Pranjal767/Qualivue) · Working branch: `features`
+[Source repository](https://github.com/Pranjal767/Qualivue) · Active local branch: `main`
