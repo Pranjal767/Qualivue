@@ -4,6 +4,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { watch, watchError, useWatchAuth, type Detail, type Summary } from '@/lib/watch-api'
 import { Loading, ErrorNotice } from '@/components/status'
 import { MapPin } from 'lucide-react'
+import { DemoTestimonials } from '@/components/demo-testimonials'
 import { Button, Input } from '@/components/ui/primitives'
 import {
   distance,
@@ -135,6 +136,7 @@ function CommunityView({ section }: { section?: string }) {
       <p className="intro">
         Reports describe allegations. Verification applies to the evidence supplied.
       </p>
+      {!section && <DemoTestimonials />}
       <nav className="tabs">
         <NavLink end to="/community">
           Existing Grievances
