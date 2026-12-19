@@ -119,7 +119,7 @@ Existing licensed photographs are reused for eight food families. Mango and Wate
 
 ## Active scope
 
-The homepage and Explore route show only ten foods. The generic News navigation and homepage news block were removed. Legacy catalogue APIs and direct product links remain for compatibility. Scanner OCR, authentication, Community and reviewer operations were preserved. Product pages have no community grievance blocks. Existing Community does not yet support video submissions or a new testimonials feature.
+The homepage and Explore route show only ten foods. The generic News navigation and homepage news block were removed. Legacy catalogue APIs and direct product links remain for compatibility. Scanner OCR, authentication, Community and reviewer operations were preserved. Product pages have no community grievance blocks. Community now shows clearly labelled illustrative report journeys, a separate historical FSSAI milk-survey finding, and guidance for preparing a Talk4Food report or filing through Food Safety Connect. The app does not claim these examples are testimonials; contributor quotes require permission, and Talk4Food reports are not forwarded to FSSAI. Community still does not support video submissions or publishing real testimonials.
 
 ## Verification and remaining gaps
 

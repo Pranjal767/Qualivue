@@ -5,6 +5,8 @@ import { watch, watchError, useWatchAuth, type Detail, type Summary } from '@/li
 import { Loading, ErrorNotice } from '@/components/status'
 import { MapPin } from 'lucide-react'
 import { Button, Input } from '@/components/ui/primitives'
+import { ComplaintPreparation, DocumentedSampleFindings } from '@/components/community-reference'
+import { CommunityStories } from '@/components/demo-testimonials'
 import {
   distance,
   foods,
@@ -142,6 +144,11 @@ function CommunityView({ section }: { section?: string }) {
         <NavLink to="/community/submit">Submit a Grievance</NavLink>
         <NavLink to="/community/mine">My grievances</NavLink>
       </nav>
+      {!section && <>
+        <CommunityStories />
+        <DocumentedSampleFindings />
+      </>}
+      {section === 'submit' && <ComplaintPreparation />}
       {(section === 'submit' || section === 'mine') && !session ? <SignIn/> : null}
       {section === 'submit' ? session && (
         <form className="form-grid" onSubmit={submit}>
@@ -185,7 +192,7 @@ function CommunityView({ section }: { section?: string }) {
             <textarea name="observation" required maxLength={1500} className="field" rows={4} />
           </label>
           <label className="wide">
-            Supporting evidence (optional, JPEG or PNG up to 5 MiB)
+            One supporting photo (optional, JPEG or PNG up to 5 MiB). Choose the product/label or purchase bill.
             <input
               className="file-input"
               name="file"
