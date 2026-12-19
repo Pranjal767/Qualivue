@@ -2,9 +2,9 @@
 
 ## Repository inspection
 
-The full clone of [Pranjal767/Qualivue](https://github.com/Pranjal767/Qualivue) contains one commit, 578b93b, on both main and features. The only tracked file is README.md. The remote lists no tags or pull request head refs.
+This document began as a plan for the README-only baseline at commit `578b93b`. The implementation has since grown into the Talk4Food application described below; use the repository status and current code as the source of truth for implemented behavior.
 
-The project owner confirmed that the Streamlit app was never implemented. This MVP establishes the first application baseline from the README-only checkout.
+The project owner confirmed that the Streamlit app was never implemented. This document records the plan that established the first application baseline from that README-only checkout.
 
 ## Monorepo
 

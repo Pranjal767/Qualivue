@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Talk4Food service overview</title><desc id="desc">A consumer checks a food product using product research, FoodBot and community reporting.</desc>
+<rect width="1200" height="560" rx="28" fill="#101f2b"/>
+<text x="64" y="72" fill="#9be3d1" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">TALK4FOOD · INDIA-FIRST FOOD INFORMATION</text>
+<text x="64" y="126" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="700">From a food question to usable evidence</text>
+<g font-family="Arial,sans-serif">
+<rect x="64" y="190" width="310" height="250" rx="18" fill="#183746" stroke="#3a7d83" stroke-width="2"/>
+<circle cx="112" cy="244" r="25" fill="#e6a84c"/><text x="112" y="253" text-anchor="middle" fill="#18232b" font-size="24" font-weight="700">1</text>
+<text x="96" y="302" fill="#fff" font-size="25" font-weight="700">Find a product</text><text x="96" y="342" fill="#c6d7dc" font-size="17">Search the focused catalogue</text><text x="96" y="371" fill="#c6d7dc" font-size="17">or review a food label.</text>
+<rect x="445" y="190" width="310" height="250" rx="18" fill="#183746" stroke="#3a7d83" stroke-width="2"/>
+<circle cx="493" cy="244" r="25" fill="#e6a84c"/><text x="493" y="253" text-anchor="middle" fill="#18232b" font-size="24" font-weight="700">2</text>
+<text x="477" y="302" fill="#fff" font-size="25" font-weight="700">Check the evidence</text><text x="477" y="342" fill="#c6d7dc" font-size="17">Read ingredients, standards,</text><text x="477" y="371" fill="#c6d7dc" font-size="17">research and FoodBot answers.</text>
+<rect x="826" y="190" width="310" height="250" rx="18" fill="#183746" stroke="#3a7d83" stroke-width="2"/>
+<circle cx="874" cy="244" r="25" fill="#e6a84c"/><text x="874" y="253" text-anchor="middle" fill="#18232b" font-size="24" font-weight="700">3</text>
+<text x="858" y="302" fill="#fff" font-size="25" font-weight="700">Report an issue</text><text x="858" y="342" fill="#c6d7dc" font-size="17">Submit a community report</text><text x="858" y="371" fill="#c6d7dc" font-size="17">with evidence for review.</text>
+<path d="M382 315 H433 M763 315 H814" stroke="#9be3d1" stroke-width="4" fill="none"/><path d="M424 305 L436 315 L424 325 M805 305 L817 315 L805 325" stroke="#9be3d1" stroke-width="4" fill="none"/>
+</g><text x="64" y="500" fill="#a9bdc5" font-family="Arial,sans-serif" font-size="16">The goal: make food information easier to inspect without presenting uncertain evidence as a safety verdict.</text>
+</svg>
