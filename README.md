@@ -49,6 +49,12 @@ The repository is configured for a Vercel static frontend (`frontend/`) and a Re
 
 The connected Supabase project already contains the 40 curated product rows and the product-code/research columns. Apply `backend/migrations/004_grievances.sql` before enabling Community Support and reviewer routes. The focused research catalogue can use the existing private `talk4food-research` Storage release; migration `007_food_releases.sql` is optional while that release remains available. Do not apply migration `006_curated_catalog.sql` again to this project; its columns and catalogue data are already present.
 
+## Live Demo
+
+- **Frontend:** https://talk4food-1.onrender.com
+- **Backend API:** https://talk4food.onrender.com
+- **API Health:** https://talk4food.onrender.com/health
+
 ## Architecture and verification
 
 React, TypeScript and Vite serve the UI. FastAPI and Pydantic handle catalog, assessment, OCR and claim endpoints. Open Food Facts supplies product data, Supabase optionally persists snapshots and recipes, and Gemini optionally extracts label text. Rules and scoring run in Python.
