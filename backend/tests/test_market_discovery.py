@@ -21,6 +21,29 @@ def page(products, count=None):
 
 
 class MarketDiscoveryTests(unittest.IsolatedAsyncioTestCase):
+    async def test_barcode_scanner_can_lookup_without_writing_the_catalog(self):
+        raw = record("1000000000011", "Scanned cereal", countries=[INDIA])
+
+        class DatabaseSpy:
+            def __init__(self):
+                self.saved = []
+
+            def find_products(self, **_):
+                return []
+
+            def save_products(self, products):
+                self.saved.extend(products)
+
+        database = DatabaseSpy()
+        catalog = Catalog(database, live_enabled=True)
+        async with httpx.AsyncClient(transport=httpx.MockTransport(lambda _: httpx.Response(200, json={"product": raw}))) as client:
+            result = await catalog.search(client, raw["code"], None, "", 1, 20, persist=False)
+
+        self.assertEqual([item.name for item in result.items], ["Scanned cereal"])
+        self.assertEqual(database.saved, [])
+        self.assertIsNotNone(catalog.get(result.items[0].id))
+        self.assertEqual(catalog.search_cache, {})
+
     async def test_india_market_ranks_first_across_pages_with_global_fallback_and_deduplication(self):
         first = record("1000000000001", "First cereal", brand="International brand", countries=[INDIA, UK])
         second = record("1000000000002", "Second cereal", countries=[INDIA])

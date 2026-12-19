@@ -11,8 +11,8 @@ import { buttonVariants } from '@/components/ui/primitives'
 export function ProductPage() {
   const { id = '' } = useParams()
   const query = useQuery({
-    queryKey: ['product', id],
-    queryFn: ({ signal }) => api.product(id, signal),
+    queryKey: ['archive-product', id],
+    queryFn: ({ signal }) => api.archiveProduct(id, signal),
   })
 
   return <div className="shell page">

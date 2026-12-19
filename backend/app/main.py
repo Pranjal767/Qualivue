@@ -1,6 +1,7 @@
 import asyncio
 import logging
 import os
+import ssl
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from typing import Annotated, Literal
@@ -68,6 +69,7 @@ async def lifespan(app: FastAPI):
     app.state.ocr_slots = asyncio.Semaphore(2)
     async with httpx.AsyncClient(
         timeout=httpx.Timeout(5, connect=3),
+        verify=ssl.create_default_context(),
         follow_redirects=True,
         headers={"User-Agent": "Talk4Food/0.1 (https://github.com/Pranjal767/Qualivue)"},
     ) as client:
@@ -185,6 +187,7 @@ async def products(
     brand: Annotated[str, Query(max_length=160)] = "",
     page: Annotated[int, Query(ge=1, le=100)] = 1,
     page_size: Annotated[int, Query(ge=1, le=30)] = 20,
+    persist: bool = True,
     catalog: Literal["demo"] | None = None,
 ):
     q = " ".join(q.split())
@@ -192,7 +195,8 @@ async def products(
     if (q and len(q) < 2) or not (q or category or brand):
         raise ApiError(422, "invalid_input", "Enter at least two characters or select a catalog filter.")
     return await request.app.state.catalog.search(
-        request.app.state.http, q, category, brand, page, page_size, demo_only=catalog == "demo",
+        request.app.state.http, q, category, brand, page, page_size,
+        demo_only=catalog == "demo", persist=persist,
     )
 
 

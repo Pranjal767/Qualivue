@@ -2,6 +2,8 @@
 
 Talk4Food helps Indian consumers investigate packaged-food labels before buying. Search by product, category, brand, or barcode, or upload a label photo and review its transcription. Reports show declared nutrition, ingredients, allergens, claim checks, standards comparisons, a nutrition rating, child guidance, and alternatives where available.
 
+The Food Scanner reads EAN and UPC barcodes from the camera or an uploaded package photo, then looks up the product. The label OCR flow drafts printed fields for review before analysis.
+
 ## Local setup in VS Code
 
 Open the repository root. Use Python 3.12, Node.js 22 or newer, and two PowerShell terminals.

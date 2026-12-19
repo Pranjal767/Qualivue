@@ -160,7 +160,7 @@ class Catalog:
             raise CatalogUnavailable
         self.search_requests.append(now)
 
-    async def _barcode_page(self, client, q, category, brand, page, page_size):
+    async def _barcode_page(self, client, q, category, brand, page, page_size, *, persist=True):
         if page > 1:
             return ProductPage(items=[], page=page, page_size=page_size, has_more=False, catalog_mode="live")
         key = (q, category, brand.casefold(), page, page_size)
@@ -175,15 +175,17 @@ class Catalog:
         products, more = await off.search(client, q, category, brand, page, page_size)
         if not products:
             return None
-        await run_in_threadpool(self._persist, products)
+        if persist:
+            await run_in_threadpool(self._persist, products)
         self._remember(products)
         result = ProductPage(items=products, page=page, page_size=page_size, has_more=more, catalog_mode="live")
-        self.search_cache[key] = (monotonic() + SEARCH_TTL, result)
-        while len(self.search_cache) > 128:
-            self.search_cache.popitem(last=False)
+        if persist:
+            self.search_cache[key] = (monotonic() + SEARCH_TTL, result)
+            while len(self.search_cache) > 128:
+                self.search_cache.popitem(last=False)
         return result
 
-    async def _discovery_page(self, client, q, category, brand, page, page_size):
+    async def _discovery_page(self, client, q, category, brand, page, page_size, *, persist=True):
         key = (q.casefold(), category, brand.casefold())
         found = self.discoveries.get(key)
         discovery = found[1] if found and found[0] > monotonic() else Discovery()
@@ -225,7 +227,7 @@ class Catalog:
         if not products and page == 1:
             return None
         unsaved = [product for product in products if product.id not in discovery.persisted]
-        if unsaved:
+        if persist and unsaved:
             await run_in_threadpool(self._persist, unsaved)
             discovery.persisted.update(product.id for product in unsaved)
         self._remember(products)
@@ -235,7 +237,7 @@ class Catalog:
             india_search_available=not discovery.india_unavailable,
         )
 
-    async def search(self, client, q, category, brand, page, page_size, *, demo_only=False):
+    async def search(self, client, q, category, brand, page, page_size, *, demo_only=False, persist=True):
         local, database_failed = await run_in_threadpool(
             self._local, category, q, brand, demo_only, limit=page * page_size + 1,
         )
@@ -252,9 +254,9 @@ class Catalog:
             async with self.upstream_lock:
                 try:
                     if off.BARCODE.fullmatch(q):
-                        result = await self._barcode_page(client, q, category, brand, page, page_size)
+                        result = await self._barcode_page(client, q, category, brand, page, page_size, persist=persist)
                     else:
-                        result = await self._discovery_page(client, q, category, brand, page, page_size)
+                        result = await self._discovery_page(client, q, category, brand, page, page_size, persist=persist)
                     if result is not None:
                         return result
                 except (httpx.HTTPError, ValueError, CatalogUnavailable):

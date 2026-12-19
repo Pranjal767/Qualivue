@@ -253,6 +253,10 @@ export const api = {
   catalogue: (signal?: AbortSignal) => request<Product[]>('/catalogue', { signal }),
   products: (params: string, signal?: AbortSignal) => request<ProductPage>('/products?' + params, { signal }),
   product: (id: string, signal?: AbortSignal) => request<ProductDetail>('/products/' + encodeURIComponent(id), { signal }),
+  archiveProduct: (id: string, signal?: AbortSignal) => request<ProductDetail>('/archive/products/' + encodeURIComponent(id), { signal }),
+  searchBarcode: (barcode: string, signal?: AbortSignal) => request<ProductPage>(
+    '/archive/products?' + new URLSearchParams({ q: barcode, page: '1', page_size: '10', persist: 'false' }).toString(), { signal },
+  ),
   extract: (file: File) => {
     const body = new FormData()
     body.append('image', file)

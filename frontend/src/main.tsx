@@ -1,7 +1,7 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { Menu, X, MessageCircle, Wheat } from 'lucide-react'
+import { Menu, X, ScanLine, Wheat } from 'lucide-react'
 import { MotionConfig } from 'framer-motion'
 import { BrowserRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router'
 import '@fontsource-variable/dm-sans'
@@ -15,10 +15,13 @@ import { useWatchAuth, WatchAuth } from './lib/watch-api'
 import { PhotoCredits } from '@/routes/photo-credits'
 import { Home } from '@/routes/explore'
 import { CoreSearch as SearchPage, CoreProduct } from '@/routes/core'
+import { ProductPage } from '@/routes/product'
+import { LabelPage } from '@/routes/label'
 import { Loading } from '@/components/status'
 import { buttonVariants } from '@/components/ui/primitives'
 
 const queryClient = new QueryClient({ defaultOptions: { queries: { staleTime: 60_000, retry: false } } })
+const FoodScannerPage = React.lazy(() => import('@/routes/scanner').then(module => ({ default: module.FoodScannerPage })))
 
 function Layout() {
   const location = useLocation()
@@ -64,9 +67,9 @@ function Layout() {
               </NavLink>
             ))}
           </nav>
-          <Link to="/?ask=1" className={buttonVariants({ className: 'report-action' })}>
-            <MessageCircle size={17} />
-            Ask FoodBot
+          <Link to="/scanner" className={buttonVariants({ className: 'report-action' })}>
+            <ScanLine size={17} aria-hidden="true" />
+            Food Scanner
           </Link>
           <button
             className="menu"
@@ -90,6 +93,9 @@ function Layout() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/search" element={<SearchPage />} />
+            <Route path="/scanner" element={<FoodScannerPage />} />
+            <Route path="/label" element={<LabelPage />} />
+            <Route path="/catalog/:id" element={<ProductPage />} />
             <Route path="/core/:code" element={<CoreProduct />} />
             <Route path="/products/:code" element={<CoreProduct />} />
             <Route path="/community/:section?" element={<Community />} />
