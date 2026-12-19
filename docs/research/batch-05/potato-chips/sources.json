@@ -1,0 +1,447 @@
+[
+  {
+    "id": "AUTO-461360d8ec0cf46e",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org › wiki › Potato",
+    "url": "https://en.wikipedia.org/wiki/Potato",
+    "snippet": "wikipedia.org https:// en.wikipedia.org › wiki › Potato Potato - Wikipedia Potatoes are underground stem tubers of the plant Solanum tuberosum, a perennial in the nightshade family Solanaceae. Wild … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:45:59.876501+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+      "(\"Potato chips\" OR \"potato crisps\") adulteration contaminants quality India",
+      "(\"Potato chips\" OR \"potato crisps\") laboratory testing report results India",
+      "(\"Potato chips\" OR \"potato crisps\") government FSSAI enforcement recall testing India",
+      "(\"Potato chips\" OR \"potato crisps\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:45:59.871223+00:00",
+      "content_type": "text/html",
+      "content_sha256": "da3d010dc14e483bd5485f879c11236aaee0eb9735aeb53fcda69fa556fe2d5a",
+      "text_excerpt": "Potato - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Etymology 2 Description 3 Phylogeny 4 History Toggle History subsection 4.1 Domestication 4.2 Spread 5 Breeding Toggle Breeding subsection 5.1 Varieties 5.2 Genetic engineering 6 Cultivation Toggle Cultivation subsection 6.1 Seed potatoes 6.2 Phases of growth 6.3 Pests and diseases 6.4 Harvest 6.5 Storage 7 Production 8 Effects of climate change on production Toggle Effects of climate change on production subsection 8.1 Predicted effects on pests and diseases 8.2 Adaptation strategies 9 Nutrition 10 Toxicity 11 Uses Toggle Uses subsection 11.1 Culinary 11.2 Other uses 12 Cultural significance Toggle Cultural significance subsection 12.1 In mythology 12.2 In art 12.3 In popular culture 13 See also 14 References 15 Further reading Toggle the table of contents Potato 191 languages Аԥсшәа Afrikaans Alemannisch አማርኛ Aragonés Ænglisc العربية الدارجة مصرى অসমীয়া Asturianu Atikamekw अवधी Azərbaycanca تۆرکجه Башҡортса Basa Bali Žemaitėška Bikol Central Беларуская (тарашкевіца) Беларуская Betawi Български বাংলা Brezhoneg Bosanski Буряад Català 閩東語 / Mìng-dĕ̤ng-ngṳ̄ Нохчийн Cebuano Tsetsêhestâhese کوردی Corsu Qırımtatarca Čeština Чӑвашла Cymraeg Dansk Deutsch Dolnoserbski Ελληνικά Emiliàn e rumagnòl Esperanto Español Eesti Euskara فارسی Fulfulde Suomi Français Nordfriisk Furlan Frysk Gaeilge 贛語 Kriyòl gwiyannen Gàidhlig Galego Avañe'ẽ गोंयची कोंकणी / Gõychi Konknni Bahasa Hulontalo ગુજરાતી Gaelg Hausa עברית हिन्दी Fiji Hindi Hrvatski Hornjoserbsce Kreyòl ayisyen Magyar Հայերեն Interlingua Bahasa Indonesia Ilokano ГӀалгӀай Ido Íslenska Italiano 日本語 Patois Jawa ქართული Qaraqalpaqsha Kabɩyɛ Tyap Kongo Kumoring Қазақша ಕನ್ನಡ 한국어 Перем коми کٲشُر Kurdî Коми Kernowek Кыргызча Latina Lëtzebuergesch Lingua Franca Nova Limburgs Ligure Lombard Lietuvių Latviešu Madhurâ Basa Banyumasan Malagasy Minangkabau Македонски മലയാളം Монгол ဘာသာမန် Bahasa Melayu မြန်မာဘာသာ Эрзянь مازِرونی Nāhuatl Napulitano Nedersaksies Plattdüütsch नेपाली नेपाल भाषा Nederlands Norsk nynorsk Norsk bokmål Occitan Livvinkarjala Ирон ਪੰਜਾਬੀ Kapampangan Picard Deitsch Pälzisch Polski Piemontèis پنجابی پښتو Português Runa Simi Română Руски Русский Русиньскый संस्कृतम् Саха тыла ᱥᱟᱱᱛᱟᱲᱤ Sardu Scots سنڌي Davvisámegiella Srpskohrvatski / српскохрватски Simple English Slovenčina سرائیکی Slovenščina Shqip Српски / srpski Sunda Svenska Kiswahili Ślůnski தமிழ் ತುಳು తెలుగు Тоҷикӣ ไทย ትግሬ Türkmençe Tagalog Lea faka-Tonga Türkçe Татарча / tatarça Тыва дыл ئۇيغۇرچە / Uyghurche Українська اردو Oʻzbekcha / ўзбекча Vepsän kel’ Tiếng Việt West-Vlams Winaray 吴语 მარგალური ייִדיש Yorùbá 閩南語 / Bân-lâm-gí 粵語 中文 IsiZulu Edit links Article Talk English Read View source View history Save Tools Tools move to sidebar hide Actions Read View source View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Abstract Wikipedia Wikimedia Commons Wikispecies Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Starchy tuber used as a staple food For other uses, see Potato (disambiguation) . Potato Potato cultivars appear in a variety of colors, shapes, and sizes. Scientific classification Kingdom: Plantae Clade : Tracheophytes Clade : Angiosperms Clade : Eudicots Clade : Asterids Order: Solanales Family: Solanaceae Genus: Solanum Species: S. tuberosum Binomial name Solanum tuberosum L. Synonyms see list The potato ( / p ə ˈ t eɪ t oʊ / ) is a starchy tuberous vegetable native to the Americas that is consumed as a staple food in many parts of the world. Potatoes are underground stem tubers of the plant Solanum tuberosum , a perennial in the nightshade family Solanaceae . Wild potato species can be found from the southern United States to southern Chile . Genetic studies show that the cultivated potato has a single origin, in the area of present-day southern Peru and extreme northwestern Bolivia . Potatoes were domesticated there about 7,000–10,000 years ago from a species in the S. brevicaule complex. Many varieties of the potato are cultivated in the Andes region of South America, where the species is indigenous . The Spanish introduced potatoes to Europe in the second half of the 16th century from the Americas. They are a staple food in many parts of the world and an integral part of much of the world's food supply . Following centuries of selective breeding , there are now over 5,000 different varieties of potatoes . The potato remains an essential crop in Europe, especially Northern and Eastern Europe, where per capita production is still the highest in the world, while the most rapid expansion in production during the 21st century was in southern and eastern Asia, with China and India leading the world production as of 2023. Like the tomato and the nightshades, the potato is in the genus Solanum . The aerial parts of the potato contain the toxin solanine . Normal potato tubers that have been grown and stored properly produce glycoalkaloids in negligible amounts, but if sprouts and potato skins are exposed to light, tubers can become toxic . Etymology The English word \"potato\" comes from Spanish patata , in turn from Taíno batata , which means \" sweet potato \", not the plant now known as simply \"potato\". [ 1 ] The name \"spud\" for a potato is from the 15th century spudde , a short and stout knife or dagger, probably related to Danish spyd , \"spear\". Through semantic change , the general sense of short and thick was transferred to the tuber from around 1840. [ 2 ] Description Morphology of the potato plant; tubers are forming from stolons . Potato plants are herbaceous perennials that grow up to one metre (three feet) high. The stems are hairy. The leaves have roughly four pairs of leaflets . The flowers range from white or pink to blue or purple; they are yellow at the centre, and are insect-pollinated. [ 3 ] The plant develops tubers to store nutrients. These are not roots but stems that form from thickened rhizomes at the tips of long thin stolons . On the surface of the tubers there are \"eyes,\" which act as sinks to protect the vegetative buds from which the stems originate. The \"eyes\" are arranged in helical form. In addition, the tubers have small holes that allow breathing, called lenticels . The lenticels are circular and their number varies depending on the size of the tuber and environmental conditions. [ 4 ] Tubers form in response to decreasing day length, although this tendency has been minimized in commercial varieties. [ 5 ] After flowering, potato plants produce small green fruits that resemble green cherry tomatoes , each containing about 300 very small seeds . [ 6 ] Phylogeny Like the tomato , potatoes belong to the genus Solanum , which is a member of the nightshade family, the Solanaceae . That is a diverse family of flowering plants, often poisonous, that includes the mandrake ( Mandragora ), deadly nightshade ( Atropa ), and tobacco ( Nicotiana ), as shown in the outline phylogenetic tree (many branches omitted). The most commonly cultivated potato is S. tuberosum ; there are several other species. [ 7 ] Solanaceae many garden flowers and other species Nicotiana (tobacco) Atropa (nightshades) Mandragora (mandrake) Capsicum (sweet and bell peppers) Solanum S. lycopersicum (tomato) S. tuberosum (cultivated potato) A variety of S. tuberosum tuberosum , the Chilean potato The major species grown worldwide is S. tuberosum (a tetraploid with 48 chromosomes ), and modern varieties of this species are the most widely cultivated. There are also ",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Potato",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "potato"
+      ],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-26c09d1d11d2d2fa",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.britannica.com",
+    "title": "britannica.com https:// www.britannica.com › plant › potato",
+    "url": "https://www.britannica.com/plant/potato",
+    "snippet": "britannica.com https:// www.britannica.com › plant › potato Potato | Vegetable, Tuber, Nutrition, Diseases, Origin, & Facts ... 1 Dec, 2026 · Potato is an annual plant in the nightshade family , grown for its starchy edible tubers. The potato is native to the … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:00.014533+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+      "(\"Potato chips\" OR \"potato crisps\") adulteration contaminants quality India",
+      "(\"Potato chips\" OR \"potato crisps\") laboratory testing report results India",
+      "(\"Potato chips\" OR \"potato crisps\") government FSSAI enforcement recall testing India",
+      "(\"Potato chips\" OR \"potato crisps\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.britannica.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-fcb4a5a428e70e4b",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.healthline.com",
+    "title": "healthline.com https:// www.healthline.com › nutrition › foods › potato es",
+    "url": "https://www.healthline.com/nutrition/foods/potatoes",
+    "snippet": "healthline.com https:// www.healthline.com › nutrition › foods › potato es Potatoes 101: Nutrition Facts, Health Benefits, and Types 22 Dec, 2025 · Potatoes are underground tubers that grow on the roots of the potato plant, Solanum tuberosum. This plant is from … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:01.248169+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+      "(\"Potato chips\" OR \"potato crisps\") adulteration contaminants quality India",
+      "(\"Potato chips\" OR \"potato crisps\") laboratory testing report results India",
+      "(\"Potato chips\" OR \"potato crisps\") government FSSAI enforcement recall testing India",
+      "(\"Potato chips\" OR \"potato crisps\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:46:01.243835+00:00",
+      "content_type": "text/html",
+      "content_sha256": "2ed70ddbf288d33e353724cd3118503405b4bdc2cccfedb69b84a18b9ccf6fb4",
+      "text_excerpt": "Potatoes 101: Nutrition Facts, Health Benefits, and Types Skip to main content Subscribe Health Conditions Health Conditions Alzheimer's Disease Breast Cancer Cancer Care Chronic Kidney Disease Chronic Obstructive Pulmonary Disease (COPD) Colon Cancer Digestive Health Eczema Eye Health Heart Health Menopause Mental Health Migraine Multiple Sclerosis (MS) Parkinson's Disease Psoriasis Rheumatoid Arthritis (RA) Sleep Health Type 2 Diabetes Weight Management Wellness Wellness Topics Allergies CBD Fitness Men's Wellness Mental Well-Being Nutrition Parenthood Sexual Health Skin Care Vitamins and Supplements Women's Wellness Medications Prescription Medications Botox Dupixent Eylea GLP-1s Repatha Rexulti Skyrizi Trintellix Ubrelvy Vraylar Product Reviews Product Reviews At-Home Testing CBD Fitness Men's Health Mental Health Nutrition Sleep Vitamins and Supplements Women's Health Resources Tools A1C Explorer Calorie Calculator Macronutrient Calculator Pill Identifier Sleep Calculator Engage Bezzy Communities Daily Dose Lessons GLP-1 Guide Health News Newsletters Recipes Video Library Join our community Follow Healthline on our socials for all things health. Find a Doctor FindCare Cardiology Dentistry Dermatology Neurology OB-GYN Orthopedic Surgery Pediatrics Primary Care Psychiatry Urology Search Healthline Subscribe Nutrition Meal Kits Overview Diets Meal Kits Prepared Meals Comparisons Grocery Delivery Special Diets Healthy Eating Food Freedom Conditions Feel Good Food Products Vitamins & Supplements Sustainability Weight Management Nutrition Evidence Based Potatoes 101: Nutrition Facts and Health Effects Medically reviewed by Jared Meacham, PhD., RD, CSCS — Written by Atli Arnarson BSc, PhD and Alyssa Northrop, MPH, RD, LMT — Updated on December 22, 2025 Nutrition Vitamins & minerals Plant compounds Benefits Safety Preparation Bottom line Potatoes contain vitamins and minerals, including vitamin C and potassium. They may provide health benefits, depending on how they are prepared. Potatoes are underground tubers that grow on the roots of the potato plant, Solanum tuberosum . This plant is from the nightshade family and related to tomatoes and tobacco. Native to South America, potatoes were brought to Europe in the 16th century and are now grown in countless varieties worldwide. They’re generally eaten boiled, baked, or fried and frequently served as a side dish or snack. Common potato-based foods and food products include french fries, potato chips, and potato flour. This article tells you everything you need to know about potatoes and their nutrition. Share on Pinterest Nutrition facts Cooked potatoes with the skin are a good source of many vitamins and minerals, such as potassium and vitamin C. Aside from being high in water when fresh, potatoes are primarily composed of carbs and contain moderate amounts of protein and fiber — but almost no fat. The nutrients found in 2/3 cup (100 grams) of boiled potatoes — cooked with the skin but without salt — are ( 1 ): Calories: 87 Water: 77% Protein: 1.9 grams Carbs: 20.1 grams Sugar: 0.9 grams Fiber: 1.8 grams Fat: 0.1 grams Carbs Potatoes are mainly composed of carbs , primarily in the form of starch. The carb content ranges from 60–80% of dry weight ( 2 ). Simple sugars — such as sucrose, glucose, and fructose — are also present in small amounts ( 1 ). Potatoes usually have a high glycemic index (GI), making them unsuitable for people with diabetes. The GI measures how foods affect your rise in blood sugar after a meal. However, some potatoes may be in the medium range — depending on the variety and cooking methods ( 3 , 4 ). Cooling potatoes after cooking may lessen their effect on blood sugar and lower their GI by 25–26% ( 4 , 5 ). Fibers Even though potatoes are not a high fiber food , they may provide a significant source of fiber for those who eat them regularly. The level of fiber is highest in the skin, which makes up 1–2% of the potato. In fact, dried skins are about 52% fiber ( 6 ). Potato fibers — such as pectin, cellulose, and hemicellulose — are mainly insoluble ( 7 ). They also contain varying amounts of resistant starch , a type of fiber that feeds the friendly bacteria in your gut and improves digestive health ( 8 ). Resistant starch can also improve blood sugar control, moderating your rise in blood sugar after meals ( 9 , 10 ). Compared with hot potatoes, cooled ones offer higher amounts of resistant starch ( 4 ). Protein Potatoes are low in protein , ranging from 1–2% when fresh and 8–9% by dry weight ( 1 , 11 ). In fact, compared with other common food crops — such as wheat, rice, and corn — potatoes have the lowest amount of protein. However, the protein quality of potatoes is very high for a plant — higher than that of soybeans and other legumes ( 12 ). The main protein in potatoes is called patatin, which may cause allergies in some people ( 13 ). SUMMARY Carbs are the main dietary component of potatoes. Cooling potatoes after boiling may increase the amount of resistant starch, which can improve gut health. Potatoes also contain small amounts of high quality protein. Vitamins and minerals Potatoes are a good source of several vitamins and minerals, particularly potassium and vitamin C. The levels of some vitamins and minerals drop during cooking, but this reduction can be minimized by baking or boiling them with the skin on. Potassium. The predominant mineral in potatoes, potassium is concentrated in the skin and may benefit heart health ( 2 , 14 ). Vitamin C. The main vitamin found in potatoes, vitamin C is significantly reduced with cooking — but leaving the skin on appears to reduce this loss ( 2 ). Folate. Concentrated in the peel, folate is mostly found in potatoes with colored flesh ( 15 , 16 ). Vitamin B6. A class of B vitamins involved in red blood cell formation, B6 is found in most foods. Deficiency is rare. SUMMARY Potatoes are a good source of several vitamins and minerals, including potassium, folate, and vitamins C and B6. Other plant compounds Potatoes are rich in bioactive plant compounds, which are mostly concentrated in the skin. Varieties with purple or red skin and flesh contain the highest amounts of polyphenols, a type of antioxidant ( 17 ). Chlorogenic acid. This is the main polyphenol in potatoes ( 17 ). Catechin. An antioxidant that accounts for about 1/3 of total polyphenol content, catechin is highest in purple potatoes ( 18 ). Lutein. Found in potatoes with yellow flesh, lutein is a carotenoid antioxidant that may boost eye health ( 19 , 20 ). Glycoalkaloids. A class of toxic phytonutrients produced by potatoes as a natural defense against insects and other threats, glycoalkaloids may have harmful effects in large amounts ( 21 ). SUMMARY Potatoes harbor some healthy antioxidants that are responsible for many of their health benefits and mostly concentrated in the skin. Health benefits of potatoes Potatoes with skin may offer a number of health benefits. Heart health Hypertension, a harmful condition characterized by abnormally high blood pressure, is one of the main risk factors for heart disease. Potatoes contain a number of minerals and plant compounds that may help lower blood pressure. The high potassium content of potatoes is particularly noteworthy. Several observational studies and randomized controlled trials link high potassium intake to a reduced risk of high blood pressure and heart disease ( 22 , 23 , 24 ). Other substances in potatoes that may promote lower blood pressure include chlorogenic acid and possibly kukoamines ( 25 ). Fullness and weight management Foods that are very filling may support weight management, prolonging the feeling of fullness after meals and reducing food and calorie intake ( 26 ). Relative to other carb-rich foods, potatoes are particularly filling . One older study of 40 common foods found potatoes to be the most filling ( 27 ). Another older trial in 11 men showed that eating boiled potatoes as a side with pork stea",
+      "page_count": null,
+      "final_url": "https://www.healthline.com/nutrition/foods/potatoes",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "RELEVANT_NOT_FULLY_VERIFIED",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "A product-specific phrase occurs in retrieved page text, but not in the opening page heading; relevance or context needs review.",
+      "product_form_terms_in_page_text": [
+        "potato chips"
+      ],
+      "related_terms_in_page_text": [
+        "potato"
+      ],
+      "publisher_domain_observed": "www.healthline.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-dbbbacb102f9d44e",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "hi.wikipedia.org",
+    "title": "wikipedia.org https://hi.wikipedia.org › wiki › आलू",
+    "url": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%B2%E0%A5%82",
+    "snippet": "wikipedia.org https://hi.wikipedia.org › wiki › आलू आलू - विकिपीडिया आलू एक सब्जी है। विज्ञान की दृष्टि से यह एक तना है। इसकी उद्गम स्थान दक्षिण अमेरिका का पेरू … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:02.333751+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Potato chips\" OR \"potato crisps\") FSSAI standards regulations amendments",
+      "(\"Potato chips\" OR \"potato crisps\") adulteration contaminants quality India",
+      "(\"Potato chips\" OR \"potato crisps\") laboratory testing report results India",
+      "(\"Potato chips\" OR \"potato crisps\") government FSSAI enforcement recall testing India",
+      "(\"Potato chips\" OR \"potato crisps\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:46:02.328847+00:00",
+      "content_type": "text/html",
+      "content_sha256": "c7a65045b21597c977f7294cff24dbed19adeb46c2d437b0d3bc9c845b15cdb5",
+      "text_excerpt": "आलू - विकिपीडिया सामग्री पर जाएँ मुख्य मेन्यू मुख्य मेन्यू साइडबार पर ले जाएँ छिपाएँ परिभ्रमण मुखपृष्ठ चौपाल हाल में हुए परिवर्तन हाल की घटनाएँ सामुदायिक प्रवेशद्वार दूतावास (Embassy) निर्वाचित विषयवस्तु यादृच्छिक लेख योगदान प्रयोगपृष्ठ नया लेख लिखें अनुरोध सहायता सहायता स्वशिक्षा अक्सर पूछे जाने वाले प्रश्न देवनागरी कैसे टाइप करें विशेष पृष्ठ खोजें खोजें दिखावट दान करें खाता बनाएँ लॉग-इन करें व्यक्तिगत उपकरण दान करें खाता बनाएँ लॉग-इन करें सामग्री साइडबार पर ले जाएँ छिपाएँ शुरुआत 1 इतिहास 2 निर्मित पकवान 3 आलू के अनोखे गुण 4 सन्दर्भ विषयसूची को टॉगल करें आलू 191 भाषाएँ Аԥсшәа Afrikaans Alemannisch አማርኛ Aragonés Ænglisc العربية الدارجة مصرى অসমীয়া Asturianu Atikamekw अवधी Azərbaycanca تۆرکجه Башҡортса Basa Bali Žemaitėška Bikol Central Беларуская (тарашкевіца) Беларуская Betawi Български বাংলা Brezhoneg Bosanski Буряад Català 閩東語 / Mìng-dĕ̤ng-ngṳ̄ Нохчийн Cebuano Tsetsêhestâhese کوردی Corsu Qırımtatarca Čeština Чӑвашла Cymraeg Dansk Deutsch Dolnoserbski Ελληνικά Emiliàn e rumagnòl English Esperanto Español Eesti Euskara فارسی Fulfulde Suomi Français Nordfriisk Furlan Frysk Gaeilge 贛語 Kriyòl gwiyannen Gàidhlig Galego Avañe'ẽ गोंयची कोंकणी / Gõychi Konknni Bahasa Hulontalo ગુજરાતી Gaelg Hausa עברית Fiji Hindi Hrvatski Hornjoserbsce Kreyòl ayisyen Magyar Հայերեն Interlingua Bahasa Indonesia Ilokano ГӀалгӀай Ido Íslenska Italiano 日本語 Patois Jawa ქართული Qaraqalpaqsha Kabɩyɛ Tyap Kongo Kumoring Қазақша ಕನ್ನಡ 한국어 Перем коми کٲشُر Kurdî Коми Kernowek Кыргызча Latina Lëtzebuergesch Lingua Franca Nova Limburgs Ligure Lombard Lietuvių Latviešu Madhurâ Basa Banyumasan Malagasy Minangkabau Македонски മലയാളം Монгол ဘာသာမန် Bahasa Melayu မြန်မာဘာသာ Эрзянь مازِرونی Nāhuatl Napulitano Nedersaksies Plattdüütsch नेपाली नेपाल भाषा Nederlands Norsk nynorsk Norsk bokmål Occitan Livvinkarjala Ирон ਪੰਜਾਬੀ Kapampangan Picard Deitsch Pälzisch Polski Piemontèis پنجابی پښتو Português Runa Simi Română Руски Русский Русиньскый संस्कृतम् Саха тыла ᱥᱟᱱᱛᱟᱲᱤ Sardu Scots سنڌي Davvisámegiella Srpskohrvatski / српскохрватски Simple English Slovenčina سرائیکی Slovenščina Shqip Српски / srpski Sunda Svenska Kiswahili Ślůnski தமிழ் ತುಳು తెలుగు Тоҷикӣ ไทย ትግሬ Türkmençe Tagalog Lea faka-Tonga Türkçe Татарча / tatarça Тыва дыл ئۇيغۇرچە / Uyghurche Українська اردو Oʻzbekcha / ўзбекча Vepsän kel’ Tiếng Việt West-Vlams Winaray 吴语 მარგალური ייִדיש Yorùbá 閩南語 / Bân-lâm-gí 粵語 中文 IsiZulu कड़ियाँ संपादित करें लेख संवाद हिन्दी पढ़ें सम्पादित करें इतिहास देखें सहेजें उपकरण उपकरण साइडबार पर ले जाएँ छिपाएँ क्रियाएँ पढ़ें सम्पादित करें इतिहास देखें सहेजें सामान्य यहाँ क्या जुड़ता है पृष्ठ से जुड़े बदलाव फ़ाइल अपलोड करें स्थायी कड़ी पृष्ठ की जानकारी यह लेख उद्धृत करें संक्षिप्त URL प्राप्त करें विरासती पार्सर में बदलें मुद्रण/निर्यात पुस्तक बनाएँ पीडीएफ़ रूप डाउनलोड करें प्रिन्ट करने लायक दूसरी परियोजनाओं में Abstract Wikipedia विकिमीडिया कॉमन्स विकिप्रजाति विकिडेटा आयटम दिखावट साइडबार पर ले जाएँ छिपाएँ मुक्त ज्ञानकोश विकिपीडिया से आलू एक सब्जी है। विज्ञान की दृष्टि से यह एक तना है। इसकी उद्गम स्थान दक्षिण अमेरिका का पेरू संदर्भ है। यह गेहूँ|गेहूं धान तथा मक्का के बाद सबसे ज्यादा उगाई जाने वाली फसल है। भारत में यह विशेष रूप से उत्तर प्रदेश में उगाया जाता है। यह जमीन के नीचे पैदा होता है। आलू के उत्पादन में चीन और रूस के बाद भारत तीसरे स्थान पर है।मथुरा-आगरा मार्ग के निकट, भारत में आलू की खेती इतिहास [ संपादित करें ] अमेरिकी वैज्ञानिकों ने एक अनुसंधान से यह निष्कर्ष निकाला कि पेरू के किसान आज से लगभग ७००० साल पहले से आलू उगा रहे हैं। सोलहवीं सदी में स्पेन ने अपने दक्षिण अमेरिकी उपनिवेशों से आलू को यूरोप पहुंचाया उसके बाद ब्रिटेन जैसे देशों ने आलू को दुनिया भर में लोकप्रिय बना दिया। आज भी आयरलैंड तथा रूस की अधिकांश जनता आलू पर निर्भर है। भारत में आलू पुर्तगालियो द्वारा लाया गया। भारत में यह सब से लोकप्रिय सब्जी है। इसे सभी प्रकार की सब्जियों के साथ मिला कर पका सकते हैं। निर्मित पकवान [ संपादित करें ] आलू से अनेक खाद्य सामग्री बनती है जैसे वड़ापाव , चाट , आलू भरी कचौड़ी , चिप्स, पापड़ , फ्रेंचफ्राइस, समोसा , टिक्की , चोखा आदि। आलू को अन्य सब्जियों के साथ मिला कर तरह-तरह के पकवान बनाये जाते हैं। कोल्ड स्टोरेज में संरक्षण हेतु जाती आलू की बोरियो से लदी ट्रालियां आलू के अनोखे गुण [ संपादित करें ] वैसे तो आलू भारत में ज़्यादातर लोगों की पसंदीदा सब्जी है लेकिन कई लोग इसे अधिक चर्बी वाला समझकर खाने से परहेज करते हैं। परंतु आलू में कुछ उपयोगी गुण भी हैं। आलू में विटामिन सी, बी कॉम्पलेक्स तथा आयरन , कैल्शियम, मैंगनीज, फास्फोरस तत्त्व होते हैं। इसके अलावा आलू में कई औषधीय गुण होने के साथ सौंदर्यवर्धक गुण भी है जैसे यदि त्वचा का कोई भाग जल जाता है उस पर कच्चा आलू कुचलकर तुरंत लगा देने से आराम मिलता है। [ 1 ] [ 2 ] सन्दर्भ [ संपादित करें ] भारत में मिलने वाले आलू। ↑ http://religion.bhaskar.com/news/yoga-ooh-these-unique-properties-of-potato-knowing-you-speak-the-same-3749152.html ↑ \"संग्रहीत प्रति\" . मूल से से 3 मई 2017 को पुरालेखित। . अभिगमन तिथि: 1 फ़रवरी 2015 . v t e सब्ज़ियाँ जड़ीय सब्ज़ियाँ आलू · प्याज़ · गाजर · मूली · शलजम · चुकंदर · अरबी हरी सब्ज़ियाँ हरी प्याज · फूल गोभी · बंद गोभी · लौकी · कुम्हड़ा · भिण्डी · बैंगन · शिमला मिर्च · धनिया फल रूपी सब्ज़ियाँ खीरा · टमाटर • पेठा (सब्जी) \" https://hi.wikipedia.org/w/index.php?title=आलू&oldid=6630670 \" से प्राप्त श्रेणियाँ : सब्ज़ी आलू छुपी हुई श्रेणी: साँचे के कॉल्स में नकली तर्कों का उपयोग करने वाले पृष्ठ अन्तिम परिवर्तन 09:34, 18 अक्टूबर 2026। पृष्ठ को Parsoid की मदद से रेंडर किया गया है। यह सामग्री क्रियेटिव कॉमन्स ऍट्रीब्यूशन/शेयर-अलाइक लाइसेंस के तहत उपलब्ध है; अन्य शर्ते लागू हो सकती हैं। विस्तार से जानकारी हेतु देखें उपयोग की शर्तें गोपनीयता नीति विकिपीडिया के बारे में अस्वीकरण कानूनी एवं सुरक्षा संपर्क आचार संहिता विकासक सांख्यिकी कुकी अभिव्यक्ति मोबाइल दृश्य खोजें खोजें विषयसूची को टॉगल करें आलू 191 भाषाएँ विषय जोड़ें",
+      "page_count": null,
+      "final_url": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%B2%E0%A5%82",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "potato"
+      ],
+      "publisher_domain_observed": "hi.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-8397a7258cbd9103",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Acrylamide in Potato Products in Poland from the Perspective of More than 20 Years of Monitoring Study.",
+    "url": "https://doi.org/10.3390/foods15193485",
+    "snippet": "The aim of this study was to analyse the results of nationwide monitoring programmes on acrylamide levels in potato products conducted between 2004 and 2025. This study also assessed the extent to which the legal provisions (10 January 2011, 2013/67/EU; 2017/2158) concerning indicative values and benchmark levels for acrylamide in food affected the levels detected. Data on acrylamide content in 1014 samples representing five groups of potato products were statistically analysed. The highest median acrylamide content was observed in potato crisps (347 µg/kg), followed by potato pancakes (338 µg/kg). The lowest median acrylamide content was found in potato crackers (25 µg/kg). These differences were statistically significant (<i>p</i> < 0.005). Over the study period, a significant (<i>p</i> < 0.05) reduction in acrylamide content was observed in potato crisps (more than twofold) and in French fries (by almost 40%). The greatest reductions were observed between the initial period (2004-2010) and the period following the implementation of the European Commission recommendations (2011-2017). During this time, acrylamide levels in potato crisps and French fries decreased by more than 60%, indicating the effective implementation of mitigation measures by manufacturers in the potato sector. However, the stabilisation observed in subsequent years suggests, as it appears, that the mitigation measures currently in place no longer enable further reductions in the acrylamide content in potato crisps and French fries.",
+    "publication_date": "2026-09-29",
+    "retrieved_at": "2026-12-18T20:46:04.245280+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Potato chips\" \"potato crisps\"",
+    "matched_queries": [
+      "\"Potato chips\" \"potato crisps\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: potato crisps."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-d36474c45905f023",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Moisture Sorption Behavior of Potato Crisps and Biscuits.",
+    "url": "https://doi.org/10.1111/1750-3841.71422",
+    "snippet": "Sorption isotherms were measured for potato crisps and digestive biscuits at 20°C and 30°C using a novel method, and water activity models were applied. The sorption properties of finished food products are rarely measured due to stability issues associated with oil content. The novel method presented in this study allows for the accurate quantification of the sorption properties and finished moisture contents of complex foods. The quantification of the sorption properties of potato crisps demonstrated that the sorption properties are not significantly affected by the frying process. The final packaged moisture content of potato crisps was measured to be 0.017 kg kg<sup>-1</sup> wet basis, with a calculated total heat of sorption of 5.2 × 10<sup>6</sup> J kg<sup>-1</sup>. The final packaged moisture content of biscuits was measured to be 0.025 kg kg<sup>-1</sup> wet basis, with a calculated total heat of sorption of 6.7 × 10<sup>6</sup> J kg<sup>-1</sup>. The presented moisture dependent heat of sorption is particularly useful when considering the design of drying equipment. The study affirms previous observations that the BET theoretical sorption model accurately describes the sorption monolayer content. It does not accurately describe the behavior of multilayer and condensation at higher moisture contents, a recognized limitation of the model. The Peleg equation, which is purely a mathematical curve-fitting model rather than a theoretical model, provided the best overall average fit, with an average mean relative error (MRE) of just 0.41%. PRACTICAL APPLICATIONS: This study presents a novel method for accurately measuring the sorption isotherms of finished products without the need for hazardous chemicals. New sorption data for potato crisps and biscuits are presented",
+    "publication_date": "2026-09-01",
+    "retrieved_at": "2026-12-18T20:46:04.245280+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Potato chips\" \"potato crisps\"",
+    "matched_queries": [
+      "\"Potato chips\" \"potato crisps\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: potato crisps."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-7c9e9bfdafea12ea",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Potentially toxic elements and physicochemical parameters of corn and potato chips consumed in Iraq: dietary exposure and health risk evaluation.",
+    "url": "https://doi.org/10.1080/10934529.2026.2737172",
+    "snippet": "Corn based and potato based chips are widely consumed snack foods that may act as unintended sources of potentially toxic element (PTE) exposure through raw material contamination, processing additives, and packaging. This study measured five PTEs (Cu, Ni, Zn, Mn, Fe), alongside pH, electrical conductivity, and total dissolved solids, in 30 chip samples (21 corn based, 9 potato based) from Iraqi markets using X-ray fluorescence spectrometry. Mean concentrations decreased in the order Fe > Zn > Cu > Mn > Ni for corn chips and Fe > Zn > Cu > Mn for potato chips. Fe ranged from 0.43-165.00 mgkg-1 in corn chips and 0.70-34.40 mgkg-1 in potato chips, exceeding the FAO/WHO permissible limit of 0.3 mgkg-1 in all samples; Mn exceeded its 0.2 mgkg-1 limit in most samples. Hazard quotients for Cu, Ni, Zn, and Mn stayed below 1.0, while Fe hazard quotients averaged 4.25-20.42. Cumulative hazard index values exceeded 1.0 for both groups (mean 4.37-21.45), with children more affected. Estimated cancer risk from Ni ranged from 1.62E-4 to 2.50E-4 for adults and 6.48E-4 to 1.0E-3 for children. Routine PTE monitoring is recommended to protect consumer health.",
+    "publication_date": "2026-09-24",
+    "retrieved_at": "2026-12-18T20:46:04.245280+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Potato chips\" \"potato crisps\"",
+    "matched_queries": [
+      "\"Potato chips\" \"potato crisps\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Potato chips."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-a0d50941813b97a5",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Metals, pesticides, and mycotoxins oral exposure via potato chips ingestion: A Monte Carlo-simulation risk assessment for Iranian consumers.",
+    "url": "https://doi.org/10.1016/j.toxrep.2026.102327",
+    "snippet": "This study assesses the risk associated with oral exposure to metals, pesticides, and mycotoxins through the consumption of potato chips among Iranian consumers using Monte Carlo simulation. At the 50th, 80th, and 90th centiles, the calculated non-carcinogenic Hazard Index (HI) indicated no evident risk for adults but a moderate risk for children concerning oral exposure to these substances. Under carcinogenic scenario, for adults, the mean Incremental Life Time Cancer Risk (ILCR) for arsenic (As) and cadmium (Cd) at these centiles exceeded 10<sup>-4</sup>, indicating potential regulatory concerns under conservative assumptions. Conversely, the mean ILCRs for nickel (Ni) ranged between 10<sup>-6</sup> and 10<sup>-4</sup> and for lead (Pb) were less than 10<sup>-6</sup>, falling within an acceptable range. For children, the mean ILCRs at these centiles for As, Cd, and Ni, also surpassed 10<sup>-4</sup>, reflecting potential regulatory concerns. The mean ILCR associated with lead exposure in children was comparable to those identified for adults. For both adults and children, the HI values associated with pesticides exposure at these centiles were indicative of a moderate risk. Importantly, the percentage of Tolerable Daily Intakes (TDIs) for mycotoxins oral exposure for both adults and children reached intolerable levels. Furthermore, with respect to the carcinogenic risks posed by aflatoxins (AFB1, AFB2, AFG1, and AFG2), a significantly elevated cumulative risk for children was calculated in comparison to adults. Stringent measures need to be implemented to mitigate the occurrence of the identified contaminants in potato chips, to reduce the oral exposure and potential risk associated, particularly given the widespread consumption of this popular snack by children.",
+    "publication_date": "2026-08-11",
+    "retrieved_at": "2026-12-18T20:46:04.245280+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Potato chips\" \"potato crisps\"",
+    "matched_queries": [
+      "\"Potato chips\" \"potato crisps\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Potato chips."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-18890c47acc3007d",
+    "product_id": "TF-P036",
+    "product_name": "Potato chips",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "A Systematic Review of the Factors Affecting the Rheological and Sensory Properties of Potato Chips.",
+    "url": "https://doi.org/10.1111/jtxs.70055",
+    "snippet": "Potato chips are one of the most popular and widely consumed snacks in the world, obtained by frying. Frying gives potato chips a specific flavor and texture. Texture plays an important role in consumer satisfaction. This process changes the nutritional value and structure of the product by absorbing fat into the product. Rheological properties are a subset of textural properties of foods that have many applications in the fields of food acceptance, processing and handling. Given the importance of understanding this for product quality, consumer satisfaction, and reduced production costs, this systematic review aimed to identify and analyze the key factors affecting the rheological and sensory properties of potato chips. In this systematic review study, after searching the PubMed, Science Direct, Web of Science, and Scopus databases using some keywords (namely potato chips, texture, crispness, rheology, sensory), and without limiting the year of publication until August 2025, 24 articles related to the objectives of the present study were collected and reviewed. Studies on the rheological and sensory properties of potato chips show that the crispness of these food products is strongly influenced by moisture content, frying conditions and internal structure of the chips. From a rheological point of view, potato chips exhibit brittle fracture behavior and instrumental tests (such as texture analysis and acoustic measurements) are closely related to the sensory perception of crispness. Sensory evaluations also emphasize consumer preference for chips with a golden yellow color, balanced saltiness, and a pleasant, savory flavor created through Maillard reactions during frying.",
+    "publication_date": "2026-02-01",
+    "retrieved_at": "2026-12-18T20:46:04.245280+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Potato chips\" \"potato crisps\"",
+    "matched_queries": [
+      "\"Potato chips\" \"potato crisps\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Potato chips."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

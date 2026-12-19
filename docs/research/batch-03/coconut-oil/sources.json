@@ -1,0 +1,426 @@
+[
+  {
+    "id": "AUTO-a3f6f0b7a3f7e229",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "coconutboard.gov.in",
+    "title": "coconutboard.gov.in https:// coconut board.gov.in › WebContent.aspx",
+    "url": "https://coconutboard.gov.in/WebContent.aspx",
+    "snippet": "coconutboard.gov.in https:// coconut board.gov.in › WebContent.aspx CDB - coconutboard.gov.in 20 hours ago · Coconut Development Board (CDB) is a statutory body established under the Ministry of Agriculture and Farmers … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:42:30.667909+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+      "(\"Coconut oil\" OR \"nariyal oil\") adulteration contaminants quality India",
+      "(\"Coconut oil\" OR \"nariyal oil\") laboratory testing report results India",
+      "(\"Coconut oil\" OR \"nariyal oil\") government FSSAI enforcement recall testing India",
+      "(\"Coconut oil\" OR \"nariyal oil\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:42:30.662654+00:00",
+      "content_type": "text/html",
+      "content_sha256": "b42ea6dc7e08345dc15522c2a5c2c6e3ff8d4f3f7c3906a81fafe459754075dc",
+      "text_excerpt": "CDB Last Updated : 18-12-2026 Dashboard | | हिन्दी | Frequently Asked Questions Menu About CDB Introduction Vision & Mission Mandate Functions Thrust Areas Achievements Technology Act & Rules Act Rules Regulations Conditions of Service Schedule 1 Schedule 2 Service Regulations Recruitment Regulations-New Recruitment Regulations Offices Charioteers Board Members Organogram Public Information Grievance Cell Right to Information Citizens' Charter Schemes Schemes Application Forms TMOC Units supported under TMOC TMOC Adoption Projects Search TMOC Research Projects Search Export Promotion Council Domestic/Int'l.Trade Fair Cultivation Cultivation practices of Coconut Staff Corner List of Employees Notice / Download Verify DSC online Logins AgriCoop Dashboard Employee Portal eHRMS 2.0 Parichay Login Journal Login Despatch Login AEP Login TMOC Login Download Journals Articles Application Forms Publications DSP Farms Mother SeedGarden search Tenders Vacancy Contact Us Close Menu Loading ... This site is designed, Content owned, maintained and updated by Coconut Development Board (Ministry of Agriculture & Farmers Welfare, Govt. of India) , Kochi-India. Hosted by National Informatics Centre . All queries / comments regarding the content on this site may be sent to cdb-kochi(at)coconutboard(dot)gov(dot)in",
+      "page_count": null,
+      "final_url": "https://coconutboard.gov.in/WebContent.aspx",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "coconut"
+      ],
+      "publisher_domain_observed": "coconutboard.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-c393fbde9266306f",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.m.wikipedia.org",
+    "title": "wikipedia.org https://en.m. wikipedia.org  › wiki › Coconut",
+    "url": "https://en.m.wikipedia.org/wiki/Coconut",
+    "snippet": "wikipedia.org https://en.m. wikipedia.org  › wiki › Coconut Coconut - Wikipedia Mature coconuts can be processed for oil and coconut milk from the flesh, charcoal from the hard shell, and coir from the fibrous … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:42:31.611247+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+      "(\"Coconut oil\" OR \"nariyal oil\") adulteration contaminants quality India",
+      "(\"Coconut oil\" OR \"nariyal oil\") laboratory testing report results India",
+      "(\"Coconut oil\" OR \"nariyal oil\") government FSSAI enforcement recall testing India",
+      "(\"Coconut oil\" OR \"nariyal oil\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:42:31.604895+00:00",
+      "content_type": "text/html",
+      "content_sha256": "5029eb7416e5d1ff83758a533dd7ec4664b7f84c3008f70e1c06ed8fb27c0552",
+      "text_excerpt": "Coconut - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Description Toggle Description subsection 1.1 Inflorescence 1.2 Fruit 1.3 Roots 2 Taxonomy Toggle Taxonomy subsection 2.1 Taxonomic history 2.2 Etymology 3 Origins Toggle Origins subsection 3.1 Fossil history 3.2 Phylogeny 3.3 Human dispersal 3.4 Domestication 4 Distribution and habitat 5 Cultivation Toggle Cultivation subsection 5.1 Pests and diseases 5.2 Cultivars 5.3 Breeding 5.4 Harvesting 5.5 Production 6 Health concerns Toggle Health concerns subsection 6.1 Cardiovascular disease 7 Uses Toggle Uses subsection 7.1 Nutrition 7.2 Culinary 7.3 Oil 7.4 Non-food uses 8 In culture Toggle In culture subsection 8.1 Myths and legends 8.2 Early history 9 See also 10 References Toggle References subsection 10.1 Sources 11 External links Toggle the table of contents Coconut 34 languages Obolo অসমীয়া Asturianu Български Català Čeština Español Eesti Suomi Fɔ̀ngbè Français Galego Bahasa Hulontalo Hausa Bahasa Indonesia 日本語 La .lojban. Қазақша 한국어 کٲشُر Basa Banyumasan Malagasy മലയാളം မြန်မာဘာသာ Li Niha Nederlands Norsk nynorsk Norsk bokmål Shqip Српски / srpski ತುಳು Тоҷикӣ Tagalog Vahcuengh Edit links Article Talk English Read View source View history Save Tools Tools move to sidebar hide Actions Read View source View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Wikimedia Commons Wikibooks Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Species of plant in the palm family This article is about the plant. For other uses, see Coconut (disambiguation) . \"Coconut tree\" redirects here. For other uses, see Coconut Tree (disambiguation) . Coconut Temporal range: 55–0 Ma PreꞒ Ꞓ O S D C P T J K Pg N Early Eocene – Recent Scientific classification Kingdom: Plantae Clade : Tracheophytes Clade : Angiosperms Clade : Monocots Clade : Commelinids Order: Arecales Family: Arecaceae Subfamily: Arecoideae Tribe: Cocoseae Subtribe: Attaleinae Genus: Cocos L. Species: C. nucifera Binomial name Cocos nucifera L. Synonyms [ 1 ] Coccus Mill. Calappa Steck Coccos Gaertn. The coconut ( Cocos nucifera ) is a member of the palm family ( Arecaceae ) and the only living species of the genus Cocos . [ 1 ] The term \"coconut\" (or the archaic \" cocoanut \") [ 2 ] can denote the whole coconut palm tree or the large hard fruit . Originally native to the Southeast Asia , New Guinea , and the Southwestern Pacific , they are ubiquitous in coastal tropical regions. The coconut tree provides food, fuel, cosmetics, folk medicine, and building materials. The inner flesh of the mature fruit forms a regular part of the diets of many people in the tropics and subtropics . Coconut endosperm contains a large quantity of a liquid, \" coconut water \". Mature coconuts can be processed for oil and coconut milk from the flesh, charcoal from the hard shell, and coir from the fibrous husk . Dried coconut flesh is called copra , and the oil and milk derived from it are commonly used in cooking and in soaps and cosmetics. Sweet coconut sap can be made into drinks or fermented into palm wine or coconut vinegar . The hard shells, fibrous husks and long pinnate leaves are used to make products for furnishing and decoration. The coconut has cultural and religious significance for many Austronesian peoples , appearing in their mythologies, songs, and oral traditions. It also has religious significance in South Asian cultures, where it is used in Hindu rituals, including weddings and worship . Cocos -like fossils have been recovered from New Zealand and India . Genetic studies identify the coconut's center of origin as the Central Indo-Pacific , where it has its greatest genetic diversity. It was domesticated by Austronesian peoples in Island Southeast Asia and spread during the Neolithic via their seaborne migrations as far east as the Pacific Islands , and as far west as Madagascar . The species played a critical role in their long sea voyages by providing a portable source of food and water, as well as building materials for outrigger boats . Coconuts were spread much later along the coasts of the Indian and Atlantic Oceans by South Asian, Arab, and, from the 16th century, European sailors. Based on these introductions, the species can be divided into Pacific and Indo-Atlantic types. The Indo-Atlantic type was introduced to the Americas during the colonial era in the Columbian exchange . Trees can grow up to 30 meters (100 feet) tall and can yield up to 75 fruits per year, though fewer than 30 is more typical. They are intolerant to cold and prefer copious precipitation and full sunlight. Many insect pests and diseases affect commercial production. In 2024, world production of coconuts was 65.5 million tonnes , with 73% of the total produced by Indonesia , India , and the Philippines . Description Cocos nucifera is a large palm, growing up to 30 meters (100 feet) tall, with pinnate leaves 4–6 m (13–20 ft) long, and pinnae 60–90 centimeters (2–3 ft) long; old leaves break away cleanly, leaving the trunk smooth. [ 3 ] On fertile soil, a tall coconut palm tree produces around 80 fruits per year; new varieties may be able to yield as many as 150 per year. [ 4 ] In India, average production is over 8,000 nuts per hectare per year. [ 5 ] Tall varieties produce their first fruit in 6 to 10 years, and live for 60 to 100 years; dwarf varieties become productive more quickly, but have a shorter lifespan. [ 6 ] Inflorescence The coconut is monoecious , meaning that both male and female flowers grow on the same tree, in its case in the same inflorescence . [ 7 ] [ 8 ] It is possible that the species in addition occasionally has bisexual flowers. [ 9 ] The female flower is much larger than the male flower. [ 8 ] Mature trees grow continuously, producing leaves, flowers, and fruit all year round. It takes some 14 months for each flower primordium to develop into an inflorescence , botanically a spadix inside a sheathing spathe . A healthy tree can produce up to 15 inflorescences per year, staggered so that there is always a mature one with others in different stages of development. [ 10 ] [ 11 ] It takes 11 months from the opening of the female flowers to the time of harvest. [ 12 ] Coconut palms are largely cross- pollinated , although most dwarf varieties are self-pollinating. [ 13 ] Habit Leaves Inflorescence unfurling with male and female flowers Tree with fruit Seed germinating in sand, Hawaii Fruit Composition of a Bido coconut [ 14 ] Component Mass/kg Husk 2.033 Nut 1.125 of which Shell 0.359 Juice 0.492 Meat 0.477 Total 3.158 Botanically , the coconut fruit is a drupe , not a true nut . [ 15 ] Like other fruits, it has three layers : the exocarp , mesocarp , and endocarp . The exocarp is the glossy outer skin, usually yellow-green to yellow-brown in color. The mesocarp is composed of a fiber , called coir , which has many traditional and commercial uses. The exocarp and the mesocarp make up the \"husk\" of the coconut, while the endocarp makes up the hard coconut \"shell\". The endocarp is around 4 millimeters ( 1 ⁄ 8 inch) thick and has three distinctive germination pores ( micropyles ) on the distal end. Two of the pores are plugged (the \"eyes\"), while one is functional. [ 16 ] [ 17 ] The interior of the endocarp is hollow and is lined with a thin brown seed coat , some 0.2 mm ( 1 ⁄ 64 in) thick. The endocarp is initially filled with a liquid endosperm (the coconut water ). The liquid contains many free cell nuclei (it is multinucleate ) d",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Coconut",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "coconut"
+      ],
+      "publisher_domain_observed": "en.m.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-d7a4557918b9121a",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "coconut.naturalproducts.net",
+    "title": "naturalproducts.net https:// coconut .naturalproducts.net",
+    "url": "https://coconut.naturalproducts.net/",
+    "snippet": "naturalproducts.net https:// coconut .naturalproducts.net Welcome - COCONUT Facilitating natural product research through data and tools while upholding FAIR principles for Research Data Management.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:42:33.155275+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+      "(\"Coconut oil\" OR \"nariyal oil\") adulteration contaminants quality India",
+      "(\"Coconut oil\" OR \"nariyal oil\") laboratory testing report results India",
+      "(\"Coconut oil\" OR \"nariyal oil\") government FSSAI enforcement recall testing India",
+      "(\"Coconut oil\" OR \"nariyal oil\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:42:33.149870+00:00",
+      "content_type": "text/html",
+      "content_sha256": "d3f297c12d8e094e85c57677f091577469b79584dc5cfc4905f345a7c706fdb8",
+      "text_excerpt": "Welcome - COCONUT Open main menu Search Collections Docs Docs Documentation Submission REST API Codebase Statistics Service health About us Download Log in → Close menu Search Collections Documentation REST API Codebase About us Download Statistics Service health Log in Loading Issue Tracker View on Github © 2026 COCONUT. All rights reserved. Terms of Service and Privacy Policy This website requires cookies, and the limited processing of your personal data in order to function. By using the site you are agreeing to this as outlined in our Privacy Notice and Terms of Use . I agree, Dismiss this banner",
+      "page_count": null,
+      "final_url": "https://coconut.naturalproducts.net/",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "coconut"
+      ],
+      "publisher_domain_observed": "coconut.naturalproducts.net",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-f21935e0766232e5",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.britannica.com",
+    "title": "britannica.com https:// www.britannica.com  › plant › coconut",
+    "url": "https://www.britannica.com/plant/coconut",
+    "snippet": "britannica.com https:// www.britannica.com  › plant › coconut Coconut | Description, Uses, & Facts | Britannica 31 Oct, 2026 · Coconuts probably originated somewhere in Indo-Malaya and are one of the most important crops of the tropics. … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:42:33.865425+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Coconut oil\" OR \"nariyal oil\") FSSAI standards regulations amendments",
+      "(\"Coconut oil\" OR \"nariyal oil\") adulteration contaminants quality India",
+      "(\"Coconut oil\" OR \"nariyal oil\") laboratory testing report results India",
+      "(\"Coconut oil\" OR \"nariyal oil\") government FSSAI enforcement recall testing India",
+      "(\"Coconut oil\" OR \"nariyal oil\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.britannica.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-11232ef22cba08cc",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Exploring deep learning potential to authenticate vegetable oils and detect fraud using a micro-spectroscopic technique and chemometrics.",
+    "url": "https://doi.org/10.1039/d6ay00555a",
+    "snippet": "Ensuring the authenticity of edible oils remains a critical challenge in food supply chains, particularly for high-value products susceptible to adulteration. This study investigated the potential of portable near-infrared (NIR) microspectroscopy (750-1050 nm) combined with chemometric and machine learning approaches for the authentication and fraud detection of virgin coconut oil (VCO), coconut oil (CO), palm kernel oil (PKO), and groundnut oil (GNO). NIR spectral fingerprints were acquired using an SCiO portable spectrometer and analysed using both classification and quantification models. For qualitative discrimination, several pattern recognition algorithms, including <i>k</i>-nearest neighbour (KNN), linear discriminant analysis (LDA), support vector machine (SVM), and artificial neural network (NN), were evaluated. The results demonstrated a clear spectral differentiation among the oil types. The NN model achieved the best classification performance, yielding 100% accuracy for the calibration set and 97.19% accuracy for the independent prediction set, outperforming KNN, LDA, and SVM models. For quantitative analysis, partial least squares regression (PLSR) models were developed to predict the level of adulteration of virgin coconut oil with coconut oil. Different variable selection and preprocessing strategies, including backward interval partial least squares (BiPLS), successive projections algorithm (SPA-PLS), and standard normal variate (SNV-PLS), were compared in this study. Among the evaluated models, the SNV-PLS approach provided the best predictive performance, achieving a coefficient of determination (<i>R</i><sup>2</sup>) of 0.97, indicating an excellent agreement between the reference and predicted values. The findings demonstrate that portable NIR micro",
+    "publication_date": "2026-08-20",
+    "retrieved_at": "2026-12-18T20:42:33.865425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Coconut oil\" \"nariyal oil\"",
+    "matched_queries": [
+      "\"Coconut oil\" \"nariyal oil\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Coconut oil."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-11232ef22cba08cc",
+            "AUTO-f3625ba128124bc0"
+          ],
+          "product_ids": [
+            "TF-P012",
+            "TF-P013"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-11232ef22cba08cc",
+            "AUTO-f3625ba128124bc0"
+          ],
+          "product_ids": [
+            "TF-P012",
+            "TF-P013"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-71aa0a4aa58a1de4",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial.",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2026.48093",
+    "snippet": "<h4>Importance</h4>Late-onset sepsis remains a major cause of mortality and morbidity in extremely preterm infants despite advances in neonatal intensive care. Coconut oil skin care has been increasingly adopted in neonatal intensive care units (NICUs) despite limited high-quality evidence regarding efficacy and safety.<h4>Objective</h4>To determine whether routine coconut oil skin care reduces late-onset sepsis in extremely preterm infants.<h4>Design, setting, and participants</h4>This open-label, cluster-randomized clinical trial was conducted from March 1, 2022, to August 31, 2024, at 17 tertiary NICUs in Australia and New Zealand participating in the Australian and New Zealand Neonatal Network. Eligible infants were born at less than 28 weeks' gestation and cared for at participating NICUs. Data were analyzed from November 3, 2025, to September 23, 2026.<h4>Interventions</h4>NICUs were allocated to routine skin care or routine coconut oil skin care using covariate-constrained cluster randomization. Coconut oil was initiated within 24 hours of birth and continued until NICU discharge or transfer.<h4>Main outcomes and measures</h4>The primary outcome was late-onset sepsis, defined as culture-positive infection with onset after age 48 hours, systemic signs, and antibiotic treatment for at least 5 days or associated death, assessed until NICU discharge.<h4>Results</h4>Of 1547 enrolled infants at 17 NICUs, 1479 eligible infants (mean [SD] gestational age, 26.0 [1.4] weeks; median [IQR] birth weight, 818 [670-990] g; 801 [54.2%] male) alive at 48 hours were included in the primary analysis, including 851 control infants from 8 NICUs and 628 intervention infants from 9 NICUs. Late-onset sepsis occurred in 206 control infants (24.2%) vs 159 intervention infants (25.3%) (adj",
+    "publication_date": "2026-12-01",
+    "retrieved_at": "2026-12-18T20:42:33.865425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Coconut oil\" \"nariyal oil\"",
+    "matched_queries": [
+      "\"Coconut oil\" \"nariyal oil\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Coconut oil."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-e5d84b18d5021994",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "\"Comparative performance evaluation of ZnO-coconut oil nanofluids stabilized with PVP, SDS and EBT surfactants for sustainable applications\".",
+    "url": "https://doi.org/10.1186/s11671-026-05087-3",
+    "snippet": "This research work show case the fabrication and characterization of coconut oil-based nanofluids with zinc oxide (ZnO) nanoparticles dispersed in it and stabilized with three different surfactants - polyvinylpyrrolidone (PVP), sodium dodecyl sulphate (SDS) and Eriochrome Black T (EBT) at three different loading of 0.5, 1.0 and 1.5 wt%. Total nine nanofluid samples were prepared in controlled process via magnetic stirring. The samples were characterized using thermophysical, thermal safety and Fourier transform infrared spectroscopy (FTIR) test. Every test was repeated 3 times within three hours of sample preparation. With 1.5 wt% of ZnO and 1.5 wt% of EBT nanofluid sample has shown highest thermal conductivity of 1.139 W/mK, which is enhancement of 439% over pure coconut oil, with slight raise in viscosity and noticeable raise in flash and fire point. This demonstrates a significant increase in heat transfer ability and thermal safety. For confirmation of good colloidal stability 7 days photographic assessment was done. Systematic, side by side comparison of polymeric, anionic and chelating surfactants in ZnO-coconut oil nanofluids is the key novelty of this research work. This work gives reference for designing high performance, biodegradable nano cutting fluids for sustainable manufacturing objectives.",
+    "publication_date": "2026-10-27",
+    "retrieved_at": "2026-12-18T20:42:33.865425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Coconut oil\" \"nariyal oil\"",
+    "matched_queries": [
+      "\"Coconut oil\" \"nariyal oil\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Coconut oil."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-6af9a7d4db99a3e8",
+    "product_id": "TF-P013",
+    "product_name": "Coconut oil",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Beyond the hype: Exploring online health information on coconut oil consumption in a global perspective.",
+    "url": "https://doi.org/10.1017/s1368980026104017",
+    "snippet": "<h4>Objective</h4>Online nutrition information substantially influences dietary behaviors. Despite evidence of coconut oil's unfavorable health effects, the accuracy of online content remain uncertain, particularly concerning cardiometabolic outcomes. We aim to analyze the quality and accuracy of online information regarding coconut oil's effect on cardiometabolic health.<h4>Design</h4>Structured Google searches for \"coconut oil and health\" assessed web pages' position toward coconut oil consumption (encouraging, discouraging, neutral) and claimed cardiometabolic benefits. Websites were independently reviewed to evaluate cardiometabolic outcomes (e.g., lipid profile, weight change, glycemic control) in two separate search rounds.<h4>Setting</h4>Websites from six countries (Australia, Brazil, India, South Africa, the United Kingdom, and the United States).<h4>Participants</h4>A total of 976 webpages discussing coconut oil consumption as food or supplement.<h4>Results</h4>Among assessed pages, 59.5% encouraged coconut oil intake, 25.3% discouraged it and 15.2% were neutral. Among pages expressing a clear position, lipid profile improvement (60.7% in first search and 34.9% in the total) and weight loss (60.2% and 45.5%) were the most frequently cited benefits. Citing official health entities' positions was associated with a lower likelihood of promoting consumption (PR=0.245, 95% CI 0.183-0.329, p<0.001 in the total search). Conversely, Indian-origin (PR=1.181, 95%CI 1.115-1.325, p<0.001) and commercial websites (PR=1.150, 95%CI 1.087-1.217, p<0.001) were significantly more likely to promote consumption.<h4>Conclusions</h4>This study highlights the inaccuracy of online information about coconut oil and reveals structural vulnerabilities in digital nutrition communication,",
+    "publication_date": "2026-11-26",
+    "retrieved_at": "2026-12-18T20:42:33.865425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Coconut oil\" \"nariyal oil\"",
+    "matched_queries": [
+      "\"Coconut oil\" \"nariyal oil\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Coconut oil."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

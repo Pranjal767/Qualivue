@@ -1,15 +1,1202 @@
 [
   {
-    "id":"B-S001",
-    "source_type":"government_standard",
-    "organization":"Food Safety and Standards Authority of India",
-    "title":"Chapter 2.4 Cereals and Cereal Products",
-    "url":"https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals%20and%20Cereal%20products.pdf",
-    "effective_date":"2023-10-05",
-    "retrieved_at":"2026-12-19",
-    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
-    "evidence_verification_status":"VERIFIED_PRIMARY_SOURCE",
-    "publication_status":"published",
-    "notes":"Primary FSSAI PDF downloaded and text-extracted. Section 2.4.4 defines Besan."
+    "id": "B-S001",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Chapter 2.4 Cereals and Cereal Products",
+    "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals%20and%20Cereal%20products.pdf",
+    "effective_date": "2023-10-05",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Primary FSSAI PDF downloaded and text-extracted. Section 2.4.4 defines Besan."
+  },
+  {
+    "id": "AUTO-ca0102f370374bf6",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.hellomagazine.com",
+    "title": "hellomagazine.com https://www.hellomagazine.com › tags › recipes",
+    "url": "https://www.hellomagazine.com/tags/recipes",
+    "snippet": "hellomagazine.com https://www.hellomagazine.com › tags › recipes Recipes: Simple and easy recipes - HELLO! 26 Nov, 2026 · Recipes: for kids, cakes, chicken, mince, salmon, pizza, pasta and more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.572090+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.hellomagazine.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-03bdaa5a91789d0e",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.hellomagazine.com",
+    "title": "hellomagazine.com https://www.hellomagazine.com",
+    "url": "https://www.hellomagazine.com/",
+    "snippet": "hellomagazine.com https://www.hellomagazine.com HELLO! - Daily royal, celebrity, fashion, beauty & lifestyle news 20 hours ago · HELLO! brings you the latest celebrity & royal news from the UK & around the world, magazine exclusives, fashion, … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.572090+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.hellomagazine.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-3f06fd50e419ac07",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "royalclub.hellomagazine.com",
+    "title": "hellomagazine.com https://royalclub.hellomagazine.com",
+    "url": "https://royalclub.hellomagazine.com/",
+    "snippet": "hellomagazine.com https://royalclub.hellomagazine.com The HELLO! Royal Club | Substack 9 Dec, 2023 · Interactive royal community offering behind-the-scenes stories, unmissable insights, and an illustrious Inner Circle – … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.572090+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "royalclub.hellomagazine.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-86c6fe748dc635c4",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.hellomagazine.com",
+    "title": "hellomagazine.com https://www.hellomagazine.com › cuisine",
+    "url": "https://www.hellomagazine.com/cuisine",
+    "snippet": "hellomagazine.com https://www.hellomagazine.com › cuisine Food - News, Recipes, Diets and features | HELLO! Food and cooking tips, news, cuisine ideas, diet recipes and more on HELLO!",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.572090+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.hellomagazine.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-2bb52e6ddeadf040",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.hellomagazine.com",
+    "title": "hellomagazine.com https://www.hellomagazine.com › podcasts",
+    "url": "https://www.hellomagazine.com/podcasts",
+    "snippet": "hellomagazine.com https://www.hellomagazine.com › podcasts Podcasts - exclusive royal interviews and latest celeb news | HELLO! Listen to our exclusive interviews, the scoops on the biggest royal events and all the latest celebrity news.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.572090+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.hellomagazine.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-5e99c5ba994864aa",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › accounts › community-video",
+    "url": "https://support.google.com/accounts/community-video/337807177/how-to-try-google-account-access-recovery-using-the-troubleshooter?hl=en",
+    "snippet": "google.com https://support.google.com › accounts › community-video How To Try Google Account Access Recovery Using The Troubleshooter 12 Apr, 2025 · Learn how to recover access to your Google Account using the Troubleshooter tool in a self-service process.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.572090+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-8883bea79f60fddb",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › accounts › answer",
+    "url": "https://support.google.com/accounts/answer/15277265?hl=nl",
+    "snippet": "google.com https://support.google.com › accounts › answer Wat is een Google-account? - Google-account Help Met een Google-account kun je een e-mailadres en wachtwoord of toegangssleutel gebruiken voor toegang tot de meeste producten … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.572090+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-39f143629bc9f238",
+            "AUTO-4518db55404df24d",
+            "AUTO-6739df83d63ab9c6",
+            "AUTO-8883bea79f60fddb",
+            "AUTO-8b01a3c4aaa57588",
+            "AUTO-af9e2592c957a0db"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P010",
+            "TF-P012",
+            "TF-P024"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-39f143629bc9f238",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › accounts › answer",
+    "url": "https://support.google.com/accounts/answer/185833?hl=en-GB",
+    "snippet": "google.com https://support.google.com › accounts › answer Sign in with app passwords - Google Account Help To help protect your account, we revoke your app passwords when you change your Google Account password. To continue to use … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-39f143629bc9f238",
+            "AUTO-4518db55404df24d",
+            "AUTO-6739df83d63ab9c6",
+            "AUTO-8883bea79f60fddb",
+            "AUTO-8b01a3c4aaa57588",
+            "AUTO-af9e2592c957a0db"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P010",
+            "TF-P012",
+            "TF-P024"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-93302f6f7dbb4a63",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › accounts",
+    "url": "https://support.google.com/accounts?hl=fil",
+    "snippet": "google.com https://support.google.com › accounts Google Account Tulong Opisyal na Google Account Help Center kung saan makakahanap ka ng mga tip at tutorial sa paggamit ng produkto at iba pang mga … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-af9e2592c957a0db",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › accounts › answer",
+    "url": "https://support.google.com/accounts/answer/27441?co=GENIE.Platform%3DDesktop&hl=it-it",
+    "snippet": "google.com https://support.google.com › accounts › answer Crea un Account Google Importante: quando crei un Account Google per la tua attività, puoi attivare la personalizzazione dell'attività. L'account aziendale … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-39f143629bc9f238",
+            "AUTO-4518db55404df24d",
+            "AUTO-6739df83d63ab9c6",
+            "AUTO-8883bea79f60fddb",
+            "AUTO-8b01a3c4aaa57588",
+            "AUTO-af9e2592c957a0db"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P010",
+            "TF-P012",
+            "TF-P024"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-b1c205482faf9601",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "gemini.google.com",
+    "title": "google.com https:// gemini . google .com",
+    "url": "https://gemini.google.com/",
+    "snippet": "google.com https:// gemini . google .com ‎ Google Gemini Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "gemini.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-872ae0315ad032b3",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "gemini.google",
+    "title": "gemini.google https:// gemini . google › about",
+    "url": "https://gemini.google/about",
+    "snippet": "gemini.google https:// gemini . google › about Gemini – Your AI assistant from Google Think deeper with Gemini 4 Neon, Google's frontier model. Explore real-time conversational Gemini Live, handle daily tasks, and turn … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "gemini.google",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b335e2fb5c4d6df8",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "gemini.google",
+    "title": "gemini.google https:// gemini . google › in › about",
+    "url": "https://gemini.google/in/about?hl=en-IN",
+    "snippet": "gemini.google https:// gemini . google › in › about Gemini – Your AI assistant from Google Think deeper with Gemini 4 Neon, Google's frontier AI model. Explore real-time conversational Gemini Live, handle daily tasks and … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "gemini.google",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-c72cda4c39ea45aa",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "deepmind.google",
+    "title": "deepmind.google https://deepmind. google › models › gemini",
+    "url": "https://deepmind.google/models/gemini",
+    "snippet": "deepmind.google https://deepmind. google › models › gemini Gemini — Google DeepMind “Gemini 4 represents a step change in what AI can accomplish in real-world science. We've seen it reason through complex … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "deepmind.google",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-42b9d98cadeb9b72",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "aistudio.google.com",
+    "title": "google.com https://aistudio. google .com",
+    "url": "https://aistudio.google.com/",
+    "snippet": "google.com https://aistudio. google .com Google AI Studio | Build with the Gemini API Try, build and ship with Google's latest AI models Google AI Studio is where you explore every Google DeepMind model, turn a … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "aistudio.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-4528331052973865",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "web.whatsapp.com",
+    "title": "whatsapp.com https://web.whatsapp.com",
+    "url": "https://web.whatsapp.com/",
+    "snippet": "whatsapp.com https://web.whatsapp.com WhatsApp Web Quickly send and receive WhatsApp messages right from your computer.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "web.whatsapp.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-4528331052973865",
+            "AUTO-f7a8e8d917a79104"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-4528331052973865",
+            "AUTO-f7a8e8d917a79104"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-944d24f6344f0b68",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.lowyat.net",
+    "title": "lowyat.net https://forum.lowyat.net › topic › all",
+    "url": "https://forum.lowyat.net/topic/5403252/all",
+    "snippet": "lowyat.net https://forum.lowyat.net › topic › all MAE APP multiple accounts - Lowyat.NET 26 Aug, 2023 · Hello guys I currently have 1 savings, 1 current and 1 enterprise account with maybank. Previously with the old m2u …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.lowyat.net",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-8750e5aa966cf2a9",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.lowyat.net",
+    "title": "lowyat.net https://forum.lowyat.net › topic",
+    "url": "https://forum.lowyat.net/topic/5580378",
+    "snippet": "lowyat.net https://forum.lowyat.net › topic Build Apps & Website services - Lowyat.NET 16 Oct, 2026 · Hi, I’m ericc a freelancer that help people build their own apps or webpage. Feel free to leave a msg to me or ask …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.lowyat.net",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-8750e5aa966cf2a9",
+            "AUTO-f12907d488950781"
+          ],
+          "product_ids": [
+            "TF-P009"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-f12907d488950781",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.lowyat.net",
+    "title": "lowyat.net https://forum.lowyat.net › topic",
+    "url": "https://forum.lowyat.net/topic/5568207",
+    "snippet": "lowyat.net https://forum.lowyat.net › topic Why someone instantly see WhatsApp message? - Lowyat.NET 18 Jun, 2026 · My friend said her gf see his WhatsApp message instantly after replied or new message. I just confused, don't know …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Besan\" OR \"gram flour\" OR \"chickpea flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.lowyat.net",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-8750e5aa966cf2a9",
+            "AUTO-f12907d488950781"
+          ],
+          "product_ids": [
+            "TF-P009"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-5e037b29dcd91783",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Chickpea flour (Cicer arietinum L) improves viability of potentially probiotics Lactobacillus plantarum S180.7 and Lactobacillus plantarum SBR64.7 in milk-based formulations.",
+    "url": "https://doi.org/10.1371/journal.pone.0362095",
+    "snippet": "This study evaluated the effect of adding chickpea flour to milk-based formulations on physicochemical parameters, the survival, and viability of potentially probiotic microorganisms. Four formulations were prepared using skimmed milk (10%) and sucrose (10%), each containing Lactobacillus plantarum S180.7 (CF1) or L. plantarum SBR64.7 (CF2), with or without 4.5% chickpea flour (TF1 and TF2). Composition, physicochemical properties, total phenolic content, antioxidant activity, and bacterial viability were assessed during 24 hours of fermentation and 28 days of storage at 4°C. Formulations with chickpea flour exhibited a greater pH decrease (ΔpH, 24-0 h: TF1 = -1.81 and TF2 = -1.38) than controls (CF1 = -0.58 and CF2 = -0.52), along with higher titratable acidity after 6 and 9 hours, respectively. Chickpea flour enhanced bacterial growth, reaching 8 Log CFU/mL, and increased phenolic content without affecting antioxidant potential. Viability remained stable and higher than controls, confirming improved probiotic stability in milk-based formulations.",
+    "publication_date": "2026-11-02",
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Besan\" \"gram flour\" \"chickpea flour\"",
+    "matched_queries": [
+      "\"Besan\" \"gram flour\" \"chickpea flour\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: chickpea flour."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b57684517ebf4007",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Ability of visible imaging and machine learning in detection of chickpea flour adulterant in original cinnamon and pepper powders.",
+    "url": "https://doi.org/10.1016/j.heliyon.2024.e35944",
+    "snippet": "Adulteration detection in plant-based medicinal powders is necessary to provide high quality products due to the economic and health importance of them. According to advantages of imaging technology as non-destructive tool with low cost and time, the present research aims to evaluate the ability of the visible imaging combined with machine learning for distinguish original products and the adulterated samples with different levels of chickpea flour. The original products were black pepper, red pepper, and cinnamon, the adulterant was chick pea, and the adulteration levels were 0, 5, 15, 30, and 50 %. The results showed that the accuracies of the classifier based on the artificial neural networks method for classification of black pepper, red pepper, and cinnamon were 97.8, 98.9, and 95.6 %, respectively. The results for support vector machine with one-to-one strategy were 93.33, 97.78 and 92.22 %, respectively. Visible imaging combined with machine learning are reliable technologies to detect adulteration in plant-based medicinal powders so that can be applied to develop industrial systems and improving performance and reducing operation costs.",
+    "publication_date": "2024-08-08",
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Besan\" \"gram flour\" \"chickpea flour\"",
+    "matched_queries": [
+      "\"Besan\" \"gram flour\" \"chickpea flour\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: chickpea flour."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-192b33fdd0813b6b",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Microfluidization-Driven Structural Reorganization and Functional Improvements of Whole Chickpea Flour.",
+    "url": "https://doi.org/10.3390/foods15132293",
+    "snippet": "The increasing global demand for dietary protein has intensified the search for functional and sustainable plant-based ingredients. Chickpea flour is a promising candidate owing to its high nutritional quality and rich bioactive content. This study evaluated the use of microfluidization as a non-thermal strategy to enhance the physicochemical and functional properties of chickpea flour. Microfluidization induced particle fragmentation and led to protein denaturation, producing more irregular and porous surface morphologies. These structural modifications increased surface hydrophobicity, enhancing emulsifying and foaming capacities. Enhanced surface hydrophobicity also led to marked improvements in oil-holding capacity (up to 210% increase over control, after microfluidization at 200 MPa for three passes), likely due to stronger interactions with non-polar solvents. In parallel, microfluidization facilitated greater protein-water interactions, resulting in a 210% increase in protein solubility and 40% improvement in water-holding capacity after microfluidization at 200 MPa for one pass, compared to control. Increased surface area additionally contributed to higher in vitro protein digestibility (about 45% higher than control for all microfluidized samples) and the formation of a stronger network. Overall, these results demonstrate that microfluidization is an effective approach for improving the functional performance of whole chickpea flour, supporting its potential application in plant-based food systems.",
+    "publication_date": "2026-06-26",
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Besan\" \"gram flour\" \"chickpea flour\"",
+    "matched_queries": [
+      "\"Besan\" \"gram flour\" \"chickpea flour\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: chickpea flour."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-e780a54c36a68c27",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Impact of Whole Legume Flour Addition on the Physicochemical, Textural, and Sensory Properties of Greek Fermented Flatbread \"Langites\".",
+    "url": "https://doi.org/10.1155/ijfo/5816153",
+    "snippet": "Langites, a traditional flatbread made from a fermented batter baked at 210°C, was investigated regarding the effects of replacing wheat flour with whole-grain red lentil or chickpea flour on the physicochemical, structural, textural, and sensory properties of langites. Wheat flour was substituted with each legume flour at 0%, 10%, and 30%, and flour functionality and product quality were comprehensively evaluated. Both legume flours exhibited substantially coarser particle-size distributions than wheat flour, with median particle sizes (D50) of 321.2 <i>μ</i>m for chickpea, compared with 122.5 <i>μ</i>m for wheat flour. The incorporation of legume flours increased water absorption capacity, reaching 2.56 g/g for chickpea blends and 2.40 g/g for lentil blends, whereas higher water solubility was observed in lentil formulations (4.32%). Flour and product color changed significantly, with color differences (<i>Δ</i> <i>E</i>) reaching 23.57 for red lentil and 10.93 for chickpea flour. In langites, increasing legume substitution significantly increased moisture content, hardness, gumminess, and chewiness, whereas cohesiveness decreased from 0.85 to 0.80 in the 30% lentil formulation. Image analysis revealed a marked reduction in the number and uniformity of surface eyes, accompanied by an increase in mean eye diameter from 0.97 mm (control) to 1.29 mm and 1.14 mm in langites containing 30% lentil and chickpea flour, respectively, indicating impaired gluten development and reduced gas retention. Sensory evaluation showed that 10% substitution received good acceptability (7.26-7.59) compared with the wheat control (8.21), whereas 30% substitution significantly reduced acceptance, particularly for lentil flour (4.19). Principal component analysis demonstrated that overall acc",
+    "publication_date": "2026-10-22",
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Besan\" \"gram flour\" \"chickpea flour\"",
+    "matched_queries": [
+      "\"Besan\" \"gram flour\" \"chickpea flour\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: chickpea flour."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-12b0b8a8ef1c966f",
+            "AUTO-e780a54c36a68c27"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-12b0b8a8ef1c966f",
+            "AUTO-e780a54c36a68c27"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-2c096928efa447f8",
+    "product_id": "TF-P009",
+    "product_name": "Besan",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Lactic Acid Bacteria-Yeast Consortia Enhance Nutritional Quality, Safety, and Volatilome of Fermented Chickpea Flour.",
+    "url": "https://doi.org/10.3390/foods15071239",
+    "snippet": "Chickpea flour represents a valuable plant-based ingredient due to its high protein and fiber content; however, its application is limited by antinutritional factors and off-flavor compounds. Fermentation with LAB and yeasts, applied individually or in consortia, resulted in significant microbiological, nutritional, and aromatic changes. The fastest acidification (pH 3.9) and the most effective control of <i>Enterobacteriaceae</i> (<4 log CFU/g after 48 h) were observed in samples containing <i>Lactiplantibacillus plantarum</i> LP23, both as a monoculture and in combination with <i>Debaryomyces hansenii</i> Y15A. Peptide content significantly increased in all fermented samples compared to the control, with a synergistic effect in the co-culture <i>Yarrowia lipolytica</i> Y3 + <i>Lacticaseibacillus paracasei</i> L (around 230%). A pronounced reduction in raffinose-family oligosaccharides was observed, especially in the consortia <i>Y. lipolytica</i> Y3 + <i>Lcb. paracasei</i> L and <i>D. hansenii</i> Y15A + <i>Lacp. plantarum</i> LP23 (0.11-0.16 mmol/100 g). Samples with lower total volatile levels showed higher olfactory acceptability due to a marked reduction in aldehydes (up to 70-95% vs. control), and a balanced accumulation of alcohols, esters, ketones, and organic acids. Overall, LAB-yeast consortia effectively enhanced the nutritional quality, safety, and sensory properties of chickpea flour, supporting its use as a functional ingredient in plant-based foods.",
+    "publication_date": "2026-04-04",
+    "retrieved_at": "2026-12-18T20:41:51.573096+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Besan\" \"gram flour\" \"chickpea flour\"",
+    "matched_queries": [
+      "\"Besan\" \"gram flour\" \"chickpea flour\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: chickpea flour."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
   }
 ]

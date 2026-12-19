@@ -48,10 +48,52 @@ class ClaimCheckerTests(unittest.TestCase):
         result = self.check_label("Oats", {"added_sugars": 0}, "Sugar-free")
         self.assertEqual(result["claim"], "Sugar-free")
         self.assertEqual(result["status"], "insufficient_evidence")
-        self.assertIsNone(result["reference"])
+        self.assertIn("Schedule I", result["reference"]["locator"])
+
+    def test_content_claim_boundaries_use_total_values_and_matching_basis(self):
+        for claim, key, basis, category, maximum in (
+            ("Sugar-free", "total_sugars", "per_100_g", "biscuits", 0.5),
+            ("Low Fat", "total_fat", "per_100_ml", "beverages", 1.5),
+            ("Low Fat", "total_fat", "per_100_g", "snacks", 3),
+        ):
+            for amount, expected in ((maximum, "supported"), (maximum + 0.001, "potential_discrepancy")):
+                with self.subTest(claim=claim, basis=basis, amount=amount):
+                    label = LabelInput(category=category, nutrition=[{"basis": basis, "values": {key: amount}}])
+                    self.assertEqual(check_claim(claim, label).status, expected)
+        label = LabelInput(category="beverages", nutrition=[{"basis": "per_100_g", "values": {"total_sugars": 0}}])
+        self.assertEqual(check_claim("Sugar-free", label).status, "insufficient_evidence")
+
+    def test_conditional_claims_use_applicable_references(self):
+        composite = LabelInput(ingredients_text="Tomato, salt")
+        self.assertEqual(check_claim("Natural", composite).status, "potential_discrepancy")
+        self.assertEqual(check_claim("Made from natural ingredients", composite).status, "insufficient_evidence")
+        self.assertEqual(check_claim("Organic", composite).reference.id, "fssai-organic")
+        self.assertEqual(check_claim("Fortified", composite).status, "insufficient_evidence")
+        self.assertEqual(check_claim("Fortified with iron", composite, fortification_marking="missing_required_marking").status,
+                         "potential_discrepancy")
+
+    def test_ingredient_only_review_preserves_original_entries(self):
+        response = self.client.post("/api/v1/labels/check-claim", json={
+            "label_source": "manual_label",
+            "label": {"name": "Honey", "ingredients_text": "Honey (50%), sugar (10%), Sucrose (20%), corn syrup, water, water"},
+        })
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()["ingredient_review"]["ingredients"][2],
+                         {"declared": "Sucrose (20%)", "normalized": "sugar"})
+        issues = response.json()["ingredient_review"]["issues"]
+        self.assertEqual({issue["kind"] for issue in issues},
+                         {"duplicate", "synonym", "inconsistent_declaration", "category_mismatch"})
+        synonym = next(issue for issue in issues if issue["kind"] == "synonym")
+        self.assertEqual(synonym["entries"], ["sugar (10%)", "Sucrose (20%)"])
+
+    def test_compound_ingredients_and_missing_text_do_not_flag_duplicates(self):
+        result = check_claim(None, LabelInput(name="Honey biscuits", ingredients_text="Chocolate (sugar, cocoa), sugar"))
+        self.assertEqual(result.ingredient_review.issues, [])
+        self.assertEqual(check_claim(None, LabelInput(ingredients_text="Unavailable")).ingredient_review.status,
+                         "insufficient_evidence")
 
     def test_catalog_check_uses_stored_variant(self):
-        page = self.client.get("/api/v1/products", params={"q": "maple oat", "catalog": "demo"}).json()
+        page = self.client.get("/api/v1/archive/products", params={"q": "maple oat", "catalog": "demo"}).json()
         response = self.client.post("/api/v1/labels/check-claim", json={
             "claim": "No added sugar", "product_id": page["items"][0]["id"],
         })

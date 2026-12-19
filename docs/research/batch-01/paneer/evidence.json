@@ -1,0 +1,212 @@
+[
+  {
+    "id": "E001",
+    "evidence_type": "government_standard",
+    "subject": {"product": "Paneer", "category": "dairy", "variant": "paneer_types"},
+    "verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "source_revision_id": "S001",
+    "finding": "FSSAI 2.1.16 defines paneer and specifies composition, food-additive, contaminant, hygiene, labelling and sampling requirements.",
+    "original_source_excerpt": "Chhana or Paneer means the product obtained from any variant of milk**, with or without added milk solids, by precipitation with permitted acidulants and heating.",
+    "interpretation": "The category and composition requirements are transcribed from an official compendium. The compendium is not itself a legal document; this record does not test a specific brand."
+  },
+  {
+    "id": "E002",
+    "evidence_type": "independent_laboratory_report",
+    "subject": {"product": "Packaged paneer", "category": "dairy", "variant": "8 packaged brands"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "report_date": "2018-09",
+    "laboratory": {"name": null, "accreditation": null, "scope": null},
+    "sample": {
+      "brand": null,
+      "product_variant": "Eight popular packaged paneer brands",
+      "batch_code": null,
+      "collection_date": null,
+      "test_date": null,
+      "product_match_status": "name_matched",
+      "batch_match_status": "unknown"
+    },
+    "finding": "An accessible 2018 Department of Consumer Affairs comparative report states that eight packaged paneer brands were tested, including microbiological and physicochemical parameters.",
+    "original_source_excerpt": "The report reproduces the findings of a firsthand study of the samples of eight popular brands of paneer.",
+    "interpretation": "The report is historical and the laboratory identity and batch provenance are incomplete."
+  },
+  {
+    "id": "E003",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Amul", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"}
+    ],
+    "interpretation": "The 2018 report presents these as its results. No batch, test date or laboratory report identifier is available."
+  },
+  {
+    "id": "E004",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Ananda", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 8500, "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"}
+    ],
+    "interpretation": "Historical test result only."
+  },
+  {
+    "id": "E005",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Gowardhan", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "milk_fat", "numeric_value": 54.4, "unit": "%", "basis": "dry_matter"}
+    ],
+    "interpretation": "Historical test result only."
+  },
+  {
+    "id": "E006",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Paras", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 550000, "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 4300, "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 66000, "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"}
+    ],
+    "interpretation": "The report describes these values as high for TPC, E. coli and coliform; this was a 2018 sample test."
+  },
+  {
+    "id": "E007",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Mother Dairy", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 930000, "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 30000, "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 71000, "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"}
+    ],
+    "interpretation": "The report describes these values as high for TPC, E. coli and coliform; this was a 2018 sample test."
+  },
+  {
+    "id": "E008",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Verka", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 330000, "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 5200, "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 79000, "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "moisture", "numeric_value": 55.1, "unit": "g/100 g", "basis": "as_received"},
+      {"parameter": "titratable_acidity", "result": "reported_as_slightly_high", "unit": "%", "basis": "as_received"}
+    ],
+    "interpretation": "The report found microbiological and acidity concerns in this 2018 sample."
+  },
+  {
+    "id": "E009",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Vita", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 580000, "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 3200, "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 35000, "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "moisture", "numeric_value": 55.1, "unit": "g/100 g", "basis": "as_received"}
+    ],
+    "interpretation": "The report describes TPC, E. coli and coliform values as high in this 2018 sample."
+  },
+  {
+    "id": "E010",
+    "evidence_type": "independent_laboratory_result",
+    "subject": {"brand": "Nova", "product": "Packaged Paneer", "variant": "Packaged paneer"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S003",
+    "results": [
+      {"parameter": "total_plate_count", "numeric_value": 650000, "unit": "CFU/g"},
+      {"parameter": "e_coli", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "coliform", "numeric_value": 4000, "unit": "CFU/g"},
+      {"parameter": "yeast_mould", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "s_aureus", "numeric_value": 10, "comparator": "less_than", "unit": "CFU/g"},
+      {"parameter": "milk_fat", "numeric_value": 50.1, "unit": "%", "basis": "dry_matter"}
+    ],
+    "interpretation": "The report describes TPC and coliform as high and lists milk fat; this was a 2018 sample."
+  },
+  {
+    "id": "E011",
+    "evidence_type": "peer_reviewed_study",
+    "subject": {"product": "Paneer", "category": "dairy"},
+    "verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "source_revision_id": "S004",
+    "finding": "Listeria monocytogenes can grow in paneer, making it a food-safety concern for growth and storage conditions.",
+    "interpretation": "Population/process-level evidence; no brand or batch finding."
+  },
+  {
+    "id": "E012",
+    "evidence_type": "peer_reviewed_study",
+    "subject": {"product": "Paneer", "category": "dairy"},
+    "verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "source_revision_id": "S005",
+    "finding": "E. coli O157:H7 inoculated in raw or pasteurized milk can survive during paneer manufacture and storage.",
+    "interpretation": "Controlled laboratory evidence; no commercial brand or batch finding."
+  },
+  {
+    "id": "E013",
+    "evidence_type": "government_standard",
+    "subject": {"product": "Paneer", "category": "dairy", "variant": "paneer_types"},
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S006",
+    "finding": "The official FSSAI Version 3 dairy compendium dated 07 May 2025 lists the paneer composition requirements in regulation 2.1.16.",
+    "original_source_excerpt": "Moisture, maximum, %, (m/m): 60.0 for Paneer; milk fat, %, (m/m), dry matter basis: 50.0 minimum for Paneer.",
+    "interpretation": "Values are transcribed from the official compendium; the underlying Gazette amendment history and legal effective date were not verified."
+  },
+  {
+    "id": "E014",
+    "evidence_type": "government_standard",
+    "subject": {"product": "Paneer", "category": "dairy", "variant": "Paneer/Chhana/chhana based sweets"},
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "S007",
+    "finding": "Appendix B Table 1 row 13 lists multi-sample microbiological criteria for Paneer/Chhana/chhana based sweets.",
+    "original_source_excerpt": "Aerobic Plate Count: n=5, c=3, m=1.5x10^5/g, M=3.5x10^5/g; Escherichia coli: n=5, c=0, <10/g.",
+    "interpretation": "The full row is captured in standards.json. The compendium is official but not itself a legal document, and the original Gazette amendment and effective date were not verified."
+  }
+]

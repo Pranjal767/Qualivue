@@ -1,0 +1,462 @@
+[
+  {
+    "id": "AUTO-3efaab2eef2d439f",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org › wiki › Wheat",
+    "url": "https://en.wikipedia.org/wiki/Wheat",
+    "snippet": "wikipedia.org https:// en.wikipedia.org › wiki › Wheat Wheat - Wikipedia Well-known wheat species and hybrids include the most widely grown common wheat (T. aestivum), spelt, durum, emmer, einkorn, …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:23.968929+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") adulteration contaminants quality India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") laboratory testing report results India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") government FSSAI enforcement recall testing India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:43:23.963267+00:00",
+      "content_type": "text/html",
+      "content_sha256": "f3c1f7a83a999c54a3ba39e17ab124db72c7dfddb254a70ba8bb31f7be2ab4bb",
+      "text_excerpt": "Wheat - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Description 2 History Toggle History subsection 2.1 Domestication 2.2 Early farming 2.3 Spread 3 Evolution Toggle Evolution subsection 3.1 Phylogeny 3.2 Taxonomy 4 As a food Toggle As a food subsection 4.1 Grain classes 4.2 Food value and uses 4.3 Nutrition 4.4 Health advisories 5 Production and consumption Toggle Production and consumption subsection 5.1 19th century 5.2 Late 20th century yields 5.3 21st century 6 Agronomy Toggle Agronomy subsection 6.1 Growing wheat 6.2 Crop development 6.3 Farming techniques 7 Pests and diseases Toggle Pests and diseases subsection 7.1 Diseases 7.2 Pests 8 Breeding objectives Toggle Breeding objectives subsection 8.1 For higher yields 8.2 For disease resistance 8.3 To create hybrid vigour 8.4 For gluten content 8.5 For water efficiency 8.6 For insect resistance 9 Genomics Toggle Genomics subsection 9.1 Decoding the genome 9.2 Genetic engineering 10 In art 11 See also 12 References 13 Sources 14 Further reading 15 External links Toggle the table of contents Wheat 174 languages Afrikaans Alemannisch አማርኛ Pangcah Aragonés अंगिका العربية ܐܪܡܝܐ مصرى অসমীয়া Asturianu अवधी تۆرکجه Башҡортса Basa Bali Boarisch Žemaitėška Bikol Central Беларуская (тарашкевіца) Betawi Български भोजपुरी বাংলা བོད་ཡིག Brezhoneg Bosanski Буряад Català 閩東語 / Mìng-dĕ̤ng-ngṳ̄ Нохчийн کوردی Čeština Чӑвашла Cymraeg Dansk Deutsch Zazaki डोटेली ދިވެހިބަސް Ελληνικά Esperanto Español Eesti Euskara فارسی Suomi Võro Na Vosa Vakaviti Føroyskt Français Nordfriisk Furlan 贛語 Kriyòl gwiyannen Galego Avañe'ẽ ગુજરાતી עברית हिन्दी Fiji Hindi Hrvatski Hornjoserbsce Kreyòl ayisyen Magyar Հայերեն Արեւմտահայերէն Interlingua Bahasa Indonesia ꆇꉙ Ilokano Ido Íslenska Italiano 日本語 Patois ქართული Taqbaylit Kabɩyɛ Kumoring Қазақша ಕನ್ನಡ Yerwa Kanuri 한국어 Kernowek Latina Lëtzebuergesch Лакку Lingua Franca Nova Limburgs Ligure Ladin Lombard Lietuvių Latviešu मैथिली Malagasy Македонски മലയാളം Монгол मराठी Кырык мары Bahasa Melayu Mirandés မြန်မာဘာသာ مازِرونی Napulitano Plattdüütsch नेपाली नेपाल भाषा Nederlands Norsk nynorsk Norsk bokmål Diné bizaad Occitan Ирон ਪੰਜਾਬੀ Kapampangan Picard Deitsch Polski Piemontèis پنجابی پښتو Português ရခိုင် Romani čhib Română Armãneashti Руски Русский Русиньскый ᱥᱟᱱᱛᱟᱲᱤ Sicilianu Scots سنڌي Srpskohrvatski / српскохрватски Taclḥit සිංහල Simple English Slovenčina Slovenščina ChiShona Soomaaliga Shqip Српски / srpski Seeltersk Sunda Svenska Kiswahili தமிழ் ತುಳು తెలుగు Тоҷикӣ ไทย Tagalog Toki pona Türkçe Татарча / tatarça Тыва дыл ئۇيغۇرچە / Uyghurche Українська اردو Oʻzbekcha / ўзбекча Vèneto Vepsän kel’ Tiếng Việt West-Vlams Walon Winaray 吴语 ייִדיש 閩南語 / Bân-lâm-gí 粵語 中文 Edit links Article Talk English Read Edit View history Save Tools Tools move to sidebar hide Actions Read Edit View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Abstract Wikipedia Wikimedia Commons Wikibooks Wikiquote Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Genus of grass cultivated for grain This article is about the plant. For other uses, see Wheat (disambiguation) . Wheat Scientific classification Kingdom: Plantae Clade : Tracheophytes Clade : Angiosperms Clade : Monocots Clade : Commelinids Order: Poales Family: Poaceae Subfamily: Pooideae Tribe: Triticeae Genus: Triticum L. [ 1 ] Type species Triticum aestivum L. Species [ 2 ] List of Triticum species: T. aestivum T. aethiopicum T. araraticum T. boeoticum T. carthlicum T. compactum T. dicoccoides T. dicoccon T. durum T. ispahanicum T. karamyschevii T. monococcum T. polonicum T. spelta T. thaoudar T. timopheevii T. turanicum T. turgidum T. urartu T. vavilovii T. zhukovskyi Wheat is a group of wild and domesticated grasses of the genus Triticum ( / ˈ t r ɪ t ɪ k ə m / ). [ 3 ] As cereals , they are cultivated for their grains , which are staple foods around the world. Well-known wheat species and hybrids include the most widely grown common wheat ( T. aestivum ), spelt , durum , emmer , einkorn , and Khorasan or Kamut . The archaeological record suggests that wheat was first cultivated in the regions of the Fertile Crescent around 9600 BC. Wheat is grown on a larger area of land than any other food crop ( 219.5 million hectares or 542 million acres in 2024). World trade in wheat is greater than that of all other crops combined. In 2024, world wheat production was 799 million tonnes (881 million short tons) , making it the second most-produced cereal after maize (known as corn in North America and Australia). [ 4 ] Since 1960, world production of wheat and other grain crops has tripled and is expected to grow further through the middle of the 21st century. Global demand for wheat is increasing because of the usefulness of gluten to the food industry. Wheat is an important source of carbohydrates . Globally, it is the leading source of vegetable proteins in human food, having a protein content of about 13%, which is relatively high compared to other major cereals but relatively low in protein quality (supplying essential amino acids ). When eaten as the whole grain , wheat is a source of multiple nutrients and dietary fibre . In a small part of the general population, gluten – which comprises most of the protein in wheat – can trigger coeliac disease , noncoeliac gluten sensitivity , gluten ataxia , and dermatitis herpetiformis . Description [ edit ] A: Plant; B ripe ear of corn; 1 spikelet before flowering; 2 the same, flowering and spread, enlarged; 3 flowers with glumes ; 4 stamens ; 5 pollen ; 6 and 7 ovaries with juice scales; 8 and 9 parts of the scar; 10 fruit husks; 11, 12, 13 seeds, natural size and enlarged; 14 the same cut up, enlarged. Wheat is a stout grass of medium to tall height. Its stem is jointed and usually hollow, forming a straw . There can be many stems on one plant. It has long narrow leaves, their bases sheathing the stem, one above each joint. At the top of the stem is the flower head, containing some 20 to 100 flowers. Each flower contains both male and female parts. [ 5 ] The flowers are wind-pollinated , with over 99% of pollination events being self-pollinations and the rest cross-pollinations . [ 6 ] The flower is housed in a pair of small leaflike glumes . The two (male) stamens and (female) stigmas protrude outside the glumes. The flowers are grouped into spikelets , each with between two and six flowers. Each fertilised carpel develops into a wheat grain or berry; botanically a caryopsis fruit, it is often called a seed. The grains ripen to a golden yellow; a head of grain is called an ear. [ 5 ] Leaves emerge from the shoot apical meristem in a telescoping fashion until the transition to reproduction i.e. flowering. [ 7 ] The last leaf produced by a wheat plant is known as the flag leaf. It is denser and has a higher photosynthetic rate than other leaves, to supply carbohydrate to the developing ear. In temperate countries the flag leaf, along with the second and third highest leaves on the plant, supply the majority of carbohydrate in the grain; their condition is critical for crop yield. [ 8 ] [ 9 ] Wheat is unusual in having more stomata on the upper ( adaxial ) side of the leaf, than on the under ( abaxial ) side. [ 10 ] It has been theorised that this might be an effect of having been cultivated longer than any other plant. [ 11 ] Winter wheat generally produces up to 15 leaves per shoot, and spring wheat up to 9; [ 12 ] winter crops may have up to 35 tillers (shoots) per plant (depending on c",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Wheat",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "wheat"
+      ],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-6817679d0e101b8c",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.britannica.com",
+    "title": "britannica.com https:// www.britannica.com › plant › wheat",
+    "url": "https://www.britannica.com/plant/wheat",
+    "snippet": "britannica.com https:// www.britannica.com › plant › wheat Wheat | Production, Types, Nutrition, Uses, & Facts | Britannica 10 Dec, 2026 · Wheat, any of several species of cereal grasses of the genus Triticum (family Poaceae) and their edible grains. …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:24.104184+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") adulteration contaminants quality India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") laboratory testing report results India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") government FSSAI enforcement recall testing India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.britannica.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-c83827c6fb4ed837",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org › wiki › Common_wheat",
+    "url": "https://en.wikipedia.org/wiki/Common_wheat",
+    "snippet": "wikipedia.org https:// en.wikipedia.org › wiki › Common_wheat Common wheat - Wikipedia Numerous forms of wheat have evolved under human selection. This diversity has led to confusion in the naming of wheats, with …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:24.949489+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") adulteration contaminants quality India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") laboratory testing report results India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") government FSSAI enforcement recall testing India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:43:24.947775+00:00",
+      "content_type": "text/html",
+      "content_sha256": "9bc466347c2ea8b1cfb7e4e1a58f4b5b77c794e92049313cdc7576bbe0f06f10",
+      "text_excerpt": "Common wheat - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Taxonomy Toggle Taxonomy subsection 1.1 List of common cultivars 1.2 Phylogeny 2 Cultivation Toggle Cultivation subsection 2.1 History 2.2 Plant breeding 3 Allergy 4 Other forms of common wheat 5 References Toggle the table of contents Common wheat 65 languages العربية مصرى Asturianu Azərbaycanca تۆرکجه Български বাংলা Català Cebuano Corsu Čeština Чӑвашла Dansk Deutsch Ελληνικά Español Eesti Euskara فارسی Suomi Français Galego Hausa עברית हिन्दी Hrvatski Hornjoserbsce Magyar Bahasa Indonesia Íslenska Italiano 日本語 ქართული Qaraqalpaqsha Қазақша 한국어 Кыргызча Latina Limburgs Lombard Lietuvių Malagasy Македонски Nederlands Occitan Picard Polski پنجابی Português Русский Ikinyarwanda Sicilianu Simple English Slovenščina Shqip Svenska Ślůnski தமிழ் Türkçe Українська Tiếng Việt Winaray მარგალური 粵語 中文 Edit links Article Talk English Read Edit View history Save Tools Tools move to sidebar hide Actions Read Edit View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Wikimedia Commons Wikispecies Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Species of plant Common wheat Scientific classification Kingdom: Plantae Clade : Tracheophytes Clade : Angiosperms Clade : Monocots Clade : Commelinids Order: Poales Family: Poaceae Subfamily: Pooideae Genus: Triticum Species: T. aestivum Binomial name Triticum aestivum L. Synonyms Triticum sativum Lam. Triticum vulgare Vill. ssp. aestivum Triticum aestivum subsp. vavilovii MHNT Common wheat ( Triticum aestivum ), also known as bread wheat , is a cultivated wheat species. [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] It originated around 8,000 years ago, from the hybridization of an already existing domesticated variety of wheat and the wild goatgrass in the South Caucasus or southwestern Caspian area. [ 6 ] About 95% of wheat produced worldwide is this species; [ 7 ] it is the most widely grown of all crops and the cereal with the highest monetary yield. [ 8 ] Taxonomy [ edit ] Further information: Taxonomy of wheat Numerous forms of wheat have evolved under human selection. This diversity has led to confusion in the naming of wheats, with names based on both genetic and morphological characteristics. List of common cultivars [ edit ] Albimonte [ 9 ] Manital [ 9 ] Shirley Hilliard Phylogeny [ edit ] Bread wheat is an allohexaploid – a combination of six sets of chromosomes from different species. Of the six sets of chromosomes, four come from emmer ( Triticum turgidum , itself a tetraploid ) and two from Aegilops tauschii (a wild diploid goatgrass). Wild emmer arose from an even earlier ploidy event, a tetraploidy between two diploids, wild einkorn ( T. urartu ) and A. speltoides (another wild goatgrass). [ 10 ] [ 7 ] [ 11 ] [ 12 ] [ 13 ] Free-threshing wheat is closely related to spelt . As with spelt, genes contributed from Aegilops tauschii give bread wheat greater cold hardiness than most wheats, and it is cultivated throughout the world's temperate regions. [ citation needed ] Cultivation [ edit ] History [ edit ] Common wheat originated around 8,000 years ago, from the hybridization of an already domesticated free-threshing wheat and the wild goatgrass (Aegilops tauschii Coss.) in the South Caucasus or southwestern Caspian area. [ 6 ] After domestication it spread to North Africa, Europe and East Asia in the prehistoric period. [ citation needed ] Naked wheats (including Triticum aestivum , T. durum , and T. turgidum ) were found in Roman burial sites ranging from 100 BCE to 300 CE. [ 14 ] Deggendorf , Germany Wheat first reached North America with Spanish missions in the 16th century, but North America's role as a major exporter of grain dates from the colonization of the prairies in the 1870s. As grain exports from Russia ceased during World War I , grain production in Kansas doubled. [ citation needed ] Worldwide, bread wheat has proved well adapted to modern industrial baking , and has displaced many of the other wheat, barley , and rye species that were once commonly used for bread making, particularly in Europe. [ citation needed ] Plant breeding [ edit ] Ears of compact wheat Modern wheat varieties have been selected for short stems, the result of RHt dwarfing genes [ 15 ] that reduce the plant's sensitivity to gibberellic acid , a plant hormone that lengthens cells. RHt genes were introduced to modern wheat varieties in the 1960s by Norman Borlaug from Norin 10 cultivars of wheat grown in Japan . Short stems are important because the application of high levels of chemical fertilizers would otherwise cause the stems to grow too high, resulting in lodging (collapse of the stems). Stem heights are also even, which is important for modern harvesting techniques. [ citation needed ] Allergy [ edit ] Wheat allergy (WA) is a complex type of food hypersensitivity, which is a reaction of the immune system to the proteins contained in wheat. WA can be a reaction dependent on immunoglobulin E (IgE) or an independent reaction. Wheat allergy is one of the food allergies significantly affecting the quality of life of patients. The factors that trigger the allergic reaction are numerous wheat proteins, not only those contained in gluten, such as gliadins and glutenins, but also α-amylase/trypsin inhibitors, lipid transport proteins (LTPs), thioredoxins, and hundreds of others. [ 16 ] Other forms of common wheat [ edit ] Compact wheats (e.g., club wheat Triticum compactum , but in India T. sphaerococcum ) are closely related to common wheat, but have a much more compact ear. Their shorter rachis segments lead to spikelets packed closer together. Compact wheats are often regarded as subspecies rather than species in their own right (thus T. aestivum subsp. compactum ). [ citation needed ] References [ edit ] ↑ Brenchley, R.; Spannagl, M.; Pfeifer, M.; Barker, G. L.; d'Amore, R.; Allen, A. M.; McKenzie, N.; Kramer, M.; Kerhornou, A.; Bolser, D.; Kay, S.; Waite, D.; Trick, M.; Bancroft, I.; Gu, Y.; Huo, N.; Luo, M. C.; Sehgal, S.; Gill, B.; Kianian, S.; Anderson, O.; Kersey, P.; Dvorak, J.; McCombie, W. R.; Hall, A.; Mayer, K. F.; Edwards, K. J.; Bevan, M. W. ; Hall, N. (2012). \"Analysis of the bread wheat genome using whole-genome shotgun sequencing\" . Nature . 491 (7426): 705– 10. Bibcode : 2012Natur.491..705B . doi : 10.1038/nature11650 . PMC 3510651 . PMID 23192148 . ↑ Bonjean, Alain P. and William J. Angus, ed. (2001). The world wheat book: a history of wheat breeding . Andover, Massachusetts , US: Intercept. p. 1131. ISBN 978-1-898298-72-4 . Excellent resource for 20th century plant breeding. ↑ Caligari, P.D.S. and P.E. Brandham, ed. (2001). Wheat taxonomy: the legacy of John Percival . London : The Linnean Society of London . p. 190. ↑ Heyne, E.G., ed. (1987). Wheat and wheat improvement . Madison, Wis. , US: American Society of Agronomy . p. 765. ISBN 978-0-89118-091-3 . ↑ Zohary, Daniel ; Hopf, Maria (2000). Domestication of Old World plants: the origin and spread of cultivated plants in West Asia . Oxford : Oxford University Press (OUP). p. 316. ISBN 978-0-19-850356-9 . Standard reference for evolution and early history. 1 2 Rusishvili, Nana; Jalabadze, Mindia; Mosulishvili, Marine; Batiuk, Stephen; Maghradze, David; Boaretto, Elisabetta; Martkoplishvili, Inga; Meladze, Nana; Lordkipanidze, David (2026). \"An independent center for the origin of bread wheat in the Neolithic period of Georgia in the South Caucasus\" . Proceedings of the National Ac",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Common_wheat",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "wheat"
+      ],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-eaea67baadd7b54f",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "vajiramandravi.com",
+    "title": "vajiramandravi.com https://vajiramandravi.com › current-affairs › wheat -cultivation-in-india",
+    "url": "https://vajiramandravi.com/current-affairs/wheat-cultivation-in-india",
+    "snippet": "vajiramandravi.com https://vajiramandravi.com › current-affairs › wheat -cultivation-in-india Wheat Cultivation in India, Distribution, Map, Importance 2 Sept, 2026 · Wheat is one of the world’s oldest cultivated crops and a major source of carbohydrates and essential nutrients. In …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:25.824228+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") adulteration contaminants quality India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") laboratory testing report results India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") government FSSAI enforcement recall testing India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:43:25.819886+00:00",
+      "content_type": "text/html",
+      "content_sha256": "076d7bbee91380b4c1f12da2e1b5280968656c7fdda42f87e9e055f7e1bcc808",
+      "text_excerpt": "Wheat Cultivation in India, Distribution, Map, Importance Skip to content > Vajiram Home Menu Menu Home UPSC Exam Vajiram Toppers CSE Toppers IFoS Toppers Toppers Answer Sheet UPSC Syllabus UPSC Syllabus in Hindi UPSC Prelims Syllabus UPSC Mains Syllabus UPSC CSAT Syllabus UPSC Optional Syllabus Model Answers for UPSC Mains 2026 UPSC IFoS IFoS Notification 2026 IFoS Syllabus IFoS Salary IFoS Eligibility UPSC Notification 2026 UPSC 2027 UPSC Age Limit UPSC PYQs IAS Salary UPSC Calendar UPSC Final Result UPSC Prelims Result 2026 UPSC Mains Result 2026 Current Affairs Daily Prelims Pointers Mains Article Editorials Analysis Courses UPSC GS Course UPSC Optionals Coaching UPSC Prelims Test Series UPSC Mains Test Series UPSC Mentorship Program 2027 Module Courses Resources Recitals Monthly Magzine Economic Survey 2025-26 Home > General Studies > Wheat Cultivation in India Wheat Cultivation in India, Distribution, Map, Importance Explore Wheat Cultivation in India, covering climate, soil, production, top states, nutrition, and its vital role in food security and the agricultural economy. By Prafulla Vats - Sep 2, 2026, 15:50 IST Listen Share Copied! Table of Contents ☰ Wheat Cultivation in India What is Wheat? Climatic Conditions for Wheat Cultivation Wheat Cultivation in India Seasonal Calendar Wheat Cultivation Soil Conditions Wheat Production in India Distribution of Wheat in India Wheat Production Across World Wheat Cultivation in India Significance Wheat Cultivation in India Challenges Wheat Cultivation in India FAQs Wheat, the second most important staple food crop in India after rice, plays an important role in the nation’s food security, nutrition, and agricultural economy. As a major cereal grain consumed across northern and northwestern India, wheat contributes substantially to both domestic food supply and the livelihood of millions of farmers. Its resilience, adaptability, and nutritional richness make it indispensable in the Indian agricultural system. In this article, we are going to cover Wheat Cultivation in India , its climatic conditions for growth, soil condition and production of wheat in India. Wheat Cultivation in India Wheat cultivation in India embodies the strength and challenges of Indian agriculture. With its vast agro-climatic diversity, fertile soils, and resilient farmers, India has secured its position as the second-largest wheat producer in the world. Regions like Punjab, Haryana, and Uttar Pradesh remain the heartlands of production, ensuring national food security. However, to sustain and improve productivity, India must focus on resource-efficient technologies, improved seed varieties, integrated pest management, and water conservation. By promoting area-specific innovations and climate-smart agriculture, India can not only meet domestic needs but also emerge as a major player in global wheat exports. Read About: Rice Cultivation in India What is Wheat? Wheat is one of the world’s oldest cultivated crops and a major source of carbohydrates and essential nutrients. In India, it is a primary staple food for people in states such as Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Rajasthan, and Bihar. Nutritionally, wheat is a rich source of calcium, thiamine (Vitamin B1), riboflavin (Vitamin B2), and iron, which are vital for maintaining human health. It forms the basis of various food products such as chapatis, bread, biscuits, pasta, and noodles, making it a versatile and economically valuable crop. ‹ › Climatic Conditions for Wheat Cultivation Wheat is a temperate crop that thrives in cool and dry climates, though it shows remarkable adaptability to tropical and subtropical regions as well. It is primarily grown as a Rabi crop, meaning it is sown in the winter season and harvested in spring. Ideal conditions for Wheat Cultivation in India include: Temperature: A cool temperature (10°C to 15°C) during sowing and 21°C to 26°C during ripening ensures optimum growth and grain quality. Rainfall: Wheat requires 50-75 cm of well-distributed rainfall. Excessive rain or humidity during the ripening period can harm the crop, while drizzles brought by Western Disturbances in northwestern India during winter significantly improve yields. Sunlight: Bright sunshine during ripening improves grain formation and quality. Frost: Frost or hailstorms during the flowering stage can damage the crop severely. The 100 cm isohyet line roughly separates wheat-growing regions from rice-growing areas. Regions receiving less than 100 cm rainfall are generally more suitable for wheat, while high-rainfall zones favour rice. Wheat Cultivation in India Seasonal Calendar The wheat crop cycle in India varies across agro-climatic zones: Wheat Cultivation in India Seasonal Calendar Region/State Sowing Months Harvesting Months Karnataka, Maharashtra, Andhra Pradesh, Madhya Pradesh, West Bengal September- October January- February Bihar, Uttar Pradesh, Punjab, Haryana, Rajasthan October- November February – March Himachal Pradesh, Jammu & Kashmir November- December April- May This staggered calendar makes sure that wheat cultivation spans a long period across India, providing employment and food security throughout the year. Wheat Cultivation Soil Conditions Wheat grows best in well-drained, fertile, friable loam and clay loam soils that retain adequate moisture but do not become waterlogged. The alluvial soils of the Indo- Gangetic plains are considered ideal for high yields due to their nutrient richness and irrigation support. Additionally, wheat performs well in black soils of the Deccan Plateau and red loamy soils of peninsular India under irrigated conditions. The crop tolerates a neutral to slightly alkaline pH (6.5-7.5), making it versatile across diverse soil types. Unlike rice, which demands continuous standing water, wheat requires moderate moisture and hence is less water-intensive. Its flexibility allows cultivation under a range of mechanisation levels, from traditional ploughing to modern combine harvesting. Read About: Silver Production in India Wheat Production in India India is the second-largest wheat producer in the world, following China. Wheat cultivation accounts for nearly 13% of India’s total cropped area and forms the backbone of the Green Revolution ’s success in northwestern India. The average wheat yield in India stands at 3.37 tonnes per hectare, which is close to the global average (around 3.5 tonnes/ha). However, it remains below that of developed nations such as France (6.8 tonnes/ha), Germany (6.6 tonnes/ha), and China (5.4 tonnes/ha), mainly due to climatic constraints, resource limitations, and small landholdings. To further increase production, several measures can be adopted: Area-specific technology such as micro-irrigation systems for dry regions. Use of high-yielding and climate-resilient seed varieties. Balanced use of fertilisers and organic inputs. Efficient pest, weed, and disease control. Expansion of irrigation and mechanisation. Distribution of Wheat in India Wheat cultivation is concentrated in northern and northwestern India, where climatic and soil conditions are most suitable. The Indo-Gangetic Plain, stretching across Punjab, Haryana, Uttar Pradesh, and Bihar, is known as the “Granary of India” due to its high productivity and dense irrigation networks. Distribution of Wheat in India State Rank Positive Factors Challenges Uttar Pradesh 1st Fertile alluvial soils of the Ganga-Yamuna doab; extensive canal and tube well irrigation network. Declining productivity east of Varanasi due to excessive rainfall. Madhya Pradesh 2nd Cool winters ideal for wheat; rising area under cultivation. Lower soil fertility , limited irrigation facilities, and moderate yields. Punjab 3rd Full impact of Green Revolution; abundant irrigation; use of HYV seeds; ideal winter rainfall from Western Disturbances. Land degradation, soil salinity, and groundwater depletion. Haryana 4th Similar advantages as Punjab with excellent irrigati",
+      "page_count": null,
+      "final_url": "https://vajiramandravi.com/current-affairs/wheat-cultivation-in-india/",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "wheat"
+      ],
+      "publisher_domain_observed": "vajiramandravi.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-0dad6e20eaf589aa",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.healthline.com",
+    "title": "healthline.com https:// www.healthline.com › nutrition › foods › wheat",
+    "url": "https://www.healthline.com/nutrition/foods/wheat",
+    "snippet": "healthline.com https:// www.healthline.com › nutrition › foods › wheat Wheat 101: Nutrition Facts and Health Effects 4 Apr, 2019 · Wheat is one of the world’s most commonly consumed cereal grains. It comes from a type of grass (Triticum) that is …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:28.722984+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") FSSAI standards regulations amendments",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") adulteration contaminants quality India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") laboratory testing report results India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") government FSSAI enforcement recall testing India",
+      "(\"Wheat flour (Atta)\" OR \"atta\" OR \"whole wheat flour\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:43:28.715789+00:00",
+      "content_type": "text/html",
+      "content_sha256": "940260ca5428134d9e4775cd296ed8ae4bcb3943c82eac82a7c3b58b6125b729",
+      "text_excerpt": "Wheat 101: Nutrition Facts and Health Effects Skip to main content Subscribe Health Conditions Health Conditions Alzheimer's Disease Breast Cancer Cancer Care Chronic Kidney Disease Chronic Obstructive Pulmonary Disease (COPD) Colon Cancer Digestive Health Eczema Eye Health Heart Health Menopause Mental Health Migraine Multiple Sclerosis (MS) Parkinson's Disease Psoriasis Rheumatoid Arthritis (RA) Sleep Health Type 2 Diabetes Weight Management Wellness Wellness Topics Allergies CBD Fitness Men's Wellness Mental Well-Being Nutrition Parenthood Sexual Health Skin Care Vitamins and Supplements Women's Wellness Medications Prescription Medications Botox Dupixent Eylea GLP-1s Repatha Rexulti Skyrizi Trintellix Ubrelvy Vraylar Product Reviews Product Reviews At-Home Testing CBD Fitness Men's Health Mental Health Nutrition Sleep Vitamins and Supplements Women's Health Resources Tools A1C Explorer Calorie Calculator Macronutrient Calculator Pill Identifier Sleep Calculator Engage Bezzy Communities Daily Dose Lessons GLP-1 Guide Health News Newsletters Recipes Video Library Join our community Follow Healthline on our socials for all things health. Find a Doctor FindCare Cardiology Dentistry Dermatology Neurology OB-GYN Orthopedic Surgery Pediatrics Primary Care Psychiatry Urology Search Healthline Subscribe Nutrition Meal Kits Overview Diets Meal Kits Prepared Meals Comparisons Grocery Delivery Special Diets Healthy Eating Food Freedom Conditions Feel Good Food Products Vitamins & Supplements Sustainability Weight Management Nutrition Evidence Based Wheat 101: Nutrition Facts and Health Effects Written by Atli Arnarson BSc, PhD — Updated on April 4, 2019 Nutrition Vitamins & minerals Plant compounds Benefits Celiac Downsides Spelt Bottom line Wheat is a cereal grain grown in many varieties worldwide. It provides antioxidants, vitamins, minerals, and fiber. Many baked goods contain white and whole-wheat flour. However, wheat products also contain gluten, which some people do not tolerate. Wheat is one of the world’s most commonly consumed cereal grains. It comes from a type of grass ( Triticum ) that is grown in countless varieties worldwide. Bread wheat, or common wheat, is the primary species. Other closely related species include durum, spelt, emmer, einkorn, and Khorasan wheat. White and whole-wheat flour are key ingredients in baked goods like bread. Other wheat-based foods include pasta, noodles, semolina, bulgur, and couscous. Wheat is highly controversial because it contains a protein called gluten, which can trigger a harmful immune response in predisposed individuals. However, whole-grain wheat can be a rich source of antioxidants, vitamins, minerals, and fiber for people who tolerate it. This article tells you everything you need to know about wheat. Share on Pinterest Nutrition facts Wheat is mainly composed of carbs but also has moderate amounts of protein. Here are the nutrition facts for 3.5 ounces (100 grams) of whole-grain wheat flour ( 1 ): Calories: 340 Water: 11% Protein: 13.2 grams Carbs: 72 grams Sugar: 0.4 grams Fiber: 10.7 grams Fat: 2.5 grams Carbs Like all cereal grains, wheat is mainly composed of carbs . Starch is the predominant carb in the plant kingdom, accounting for over 90% of the total carb content in wheat ( 1 ). The health effects of starch mainly depend on its digestibility, which determines its effect on blood sugar levels. High digestibility may cause an unhealthy spike in blood sugar after a meal and have harmful effects on health, especially for people with diabetes. Similar to white rice and potatoes , both white and whole wheat rank high on the glycemic index (GI), making them unsuitable for people with diabetes ( 2 , 3 ). On the other hand, some processed wheat products — such as pasta — are digested less efficiently and thus don’t raise blood sugar levels to the same extent ( 2 ). Fiber Whole wheat is high in fiber — but refined wheat contains almost none. The fiber content of whole-grain wheat is 12–15% of the dry weight ( 1 ). As they’re concentrated in the bran, fibers are removed during the milling process and largely absent from refined flour. The main fiber in wheat bran is arabinoxylan (70%), which is a type of hemicellulose. The rest is mostly made up of cellulose ( 4 , 5 ). Most wheat fiber is insoluble, passing through your digestive system almost intact and adding bulk to stool. Some fibers also feed your gut bacteria ( 6 , 7 , 8 ). What’s more, wheat contains small amounts of soluble fibers, or fructans, that may cause digestive symptoms in people with irritable bowel syndrome (IBS) ( 9 ). By and large, though, wheat bran may have beneficial effects on gut health . Protein Proteins make up 7–22% of wheat’s dry weight ( 1 , 10 ). Gluten a large family of proteins, accounts for up to 80% of the total protein content. It’s responsible for the unique elasticity and stickiness of wheat dough, the properties that make it so useful in breadmaking. Wheat gluten can have adverse health effects in people with gluten intolerance. SUMMARY Carbs are the main nutritional component of wheat. Still, this grain harbors significant amounts of fiber, which may aid your digestion. Its protein mostly comes in the form of gluten. Vitamins and minerals Whole wheat is a good source of several vitamins and minerals. As with most cereal grains, the amount of minerals depends on the soil in which it’s grown. Selenium. This trace element has various essential functions in your body. The selenium content of wheat depends on the soil — and is very low in some regions, including China ( 11 , 12 ). Manganese. Found in high amounts in whole grains, legumes , fruits and vegetables, manganese may be poorly absorbed from whole wheat due to its phytic acid content ( 13 ). Phosphorus. This dietary mineral plays an essential role in the maintenance and growth of body tissues. Copper. An essential trace element, copper is often low in the Western diet. Deficiency may have adverse effects on heart health ( 14 ). Folate. One of the B vitamins, folate is also known as folic acid or vitamin B9. It’s particularly important during pregnancy ( 15 ). Some of the most nutritious parts of the grain — the bran and germ — are absent from white wheat because they’re removed during the milling and refining process. Therefore, white wheat is relatively poor in many vitamins and minerals compared to whole-grain wheat. Because wheat accounts for a large portion of people’s food intake, flour is regularly enriched with vitamins and minerals. In fact, enrichment of wheat flour is mandatory in many countries ( 16 ). Enriched wheat flour may be a good source of iron, thiamine, niacin, calcium, and vitamin B6, in addition to the above nutrients. SUMMARY Whole wheat may be a decent source of several vitamins and minerals, including selenium, manganese, phosphorus, copper, and folate. Other plant compounds Most of the plant compounds in wheat are concentrated in the bran and germ, which are absent from refined white wheat ( 4 , 17 ). The highest levels of antioxidants are found in the aleurone layer, a component of the bran. Wheat aleurone is also sold as a dietary supplement ( 18 ). Common plant compounds in wheat include: Ferulic acid. This polyphenol is the predominant antioxidant in wheat and other cereal grains ( 17 , 18 , 19 ). Phytic acid. Concentrated in the bran, phytic acid may impair your absorption of minerals, such as iron and zinc. Soaking, sprouting, and fermenting grains can reduce its levels ( 20 , 21 ). Alkylresorcinols. Found in wheat bran, alkylresorcinols are a class of antioxidants that may have a number of health benefits ( 22 ). Lignans. These are another family of antioxidants present in wheat bran. Test-tube studies indicate that lignans may help prevent colon cancer ( 23 ). Wheat germ agglutinin. This protein is concentrated in wheat germ and blamed for a number of adverse health effects. However, lectins are inactivated with heat — and ",
+      "page_count": null,
+      "final_url": "https://www.healthline.com/nutrition/foods/wheat",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "RELEVANT_NOT_FULLY_VERIFIED",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "A product-specific phrase occurs in retrieved page text, but not in the opening page heading; relevance or context needs review.",
+      "product_form_terms_in_page_text": [
+        "wheat flour",
+        "whole wheat flour"
+      ],
+      "related_terms_in_page_text": [
+        "wheat"
+      ],
+      "publisher_domain_observed": "www.healthline.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-9f48402c9c51bb37",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Stone-milling particle size drives acrylamide formation level in chapati: Implications for sustainable food security.",
+    "url": "https://doi.org/10.1016/j.foodchem.2026.149276",
+    "snippet": "This study examined the effect of stone mill (SM) gap settings 0.2, 0.4, 0.8, 1.0, 1.3, and 1.6 mm (S1, S2, S3, S4, S5, and S6, respectively) on the physicochemical, functional properties of whole wheat flour (atta) and acrylamide (AA) levels in chapati by varying the particle size (PS). S1 and S2 significantly (p < 0.05) produced finer particles (<100 μm), lighter color (L* = 84.25), and higher damaged starch (DS) (25.97%), which strongly correlated with reducing sugars (RS) (8.91 g/100 g; R<sup>2</sup> = 0.95). As the gaps increased (S5 and S6), DS decreased to 11.15%, lightness (L*) decreased to 77.88, and RSs declined to 3.12 g/100 g. DSC showed increased gelatinization onset and enthalpy with coarser flours, as well as earlier gelatinization and viscosity onset, while farinograph results indicated a decline in water absorption (90.52% to 69.2%). The nutritional composition showed no significant changes, except for moisture, which was lower in the finer flours. A significant (p < 0.05) 53% reduction in AA formation was observed across chapatis from samples S1 to S6. AA levels were 88.17, 68.00, 61.36, 59.31, 58.02, and 41.01 μg/kg for S1-S6, respectively. This decrease showed a strong correlation with DS and RS. Sensory results favored chapati from S3 and S4, highlighting the need to optimize milling gaps to balance functionality, safety, and quality.",
+    "publication_date": "2026-04-19",
+    "retrieved_at": "2026-12-18T20:43:28.722984+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\"",
+    "matched_queries": [
+      "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Wheat flour (Atta)."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-cad63e508febd164",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Effect of milling methods on acrylamide levels in chapatti and poori.",
+    "url": "https://doi.org/10.1016/j.foodchem.2025.145195",
+    "snippet": "This study evaluated the effects of various milling techniques on the damaged starch, particle size, and amino acid content of whole wheat flour (Atta), focusing on their impact on acrylamide (AA) formation in chapatti and poori. Wheat was processed using roller mills (RM), hammer mills (HM), plate mills (PM), and chakki mills (CM). Significant differences in the physicochemical properties of the Attas were observed across the milling methods. Damaged starch (DS) levels varied significantly, with PM and CM Atta showing higher levels (15.83 % and 17.27 %, respectively) compared to RM (8.64 %) and HM (9.81 %). Principal component analysis (PCA) of the physicochemical properties of the differently milled atta revealed variability, with PC1 accounting for 69.3 % and PC2 for 23.5 %. However, significant variations in amino acid content were observed in all atta. These physicochemical properties influenced products' moisture content, texture, and sensory qualities. AA content in chapatti was measured at 113.81, 126.66, 141.93, and 178.44 μg/kg, while poori exhibited levels of 141.27, 146.59, 170.70, and 171.77 μg/kg for RM, HM, PM, and CM Attas, respectively. These significant (p < 0.05) differences are attributed to variations in particle size (PS), DS content, and reducing sugar (RS) levels among the flours. This study highlights that optimizing milling methods can help reduce AA formation while preserving the final products' nutritional, physical, and sensory qualities. Implementing milling interventions offers a promising strategy for producing safer, high-quality baked and fried goods.",
+    "publication_date": "2025-06-16",
+    "retrieved_at": "2026-12-18T20:43:28.722984+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\"",
+    "matched_queries": [
+      "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Wheat flour (Atta)."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-1ff787f36bd4cb75",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Bilinear surface model-enhanced determination of gluten quality in whole wheat flour by NIR spectroscopy.",
+    "url": "https://doi.org/10.1016/j.fochx.2026.104541",
+    "snippet": "Gluten content and strength are key indicators of whole wheat flour processing quality, and their rapid non-destructive detection is crucial for quality screening and wheat variety breeding. This paper proposed a covariance guided stratified sampling (CGSS) algorithm for partitioning multi-indicator small sample sets. Furthermore, a novel analytical framework combining a bilinear surface model with machine learning algorithms is presented to simultaneously detect gluten content and strength indicators. The results showed that the novel modeling approach combined with CARS-LASSO achieved optimal prediction, with test R2 values of 0.98, 0.93, 0.89, 0.84, and 0.83 and RPD values of 6.73, 3.77, 3.08, 2.47, and 2.40 for WGS, GI, DGC, WGC, and WGC (14% MB), respectively. The proposed model, incorporating machine learning algorithms, provides a novel approach for the quantitative and rapid simultaneous detection of gluten properties in whole wheat flour.",
+    "publication_date": "2026-10-05",
+    "retrieved_at": "2026-12-18T20:43:28.722984+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\"",
+    "matched_queries": [
+      "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: whole wheat flour."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-0d4f6ec794b01036",
+    "product_id": "TF-P020",
+    "product_name": "Wheat flour (Atta)",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Significance of UV and Acidic Water Tempering Treatments on Inactivating Pathogenic E. coli on Hard Red Winter (HRW) Wheat Grains and Whole Wheat Flour Quality.",
+    "url": "https://doi.org/10.1016/j.jfp.2026.100812",
+    "snippet": "Nonthermal hurdle approaches could improve decontamination efficacy in food products without compromising quality. This study evaluated the effects of UV-C and acidic water tempering treatments in reducing the Shiga toxin-producing E. coli (STEC) contamination on wheat grains and its potential effects on the wheat flour produced. Hard red winter (HRW) wheat grains were inoculated (high: 6.4 ± 0.1 log CFU/g and low: 4.7 ± 0.2 log CFU/g) with STEC O121/O26 and treated with UV-C (255 to 280 nm; 0 to 80 min exposure time) alone or in combination with acidic water (5% lactic acid - LA) tempering (18 h). UV-C exposure (280 nm) from 10 to 80 min resulted in STEC load reductions (P < 0.0001) ranging from 1.4 to 2.3 logs and 0.4 to 1.3 logs at high and low inoculation levels, respectively. Combining both acidic water tempering and UV-C (280 nm, 40 min) resulted in an STEC load reduction of 2.3-3.6 logs within 12 h of tempering. The combined treatment (UV-C and LA) showed a synergistic effect (O/E ratio > 1; 1.1-1.3) against pathogenic E. coli, as shorter times were needed (≈6 h) for a 3-log reduction relative to the individual treatments. This was supported by the lower (P < 0.05) predicted time required for a 3-log reduction (9.4 to 13.0 h) relative to the individual treatments (≥ 28.9 h). The LA/UV tempering treatment produced whole wheat flour with a comparable color profile, particle morphology, solvent retention capacity, and pasting properties to whole wheat flour produced with conventional tempering (water). This study showed the potential of UV-C and acidic water tempering as an effective hurdle approach combination for mitigating E. coli contamination on wheat grains without affecting quality. These findings can be used as a basis for addressing enteric pathogen contami",
+    "publication_date": "2026-05-14",
+    "retrieved_at": "2026-12-18T20:43:28.722984+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\"",
+    "matched_queries": [
+      "\"Wheat flour (Atta)\" \"atta\" \"whole wheat flour\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: whole wheat flour."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

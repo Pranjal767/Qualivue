@@ -1,18 +1,26 @@
+import { SourceLink } from './source-link'
 import { lazy, Suspense, useState } from 'react'
 import { ArrowUpRight, BookOpen, Clock3, Leaf, ShieldCheck } from 'lucide-react'
 import { basisNames, nutrients, type Assessment, type ClaimInput, type Panel } from '@/lib/api'
 import { Card } from '@/components/ui/primitives'
 import { ProductCard } from '@/components/catalog'
+import { LaboratoryEvidence } from '@/components/laboratory-evidence'
+import { Guide } from './guide'
+import { CuratedResearch, Overview } from '@/components/curated-research'
 import { EvidenceStandards } from '@/components/evidence-standards'
 import { ClaimChecker } from '@/components/claim-checker'
-import { Stars } from '@/components/stars'
+import { Evidence } from './evidence'
+import { Context } from '@/routes/publication'
+import { templates } from '@/lib/watch'
+import type { ProductResearch } from '@/lib/api'
 
 const NutritionChart = lazy(() => import('./nutrition-chart'))
 
 const number = new Intl.NumberFormat('en', { maximumFractionDigits: 3 })
-const sourceNames = {
-  demo: 'Fictional Talk4Food demo label',
+const sourceNames: Record<Assessment['provenance'][number]['source'], string> = {
+  demo: 'Fictional demo label',
   open_food_facts: 'Open Food Facts',
+  talk4food_research: 'Talk4Food research catalogue',
   manual_label: 'Manually entered label',
   confirmed_ocr: 'Reviewed label extraction',
 }
@@ -52,26 +60,47 @@ function Nutrition({ panels }: { panels: Panel[] }) {
   </>
 }
 
-export function Report({ assessment, claimInput }: { assessment: Assessment; claimInput: ClaimInput }) {
+export function Report({ assessment, claimInput, productName, category, research, code, categoryName }: {
+  code?: string
+  categoryName?: string | null
+  category?: string | null
+  assessment: Assessment
+  claimInput: ClaimInput
+  productName?: string
+  research?: ProductResearch
+}) {
   const { rating, child_guidance: child, ingredients, references } = assessment
   const sourceLinks = (ids: string[]) => ids.map(id => {
     const reference = references.find(item => item.id === id)
-    return reference && <a key={id} className="text-link secondary text-xs" href={reference.url}>{reference.title}<ArrowUpRight size={12} aria-hidden="true" /></a>
+    return reference && <SourceLink key={id} className="text-link secondary text-xs" href={reference.url}>{reference.title}<ArrowUpRight size={12} aria-hidden="true" /></SourceLink>
   })
 
   const labelSource = assessment.provenance[0]
+  const missingFields = assessment.missing_fields.map(field =>
+    labelSource?.source === 'talk4food_research' && field === 'category'
+      ? 'nutrition scoring category'
+      : field.replaceAll('_', ' '),
+  )
+  const categoryTemplate = category
+    ? Object.entries(templates).find(([slug]) => slug === category)?.[1]
+    : undefined
+  const missingLabel = research && !assessment.nutrition.length && !ingredients.text && !ingredients.allergens_text
   return <div className="report space-y-6">
-    <ClaimChecker input={claimInput} source={labelSource ? sourceNames[labelSource.source] : 'Available label'}
+    {research && code && <Overview research={research} code={code} name={productName || 'Product'} />}
+    <ClaimChecker assessment={assessment} input={claimInput} source={labelSource ? sourceNames[labelSource.source] : 'Available label'}
       sourceUrl={labelSource?.source_url} />
-    <EvidenceStandards comparisons={assessment.standards ?? []} />
+    {missingLabel
+      ? <div className="unavailable"><strong>Ingredient and Nutrition Information · Data not available</strong>
+        <p>Nutrition and ingredients require a specific pack. Use Check a label above to analyse yours.</p></div>
+      : <Evidence parameters={categoryTemplate ?? ['Laboratory analysis','Batch identity']} comparisons={assessment.standards}/>}
+    {(!research || assessment.standards?.length) ? <EvidenceStandards comparisons={assessment.standards ?? []} /> : null}
+    {!research && <LaboratoryEvidence productName={productName} />}
+    {!missingLabel && <>
     <div className="grid gap-4 lg:grid-cols-2">
       <Card className="report-card">
-        <h2>Talk4Food rating</h2>
-        {rating.stars != null
-          ? <div className="my-3 flex flex-wrap items-center gap-3"><Stars rating={rating.stars} /><span className="font-bold">{rating.stars} out of 5 stars</span></div>
-          : <p className="my-3 font-semibold text-caution">Insufficient data for a rating</p>}
-        {assessment.missing_fields.length > 0 && <p className="mb-3 text-sm text-muted-foreground">
-          Missing {assessment.missing_fields.map(field => field.replaceAll('_', ' ')).join(', ')}.
+        <h2>Nutrition context</h2>
+        {missingFields.length > 0 && <p className="my-3 text-sm text-muted-foreground">
+          Missing {missingFields.join(', ')}.
         </p>}
         {rating.reasons.length > 0 && <ul className="list-disc space-y-1 pl-5 text-sm text-muted-foreground">
           {rating.reasons.map(reason => <li key={reason.code}>{reason.message}</li>)}
@@ -104,11 +133,14 @@ export function Report({ assessment, claimInput }: { assessment: Assessment; cla
       </ul>}
     </Card>
 
+    </>}
+    {research && code && <Guide code={code} name={productName || 'Product'} category={categoryName}/>}
+    {research ? <CuratedResearch research={research} name={productName || 'Product'} category={category} /> : <Context product={productName}/>}
     {assessment.alternatives.length > 0 && <section>
       <h2 className="mb-1 text-2xl font-bold">Product alternatives</h2>
-      <p className="mb-4 text-sm text-muted-foreground">{assessment.alternatives[0].comparison_reason}</p>
+      <p className="mb-4 text-sm text-muted-foreground">Other products in the same category</p>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{assessment.alternatives.map(item => (
-        <ProductCard key={item.product.id} product={item.product} stars={item.stars} />
+        <ProductCard key={item.product.id} product={item.product} />
       ))}</div>
     </section>}
 
@@ -128,7 +160,7 @@ export function Report({ assessment, claimInput }: { assessment: Assessment; cla
       <h2 className="flex items-center gap-2"><BookOpen size={21} className="text-primary" aria-hidden="true" />Data and references</h2>
       <ul className="mt-3 space-y-2 text-sm">
         {assessment.provenance.map(source => <li key={source.source}>
-          {source.source_url ? <a className="text-link" href={source.source_url}>{sourceNames[source.source]}<ArrowUpRight size={14} aria-hidden="true" /></a> : sourceNames[source.source]}
+          {source.source_url ? <SourceLink className="text-link" href={source.source_url}>{sourceNames[source.source]}<ArrowUpRight size={14} aria-hidden="true" /></SourceLink> : sourceNames[source.source]} · {source.observed_at.slice(0,10)}
         </li>)}
         {references.map(reference => <li key={reference.id}>
           {sourceLinks([reference.id])}<p className="text-muted-foreground">{reference.locator}</p>

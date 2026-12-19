@@ -1,0 +1,587 @@
+[
+  {
+    "id": "H-S001",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards Regulations - Food Products Standards and Food Additives",
+    "url": "https://www.fssai.gov.in/food-law/regulations/compendium/food-products-standards",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "Official compendium directory source retained as historical discovery record; direct Chapter 2.8 and Gazette sources are now listed separately."
+  },
+  {
+    "id": "H-S002",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Chapter 2.8 Sweetening Agents including Honey, Version 1",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%202_8%20(Sweetening%20agents%20including%20Honey).pdf",
+    "publication_date": "2023-09-01",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Official FSSAI compendium inspected. It is not itself a legal document; the current honey limits were cross-checked against the 2021 Gazette amendment."
+  },
+  {
+    "id": "H-S003",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) Fifth Amendment Regulations, 2021",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/amendments/food-products-standards/619b553646e10Gazette_Notification_Oil_Flour_22_11_2021.pdf",
+    "publication_date": "2021-11-15",
+    "effective_date": "2021-11-15",
+    "compliance_date": "2022-06-01",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Original Gazette PDF inspected. Its clause (7) amends regulation 2.8.3 and replaces the honey definition, table of parameters/limits, processing and labelling provisions."
+  },
+  {
+    "id": "H-S004",
+    "source_type": "historical_comparative_test",
+    "organization": "Consumer Voice, hosted by Department of Consumer Affairs",
+    "title": "Honey - Comparative Test, Consumer Voice January 2015",
+    "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/Honey_consumer_products.pdf",
+    "publication_date": "2015-01",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "Accessible Consumer Voice report PDF inspected. It claims testing in an NABL-accredited laboratory but does not name the lab, certificate/scope, lab report number, sample batch or test dates. It is not an official enforcement report."
+  },
+  {
+    "id": "AUTO-5fdf2e1221e5e754",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org › wiki › Honey",
+    "url": "https://en.wikipedia.org/wiki/Honey",
+    "snippet": "wikipedia.org https:// en.wikipedia.org › wiki › Honey Honey - Wikipedia Honey is produced by bees who have collected nectar or honeydew. Bees value honey for its sugars, which they consume to support … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:20.198957+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+      "(\"Honey\" OR \"shahad\") adulteration contaminants quality India",
+      "(\"Honey\" OR \"shahad\") laboratory testing report results India",
+      "(\"Honey\" OR \"shahad\") government FSSAI enforcement recall testing India",
+      "(\"Honey\" OR \"shahad\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:20.193271+00:00",
+      "content_type": "text/html",
+      "content_sha256": "43cb2399c7af86ac8f7e2bf88c9e1b38f240c5cd78bf8adc4b11794b55c0c133",
+      "text_excerpt": "Honey - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Formation Toggle Formation subsection 1.1 Honey bees 1.2 Other insects 1.3 Human intervention 2 Production Toggle Production subsection 2.1 Collection 2.2 Preservation 2.3 Production 3 Adulteration 4 Modern uses Toggle Modern uses subsection 4.1 Food 4.2 Fermentation 4.3 Health 4.3.1 Allergies 4.3.2 Wounds and burns 4.3.3 Antibiotic 4.3.4 Cough 4.3.5 Other 4.3.6 Health hazards 4.3.6.1 Botulism 4.3.6.2 Toxic honey 4.3.7 Folk medicine 5 Physical and chemical properties Toggle Physical and chemical properties subsection 5.1 Phase transitions 5.2 Rheology 5.3 Electrical and optical properties 5.4 Hygroscopy and fermentation 5.5 Thermal characteristics 5.6 Acid content and flavor effects 5.7 Volatile organic compounds 6 Classification Toggle Classification subsection 6.1 Plant source 6.1.1 Monofloral 6.1.2 Polyfloral 6.1.3 Honeydew honey 6.2 By packaging and processing 6.3 Grading 6.4 Indicators of quality 7 Nutrition Toggle Nutrition subsection 7.1 Sugar profile 8 History 9 Religious significance 10 Popular culture 11 See also 12 References 13 Bibliography 14 External links Toggle the table of contents Honey 195 languages Afrikaans Alemannisch አማርኛ Aragonés Ænglisc العربية ܐܪܡܝܐ مصرى Asturianu Aymar aru Azərbaycanca تۆرکجه Башҡортса Basa Bali Boarisch Žemaitėška Bikol Central Беларуская (тарашкевіца) Беларуская Български भोजपुरी বাংলা Brezhoneg Bosanski Буряад Català Нохчийн Cebuano ᏣᎳᎩ Tsetsêhestâhese کوردی Corsu Čeština Чӑвашла Cymraeg Dansk Dagbanli Deutsch Ελληνικά Esperanto Español Eesti Euskara Estremeñu فارسی Suomi Français Nordfriisk Furlan Frysk Gaeilge Gàidhlig Galego Avañe'ẽ गोंयची कोंकणी / Gõychi Konknni Farefare Hausa 客家語 / Hak-kâ-ngî עברית हिन्दी Fiji Hindi Hrvatski Kreyòl ayisyen Magyar Հայերեն Արեւմտահայերէն Interlingua Jaku Iban Bahasa Indonesia Ilokano ГӀалгӀай Ido Íslenska Medžuslovjansky Italiano 日本語 Jawa ქართული Taqbaylit Tyap Kumoring Қазақша ಕನ್ನಡ Yerwa Kanuri 한국어 کٲشُر Kurdî Kernowek Кыргызча Latina Ladino Lëtzebuergesch Лезги Lingua Franca Nova Ligure Lombard Lingála Lietuvių Latviešu Madhurâ Basa Banyumasan Мокшень Malagasy Олык марий Minangkabau Македонски മലയാളം Монгол Moore मराठी Кырык мары Bahasa Melayu မြန်မာဘာသာ Эрзянь Nāhuatl Napulitano Nedersaksies Plattdüütsch नेपाली नेपाल भाषा Nederlands Norsk nynorsk Norsk bokmål Nouormand Diné bizaad Occitan Livvinkarjala ଓଡ଼ିଆ Ирон ਪੰਜਾਬੀ Polski Piemontèis پنجابی پښتو Português Runa Simi Ikirundi Română Armãneashti Руски Русский Русиньскый Ikinyarwanda संस्कृतम् Саха тыла Sardu Sicilianu Scots سنڌي Srpskohrvatski / српскохрватски සිංහල Simple English Slovenčina سرائیکی Slovenščina ChiShona Soomaaliga Shqip Српски / srpski Sesotho Seeltersk Sunda Svenska Kiswahili தமிழ் ತುಳು తెలుగు Тоҷикӣ ไทย Türkmençe Tagalog Tolışi Toki pona Türkçe Татарча / tatarça ChiTumbuka ئۇيغۇرچە / Uyghurche Українська اردو Oʻzbekcha / ўзбекча Vepsän kel’ Tiếng Việt West-Vlams Volapük Walon Winaray 吴语 მარგალური ייִדיש Yorùbá Vahcuengh 文言 閩南語 / Bân-lâm-gí 粵語 中文 Edit links Article Talk English Read View source View history Save Tools Tools move to sidebar hide Actions Read View source View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Wikimedia Commons Wikiquote Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Foodstuff produced by bees For other uses, see Honey (disambiguation) . A jar of honey with a honey dipper and an American biscuit Honey is a sweet and viscous foodstuff made by several species of bees , the best-known of which are honey bees . [ 1 ] [ 2 ] Honey is made and stored to nourish bee colonies . Bees produce honey by gathering and then refining the sugary secretions of plants (primarily floral nectar ) or the secretions of other insects, like the honeydew of aphids . This refinement takes place both within individual bees, through regurgitation and enzymatic activity, and during storage in the hive, through water evaporation that concentrates the honey's sugars until it is thick and viscous. Honey bees stockpile honey in the hive . Within the hive is a structure made from beeswax called honeycomb . The honeycomb is made up of hundreds or thousands of hexagonal cells, into which the bees regurgitate honey for storage. Other honey-producing species of bee store the substance in different structures, such as the pots made of wax and resin used by the stingless bee . [ 1 ] [ 2 ] [ 3 ] Honey for human consumption is collected from wild bee colonies, or from the hives of domesticated bees. The honey produced by honey bees is the most familiar to humans, thanks to its worldwide commercial production and availability. [ 4 ] The husbandry of bees is known as beekeeping or apiculture, with the cultivation of stingless bees usually referred to as meliponiculture . Honey is sweet because of its high concentrations of the monosaccharides fructose and glucose . It has about the same relative sweetness as sucrose (table sugar). [ 5 ] [ 6 ] One standard tablespoon (14 mL) of honey provides around 180 kilojoules (43 kilocalories ) of food energy . It has attractive chemical properties for baking and a distinctive flavor when used as a sweetener. [ 5 ] Due to honey's high sugar concentration and acidic pH level many microorganisms cannot grow in it and, when properly stored, honey therefore does not spoil . [ 7 ] Samples of honey discovered in archaeological contexts have proven edible even after millennia. [ 8 ] [ 9 ] French honey from different floral sources, with visible differences in color and texture Honey use and production has a long and varied history, with its beginnings in prehistoric times . Several cave paintings in Cuevas de la Araña in Spain depict humans foraging for honey at least 8,000 years ago. [ 10 ] [ 11 ] While Apis mellifera is an Old World insect , large-scale meliponiculture of New World stingless bees has been practiced by Mayans since pre-Columbian times. [ 2 ] [ 12 ] Formation A honey bee with its proboscis extended into a calyx of goldenrod Honeycomb displaying hexagonal prismatic wax cells in which honey bees store honey Honey bees Honey is produced by bees who have collected nectar or honeydew . Bees value honey for its sugars, which they consume to support general metabolic activity , especially that of their flight muscles during foraging , and as a food for their larvae . To this end bees stockpile honey to provide for themselves during ordinary foraging as well as during lean periods, as in overwintering . [ 13 ] [ 14 ] During foraging bees use part of the nectar they collect to power their flight muscles. The majority of nectar collected is not used to directly nourish the insects but is instead destined for regurgitation , enzymatic digestion , and finally long-term storage as honey. [ 13 ] [ 15 ] During cold weather or when other food sources are scarce, adult and larval bees consume stored honey, which is many times more energy-dense as the nectar from which it is made. [ 14 ] After leaving the hive, a foraging bee collects sugar-rich nectar or honeydew. Nectar from the flower generally has a water content of 70 to 80% and is much less viscous than finished honey, which usually has a water content around 18%. [ 16 ] [ 17 ] The water content of honeydew from aphids and other true bugs is generally very close to the sap on which those insects feed and is usually somewhat more dilute than nectar. One source describes the water content of honeydew as around 89%. [ 18 ] Whether it is feeding ",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Honey",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "honey"
+      ],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-9a085f0e82eeca04",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.amazon.in",
+    "title": "amazon.in https://www.amazon.in › raw- honey",
+    "url": "https://www.amazon.in/raw-honey/s?k=raw+honey",
+    "snippet": "amazon.in https://www.amazon.in › raw- honey Amazon.in: Raw Honey Explore a wide range of raw organic honey varieties. Find certified, unheated options rich in natural enzymes and antioxidants.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:22.841348+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+      "(\"Honey\" OR \"shahad\") adulteration contaminants quality India",
+      "(\"Honey\" OR \"shahad\") laboratory testing report results India",
+      "(\"Honey\" OR \"shahad\") government FSSAI enforcement recall testing India",
+      "(\"Honey\" OR \"shahad\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:22.832380+00:00",
+      "content_type": "text/html",
+      "content_sha256": "366de5b7d1ac194d34fb873bba0d0842823b6973d9a6ae54e5df2bc4e6c186e1",
+      "text_excerpt": "Amazon.in : raw honey Skip to Main content Results Filters Filters Keyboard shortcuts Search alt + / Cart shift + alt + C Home shift + alt + H Orders shift + alt + O Show/Hide shortcuts shift + alt + Z To move between items, use your keyboard's up or down arrows. .in Delivering to Pune 411005 Update location All Select the department you want to search in All Categories Alexa Skills Amazon Devices Amazon Fashion Amazon Fresh Meat Amazon Pharmacy Appliances Apps & Games Audible Audiobooks Baby Beauty Books Car & Motorbike Clothing & Accessories Collectibles Computers & Accessories Deals Electronics Furniture Garden & Outdoors Gift Cards Grocery & Gourmet Foods Health & Personal Care Home & Kitchen Industrial & Scientific Jewellery Kindle Store Luggage & Bags Luxury Beauty Movies & TV Shows MP3 Music Music Musical Instruments Office Products Pet Supplies Prime Video Shoes & Handbags Software Sports, Fitness & Outdoors Subscribe & Save Tools & Home Improvement Toys & Games Under ₹500 Video Games Watches Search Amazon.in EN Hello, sign in Account & Lists Returns & Orders 0 Cart All Amazon Pay Mobiles Today's Deals Coupons Flights Customer Service Bestsellers Audible New Releases Fashion Electronics Computers Books Kindle eBooks Car & Motorbike Gift Cards Sports, Fitness & Outdoors Fresh Grocery & Gourmet Foods Home & Kitchen Video Games Baby Toys & Games Pet Supplies Custom Products Home Improvement Subscribe & Save Beauty & Personal Care Prime AmazonBasics 1-48 of over 3,000 results for \"raw honey\" Sort by: Featured Price: Low to High Price: High to Low Avg. Customer Review Newest Arrivals Best Sellers Sort by: Featured Raw organic forest honey Sponsored | Top 10 best-selling brand in honey | Shop NATURE TRUST Shop now Previous page Nature Trust Raw Organic Forest Honey,1kg, Wild, Unprocessed, Unheated, Non Pasteurized, Original Honey Pure and Natural 4.4 4.4 out of 5 stars. (249) ₹597.98 ₹ 597 . 98 ( ₹59.80 ₹59.80 / 100 g) M.R.P: ₹1,299.00 Nature Trust Raw Organic Forest Honey,1200 Gram, Wild, Unprocessed, Unheated, Non Pasteurized, Original Honey Pure and Natural (1.2 Kg) 4.1 4.1 out of 5 stars. (2.1k) ₹664.00 ₹ 664 . 00 ( ₹55.33 ₹55.33 / 100 g) M.R.P: ₹1,200.00 Nature Trust Raw Organic Forest Honey,1200g Pack of 3, Wild, Unprocessed, Unheated, Non Pasteurized, Original Honey Pure and Natural (1.2 Kg Pack of 3) 4.4 4.4 out of 5 stars. (65) ₹1,716.00 ₹ 1,716 . 00 ( ₹47.67 ₹47.67 / 100 g) M.R.P: ₹3,600.00 Next page Results Check each product page for other buying options. Sponsored Sponsored You are seeing this ad based on the product’s relevance to your search query. Let us know Zandu Pure Honey, 1kg | Guaranteed Pure & Natural | Sourced from Sunderbans and other forests | Rich in antioxidant | German Lab Tested | 500+ Quality Tests | No Added Sugar 4.1 4.1 out of 5 stars (32.1K) 5K+ bought in past month Price, product page ₹270 ₹ 270 ( ₹27 ₹27 /100 g) M.R.P: ₹475 M.R.P: ₹475 ₹475 (43% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Mon, 21 Dec on ₹499 of items shipped by Amazon Or fastest delivery Today 8 am - 12 pm Add to cart Sponsored Sponsored You are seeing this ad based on the product’s relevance to your search query. Let us know ROSIER Wild Forest Himalayan Honey, Pure (500 gm) 3.7 3.7 out of 5 stars (1.1K) 1K+ bought in past month Limited time deal Price, product page ₹499 ₹ 499 ( ₹99.80 ₹99.80 /100 g) M.R.P: ₹589 M.R.P: ₹589 ₹589 (15% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Mon, 21 Dec Or fastest delivery Today 8 am - 12 pm Add to cart Sponsored Sponsored You are seeing this ad based on the product’s relevance to your search query. Let us know Nature's Nectar Raw Organic Honey 400g | Pure NMR Tested | Raw and Unprocessed 4.1 4.1 out of 5 stars (3.4K) 5K+ bought in past month Price, product page ₹388 ₹ 388 ( ₹97 ₹97 /100 g) M.R.P: ₹500 M.R.P: ₹500 ₹500 (22% off) You pay ₹380.24 2% off coupon applied You pay ₹380.24 with coupon FREE delivery Mon, 21 Dec on ₹499 of items shipped by Amazon Or fastest delivery Today 8 am - 12 pm Add to cart Sponsored Sponsored You are seeing this ad based on the product’s relevance to your search query. Let us know A TATA Product – Organic India Himalayan Multi Floral Honey – 250g, Raw & Unprocessed, Natural & Organic, Sourced from the Shivalik Range of the Himalayas, Rich in Nutrients, Antioxidants 4.1 4.1 out of 5 stars (3.9K) 6K+ bought in past month Price, product page ₹200 ₹ 200 ( ₹80 ₹80 /100 g) M.R.P: ₹235 M.R.P: ₹235 ₹235 (15% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Thu, 24 Dec on ₹499 of items shipped by Amazon Add to cart Sponsored Sponsored You are seeing this ad based on the product’s relevance to your search query. Let us know Nature Trust Raw Organic Forest Honey,1kg, Wild, Unprocessed, Unheated, Non Pasteurized, Original Honey Pure and Natural 4.4 4.4 out of 5 stars (249) 1K+ bought in past month Price, product page ₹597.98 ₹ 597 . 98 ( ₹59.80 ₹59.80 /100 g) M.R.P: ₹1,299 M.R.P: ₹1,299 ₹1,299 (54% off) You pay ₹586.02 2% off coupon applied You pay ₹586.02 with coupon FREE delivery Mon, 21 Dec Or fastest delivery Tomorrow 8 am - 12 pm Add to cart Amazon's Choice for \"raw honey\" INDIGENOUS HONEY Raw Organic Honey USDA Certified Pure Original (Pack of 1) Unprocessed Natural Unfiltered Unpasteurized- 500 g Glass Jar Honey 4.2 4.2 out of 5 stars (17.7K) 3K+ bought in past month Price, product page ₹679 ₹ 679 ( ₹135.80 ₹135.80 /100 g) M.R.P: ₹700 M.R.P: ₹700 ₹700 (3% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Wed, 23 Dec Add to cart DADEV Honey Raw Organic Honey 500g | NMR Tested | Pure Raw and Natural Honey | No Added Sugar | Unprocessed Forest Organic Honey-500gm Glass Jar 4.3 4.3 out of 5 stars (4K) 2K+ bought in past month Price, product page ₹479 ₹ 479 ( ₹95.80 ₹95.80 /100 g) M.R.P: ₹495 M.R.P: ₹495 ₹495 (3% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Mon, 21 Dec on ₹499 of items shipped by Amazon Or fastest delivery Today 8 am - 12 pm Add to cart Nature Trust Raw Organic Forest Honey,1kg, Wild, Unprocessed, Unheated, Non Pasteurized, Original Honey Pure and Natural 4.4 4.4 out of 5 stars (249) 1K+ bought in past month Price, product page ₹597.98 ₹ 597 . 98 ( ₹59.80 ₹59.80 /100 g) M.R.P: ₹1,299 M.R.P: ₹1,299 ₹1,299 (54% off) You pay ₹586.02 2% off coupon applied You pay ₹586.02 with coupon FREE delivery Mon, 21 Dec Or fastest delivery Tomorrow 8 am - 12 pm Add to cart Trending now Sponsored Zandu Pure Honey, 1kg | Guaranteed Pure & Natural | Sourced from Sunderbans and other forests | Rich in antioxidant | German Lab Tested | 500+ Quality Tests | No Added Sugar 4.1 4.1 out of 5 stars (32.1K) 5K+ bought in past month Price, product page ₹270 ₹ 270 ( ₹27 ₹27 /100 g) M.R.P: ₹475 M.R.P: ₹475 ₹475 (43% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Mon, 21 Dec on ₹499 of items shipped by Amazon Or fastest delivery Today 8 am - 12 pm Add to cart Nature Trust Raw Organic Forest Honey,1kg, Wild, Unprocessed, Unheated, Non Pasteurized, Original Honey Pure and Natural 4.4 4.4 out of 5 stars (249) 1K+ bought in past month Price, product page ₹597.98 ₹ 597 . 98 ( ₹59.80 ₹59.80 /100 g) M.R.P: ₹1,299 M.R.P: ₹1,299 ₹1,299 (54% off) You pay ₹586.02 2% off coupon applied You pay ₹586.02 with coupon FREE delivery Mon, 21 Dec Or fastest delivery Tomorrow 8 am - 12 pm Add to cart Bagrry’s Organic Wild Honey 500g | Certified Organic | Unfiltered & Unpasteurized | No Added Sugar | Naturally Rich in Nutrients & Antioxidants | Supports Weight Management | Boosts Immunity & Digestion 4.1 4.1 out of 5 stars (286) Price, product page ₹310 ₹ 310 ( ₹62 ₹62 /100 g) M.R.P: ₹599 M.R.P: ₹599 ₹599 (48% off) Up to 5% back with Amazon Pay ICICI card FREE delivery Mon, 21 Dec on ₹499 of items shipped by Amazon Or fastest delivery Tomorrow 8 am - 12 pm Add to cart The Believers Choice Raw Forest Honey 1200 Grams, Wild, Unprocessed, Unheated, Original Honey Natural, Non Pasteurized,Collected from Deep forest 4.3 4.3 out of 5 stars (342) 300",
+      "page_count": null,
+      "final_url": "https://www.amazon.in/raw-honey/s?k=raw+honey",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "honey"
+      ],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.amazon.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-9f9946747f4c7c51",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.flipkart.com",
+    "title": "flipkart.com https:// www.flipkart.com › food-products › honey › pr",
+    "url": "https://www.flipkart.com/food-products/honey/pr?sid=eat%2Clnz",
+    "snippet": "flipkart.com https:// www.flipkart.com › food-products › honey › pr Honey (शहद): Buy Honey Online in India | Flipkart.com 20 hours ago · Honey is a natural sweetener that has been used as a sweetening agent for ages. It is used in rituals and is known to … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:23.929459+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+      "(\"Honey\" OR \"shahad\") adulteration contaminants quality India",
+      "(\"Honey\" OR \"shahad\") laboratory testing report results India",
+      "(\"Honey\" OR \"shahad\") government FSSAI enforcement recall testing India",
+      "(\"Honey\" OR \"shahad\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:23.923271+00:00",
+      "content_type": "text/html",
+      "content_sha256": "92c86b1cbe8e51ff67d76bb52512cf61d381381b86cc5e3d2f4378bf25af7f0c",
+      "text_excerpt": "Honey (शहद): Buy Honey Online in India | Flipkart.com Explore Plus Login Become a Seller More Cart Filters CATEGORIES Food Products Honey Brand Packaging Discount Price . . . . . . . Min ₹200 ₹500 ₹2000 ₹5000 ₹10000 to ₹200 ₹500 ₹2000 ₹5000 ₹10000 ₹10000+ Customer Ratings 4★ & above 3★ & above 2★ & above 1★ & above Organic ? Source Country Of Origin Offers Special Price Gourmet New Arrivals GST Invoice Available Availability Home Food Products Honey Honey is a natural sweetener that has been used as a sweetening agent for ages. It is used in rituals and is known to have medicinal and healing properties. It is also used in beauty treatments. In its purest form, the least processed nectar is cloudy and might even have traces of bees. It has various sources and the wild variety made from the pollen of flowers is considered the most exotic of them all. For everyday use, it can be used to sweeten tea, coffee , drinks, milk, desserts, cereal , etc. Spreading honey on toasted bread tastes awesome. This versatile sweetener is offered online by top brands like Dabur, Himalaya, Saffola , and Patanajli. This syrup should ideally not be heated. You can choose from a range of this product, including strawberry and chocolate flavour and more. Honey is packed in convenient and easy-to-use packs that help you spread it conveniently on toasted bread, cakes, ice cream, etc. You can buy honey online and enjoy its sweetness and the various health benefits. You can choose the product that suits you the most and get it delivered to your doorstep without any hassles. Honey (Showing 1 – 40 products of 3,020 products) Sort By Popularity Price -- Low to High Price -- High to Low Newest First Baidyanath Honey 1 kg 1 kg 4.2 (7,037) ₹282 ₹ 500 43% off GRWM GRWM Deal Dabur Honey 1.2kg | Easy-to-Use Pack | Ideal for Everyd... 1.2 kg 4.4 (32,621) ₹383 ₹ 590 35% off Dabur Honey| Convenient Pack | Ideal for Everyday Use 500 g 4.4 (33,874) ₹230 ₹ 250 8% off Feast Organic Wild Honey with Dry Fruits & Mix Seeds 50... 500 g 4.2 (841) ₹408 ₹ 999 59% off GRWM GRWM Deal Baidyanath Honey 1 kg 1 kg 4.2 (7,037) ₹282 ₹ 500 43% off GRWM GRWM Deal Dabur Honey Squeezy 400g (Buy 1 Get 1) | Easy Squeeze P... 2 x 400 g 4.4 (93,912) ₹252 ₹ 420 40% off Wayanad Premium Pure Natural Honey | Lab Tested | No Ad... 240 g 5 (2) ₹258 ₹ 260 THE ROYAL Honey DryFruit Mix 475 g 4 (2,135) ₹265 ₹ 499 46% off Dabur Honey| Convenient Pack | Ideal for Everyday Use 1 kg 4.4 (33,874) ₹420 ₹ 495 15% off Kapiva Wild Forest Honey | Strengthens Immunity & Aids ... 250 g 4.3 (2,518) ₹234 ₹ 249 6% off GRWM GRWM Deal Baidyanath Honey 500gm | Natural Immunity Booster | Pur... 500 g 4.2 (1,995) ₹188 ₹ 255 26% off GRWM GRWM Deal Dabur Honey Squeezy 225g (Buy 1 Get 1) | Easy Squeeze P... 2 x 225 g 4.3 (5,731) ₹179 ₹ 249 28% off Bee Fresh Pure Multifloral Natural Honey 250g 250 g 4.2 (6) ₹228 ₹ 599 61% off COWBERRY Multiflora Forest Honey | 100% Organic | Energ... 500 g 4.7 (76) ₹297 ₹ 350 15% off Baidyanath Honey 250 g (pack of 2) Natural Madhu 2 x 250 g 4.3 (824) ₹203 ₹ 290 30% off GRWM GRWM Deal Afterthought Naturals Multifloral Raw Honey NMR Tested ... 750 g ₹498 ₹ 799 37% off Only 5 left Nature's Nectar Organic Honey 400g 400 g 4.3 (3,581) ₹412 ₹ 575 28% off GRWM GRWM Deal Sri Sri Tattva 100% Natural Honey, 500 g | Pure, Unproc... 500 g 4.2 (102) ₹205 ₹ 260 21% off DADEV Honey NMR Tested Pure Unprocessed Organic Raw For... 250 g 4.4 (2,595) ₹258 ₹ 259 Multani Honey | No Added Sugar | Immunity Booster 250 g 4.1 (3,718) ₹76 ₹ 125 39% off Hot Deal bon organo Unprocessed Pure Multiflora |Wild Forest|Mul... 500 g 4.1 (210) ₹271 ₹ 689 60% off GRWM GRWM Deal BEReal Raw Forest Honey 1kg | Unfiltered & Unprocessed ... 2 x 1 kg 4.5 (11) ₹1,184 ₹ 2,400 50% off PATANJALI Pure Honey, No Sugar Added, Unprocessed and O... 250 g 4.3 (10,189) ₹126 ₹ 130 3% off Only few left Dana Beena Black Forest Honey | 100% Pure & Natural | R... 125 g 4.3 (7) ₹157 ₹ 299 47% off Baidyanath Honey Squeezy 450g (225gx2) Pure Honey Natur... 2 x 225 g 4 (180) ₹177 ₹ 235 24% off GRWM GRWM Deal BEQVILLE Organic Honey NMR Tested Pure Natural Original... 500 g 4.7 (386) ₹458 ₹ 729 37% off GRWM GRWM Deal Vivi Natural Honey, India First Non-GMO Verified 1 kg 4 (371) ₹220 ₹ 510 56% off Hot Deal Dabur Honey 750g Spout Pack | Easy Pour Pack | Ideal fo... 750 g 4.2 (1,322) ₹198 ₹ 365 45% off Hot Deal NKB ORGANICS Black Forest Honey ||100% Pure & Unprocess... 400 ml 4.5 (22) ₹259 ₹ 575 54% off ZANDU Sundarban Forest Honey | Signature Taste I Pollen... 500 g 4.3 (1,132) ₹359 ₹ 625 42% off Hot Deal Baidyanath Honey 250 g, Pure Honey 250 g 4.1 (808) ₹136 ₹ 145 6% off GRWM GRWM Deal ANP BEE Raw Unpasteurized Pure Honey 500g Pack | NMR Te... 500 g 4.2 (474) ₹140 ₹ 275 49% off Hot Deal Nature's Nectar Organic Honey 400g 400 g 4.3 (3,581) ₹412 ₹ 575 28% off GRWM GRWM Deal Farmersun Raw Forest Honey 2 x 100 g ₹135 ₹ 170 20% off Dabur Organic Honey| Convenient Pack | Ideal for Everyd... 300 g 4.3 (6,157) ₹247 ₹ 330 25% off Seva Sadan Uttrakhand Madhu Natural Honey Best Agmark G... 500 g 4.2 (224) ₹325 ₹ 380 14% off GRWM GRWM Deal Dabur Honey Squeezy 700g (Buy 1 Get 1) | Easy Squeeze P... 2 x 0.7 kg 4.2 (5,065) ₹396 ₹ 660 40% off COWBERRY Multiflora Forest Honey | 100% Organic | Energ... 250 g 4.7 (76) ₹175 Vivi Natural Honey, India First Non-GMO Verified 2 x 225 ml 4 (371) ₹160 ₹ 200 20% off Forever Living Bee Honey 100% (natural bee honey) 500 g 4.5 (93) ₹1,932 ₹ 2,200 12% off Only 1 left Page 1 of 76 1 2 3 4 5 6 7 8 9 10 Next Did you find what you were looking for? Yes No Reviews for Popular Honey 1. Bee Fresh Pure Multifloral ... 4.2 6 Ratings & 1 Reviews ₹228 61% off Pure Multifloral Honey Most Helpful Review 5 Terrific Packing is awesome 💯 Read full review Hithesh Mailarapu Certified Buyer 18 days ago Recent Review 5 Terrific Packing is awesome 💯 Read full review Hithesh Mailarapu Certified Buyer 18 days ago 2. Feast Organic Wild Honey wi... 4.2 841 Ratings & 92 Reviews ₹408 59% off Premium Dry fruits Wild Raw Forest Honey Pure Honey Most Helpful Review 5 Terrific Very nice product All seeds in tha bottle Read full review Flipkart Customer Certified Buyer Jul, 2023 Recent Review 4 Delightful Fresh and best quality 🤩 Read full review Flipkart Customer Certified Buyer 24 days ago 3. Wayanad Premium Pure Natura... 5 2 Ratings & 1 Reviews ₹258 No Added Sugar QR Lab Report Lab Tested Most Helpful Review 5 Mind-blowing purchase Very good quality honey Read full review Kenz Rahman Pk Certified Buyer 13 days ago Recent Review 5 Mind-blowing purchase Very good quality honey Read full review Kenz Rahman Pk Certified Buyer 13 days ago 4. BEQVILLE Organic Honey NMR ... 4.7 386 Ratings & 161 Reviews ₹458 37% off Most Helpful Review 5 Highly recommended It's very tasty. It was pure and natural. Packaging was good. Read full review Hemavathi Bonda Certified Buyer Jan, 2024 Recent Review 5 Excellent Great Quality and packaging Read full review prabhat sen gupta Certified Buyer 2 months ago 5. Dabur Honey Squeezy 225g (B... 4.3 5,731 Ratings & 372 Reviews ₹179 28% off Most Helpful Review 5 Just wow! Awesome product... And unbelievable discount 😘🥰 Read full review Flipkart Customer Certified Buyer Feb, 2022 Recent Review 5 Terrific purchase Nice product thankyou flipkart 🤗🤗 Read full review Mahavir Ydv Certified Buyer 3 months ago Honey Price List Honey Price Dabur Honey| Convenient Pack | Ideal for Everyday Use Rs. 230 NKB ORGANICS Black Forest Honey ||100% Pure & Unprocessed||No Added Sugar Rs. 259 Wayanad Premium Pure Natural Honey | Lab Tested | No Added Sugar | QR Code Lab Report Rs. 258 Baidyanath Honey 250 g (pack of 2) Natural Madhu Rs. 203 Kapiva Wild Forest Honey | Strengthens Immunity & Aids Digestion Rs. 234 Vivi Natural Honey, India First Non-GMO Verified Rs. 220 Baidyanath Honey 250 g, Pure Honey Rs. 136 Nature's Nectar Organic Honey 400g Rs. 412 ANP BEE Raw Unpasteurized Pure Honey 500g Pack | NMR Tested I Unfiltered Honey Rs. 140 ZANDU Sundarban Forest Honey | Signature Taste I",
+      "page_count": null,
+      "final_url": "https://www.flipkart.com/food-products/honey/pr?sid=eat%2Clnz",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "honey"
+      ],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.flipkart.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-10d81bc0a2243409",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.imdb.com",
+    "title": "imdb.com https:// www.imdb.com › title",
+    "url": "https://www.imdb.com/title/tt36329495",
+    "snippet": "imdb.com https:// www.imdb.com › title Honey (TV Series 2026– ) - IMDb Honey: Created by Emma Moran. With Ann Skelly, Jannis Niewöhner, Nate Mann, Rory Kinnear. In 1982, MI6 deep cover agent … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:24.707908+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Honey\" OR \"shahad\") FSSAI standards regulations amendments",
+      "(\"Honey\" OR \"shahad\") adulteration contaminants quality India",
+      "(\"Honey\" OR \"shahad\") laboratory testing report results India",
+      "(\"Honey\" OR \"shahad\") government FSSAI enforcement recall testing India",
+      "(\"Honey\" OR \"shahad\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:24.702908+00:00",
+      "content_type": "text/html",
+      "content_sha256": "deeb70a51508b3cd0a6c359cf37fca6357dc17c03af84b3e6a8451288ce11d9d",
+      "text_excerpt": "",
+      "page_count": null,
+      "final_url": "https://www.imdb.com/title/tt36329495",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "empty_extraction",
+      "review_basis": "A retrieval record exists but contains no usable extracted page text; relevance is not inferred.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.imdb.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-c2bb323af195f6f6",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Analytical Strategies for the Detection of Pesticides, Antibiotics, and Heavy Metals in Honey: Current Advances and Implications for Food Safety.",
+    "url": "https://doi.org/10.3390/foods15162847",
+    "snippet": "Honey is a natural food product highly valued for its nutritional and biological properties. Its quality and safety are increasingly affected by environmental contamination and apicultural practices. Among the most relevant contaminants, pesticide residues, veterinary antibiotics, and heavy metals represent major concerns due to their potential impact on human health. This review provides a comprehensive overview of the occurrence, sources, and distribution of these contaminants in honey, with particular emphasis on their relationship with agricultural activities, environmental pollution, and beekeeping treatments. Advanced analytical techniques, including liquid chromatography-tandem mass spectrometry (LC-MS/MS), gas chromatography-mass spectrometry (GC-MS), and inductively coupled plasma-mass spectrometry (ICP-MS), are highlighted for their ability to enable sensitive multi-residue and trace-level detection. The application of chemometric tools for data analysis and sample classification is also addressed, supporting the identification of contamination patterns and origin-related differences. In addition, recent developments in rapid screening methods and environmentally sustainable analytical approaches are discussed. Overall, this review emphasizes the importance of continuous monitoring and the integration of advanced analytical strategies to ensure honey safety, support regulatory compliance, and protect consumers.",
+    "publication_date": "2026-08-14",
+    "retrieved_at": "2026-12-18T20:40:24.707908+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Honey\" \"shahad\"",
+    "matched_queries": [
+      "\"Honey\" \"shahad\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-a631e3044991e7d0",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Determining the Authenticity of Ghanaian Honeys Using Stable Isotope Ratio Analysis (SIRA).",
+    "url": "https://doi.org/10.3390/molecules31142401",
+    "snippet": "Honey is a high-value food product that is vulnerable to adulteration with exogenous sugars, posing challenges for food authenticity and consumer protection. This study applied Stable Isotope Ratio Analysis (SIRA) to assess the authenticity of honey collected from three major honey-producing regions of Ghana (Volta, Bono and Bono East). A total of 28 honey samples were analysed by elemental analysis-isotope ratio mass spectrometry (EA-IRMS) to obtain carbon (<i>δ</i><sup>13</sup>C), nitrogen (<i>δ</i><sup>15</sup>N) and sulphur (<i>δ</i><sup>34</sup>S) isotope composition. Honey authenticity was evaluated according to AOAC Official Method 998.12 by comparing <i>δ</i><sup>13</sup>C values of bulk honey and the corresponding protein fraction. The <i>δ</i><sup>15</sup>N and <i>δ</i><sup>34</sup>S values in honey protein were used to investigate environmental and regional variability. Samples without detectable C4 adulteration exhibited <i>δ</i><sup>13</sup>C<sub>protein</sub> values consistent with C3 floral sources, whereas several samples showed Δ<i>δ</i><sup>13</sup>C values more negative than -1.0‱, indicating the presence of C4-derived sugars above the AOAC adulteration threshold. Calculated C4 sugar contents ranged from 8 to 12% in moderately adulterated samples to as high as 78-79% in severely adulterated samples, confirming substantial dilution with C4 sugars. Nitrogen and sulphur isotope ratios provide additional information on environmental and regional variability among the sampled regions. Principal Component Analysis revealed that the first two principal components (PC1 and PC2) accounted for 83.8% of the total variance 83.8% of the total variance and showed separation between samples with detectable C4 adulteration and those without, while highlighting region",
+    "publication_date": "2026-07-08",
+    "retrieved_at": "2026-12-18T20:40:24.707908+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Honey\" \"shahad\"",
+    "matched_queries": [
+      "\"Honey\" \"shahad\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-a631e3044991e7d0",
+            "AUTO-fd7b67a7408b6134"
+          ],
+          "product_ids": [
+            "TF-P004",
+            "TF-P027"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-a631e3044991e7d0",
+            "AUTO-fd7b67a7408b6134"
+          ],
+          "product_ids": [
+            "TF-P004",
+            "TF-P027"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-bcd53b77eece915a",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Detection, Differentiation and Quantification of Major Sugar Based Adulterants in Honey Using FTIR-ATR Spectroscopy Coupled with Chemometric Modeling.",
+    "url": "https://doi.org/10.3390/foods15183277",
+    "snippet": "Honey is one of the most frequently adulterated food products owing to its higher commercial value and increased consumer demand. Its adulteration with inexpensive sugar syrups is a major challenge affecting honey authenticity and is resulting in decreased consumer confidence in the honey supply chain. The present study evaluated the capability of Fourier Transform Infrared Spectroscopy coupled with attenuated total reflectance (FTIR-ATR) and chemometric modeling to detect, classify, and quantify major sugar-based adulterants, namely fructose, glucose, invert sugar, jaggery syrup, maltose, and sucrose in honey samples. For the study, multifloral honey samples were experimentally adulterated with each adulterant @ 1, 5, 10, and 20% (<i>w</i>/<i>w</i>), and FTIR spectra were collected in the 650-4000 cm<sup>-1</sup> region and carbohydrate fingerprint region (1500-750 cm<sup>-1</sup>) was used for multivariate analysis. Results indicated principal component analysis differentiated pure and adulterated honey samples with concentration-dependent clustering patterns while PLSR demonstrated excellent predictive performance. The calibration R<sup>2</sup> values ranged from 0.9656 to 1.0000, whereas replicate-level hold-out evaluation gave R<sup>2</sup> values of 0.9270-0.9999 with standard errors of prediction of 0.1342-2.0250%. Partial least squares discriminant analysis (PLS-DA) gave an overall sample-level classification accuracy of 92.0% in calibration and 88.0% in the hold-out dataset, with macro-averaged class accuracies of 97.71% and 96.57%, respectively. These findings demonstrate the potential of FTIR-ATR spectroscopy coupled with chemometric modeling as a rapid, non-destructive, reliable, and cost-effective alternative for routine honey authenticity testing, making i",
+    "publication_date": "2026-09-17",
+    "retrieved_at": "2026-12-18T20:40:24.707908+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Honey\" \"shahad\"",
+    "matched_queries": [
+      "\"Honey\" \"shahad\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-99bdfc57752ff9e0",
+            "AUTO-bcd53b77eece915a",
+            "AUTO-c0a2686937d120ea"
+          ],
+          "product_ids": [
+            "TF-P004",
+            "TF-P027",
+            "TF-P028"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-99bdfc57752ff9e0",
+            "AUTO-bcd53b77eece915a",
+            "AUTO-c0a2686937d120ea"
+          ],
+          "product_ids": [
+            "TF-P004",
+            "TF-P027",
+            "TF-P028"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-9e1024514e144376",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Detection of Honey Adulteration Using UV-Vis Absorption Spectroscopy and Chemometrics.",
+    "url": "https://doi.org/10.3390/foods15172953",
+    "snippet": "This preliminary study demonstrates the use of ultraviolet-visible (UV-vis) absorption spectroscopy coupled with chemometric modeling to detect and quantify honey adulteration. UV-vis spectra of pure honey and samples experimentally adulterated with corn, agave, and date syrups were collected within the 200-500 nm range after their simple dilution with water. Orthogonal partial least squares discriminant analysis (OPLS-DA) distinguished pure honey from adulterated samples, achieving 88% accuracy on an external validation dataset. A second set of classification models differentiated between honey containing a single adulterant and that containing multiple adulterants, with a high prediction rate based on an external validation dataset. Quantitative analysis of adulterant content via orthogonal partial least squares regression analysis revealed the strong predictive performance of the models (R<sup>2</sup> ≥ 0.87) on an external validation dataset. The proposed proof-of-concept study provides a rapid, cost-effective, and non-destructive screening tool for honey authentication with minimal sample preparation.",
+    "publication_date": "2026-08-22",
+    "retrieved_at": "2026-12-18T20:40:24.707908+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Honey\" \"shahad\"",
+    "matched_queries": [
+      "\"Honey\" \"shahad\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-9f985de8bb9d52b2",
+    "product_id": "TF-P004",
+    "product_name": "Honey",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Biotechnological approaches for food frauds and rapid detection methods as preventive measures: a global perspective\", with a special emphasis on microfluidics.",
+    "url": "https://doi.org/10.1016/j.fochx.2026.104650",
+    "snippet": "Food fraud is an enormous challenge in the world with impact on consumer health, stability of the market, and trust. This review focuses on the key types of food fraud, such as adulteration, substitution, mislabelling and counterfeiting, as well as their ramifications with respect to food safety and regulation. For food authentication, traditional analytical methods such as chromatography, spectroscopy, and DNA-based assays are reliable but can be complicated, require a large amount of analysis, and require centralized laboratory facilities. Microfluidic paper-based analytical devices (PADs) have thus become attractive platforms for rapid and decentralized food-fraud screening. Their application to milk and dairy products, honey, edible oil, meat, drinks, seafood and functional foods is discussed. They are discussed particularly with regard to their potential for miniaturized analysis, fast detection and integration into portable readout systems. Issues that still have to be addressed are sensitivity, cross-reactivity, matrix effects, standardization, and validation in various food matrices. The need for transparency and accountability in food supply chains may be further fostered by having integration with digital traceability technologies. In summary, the microfluidic platform is a complementary tool to existing analytical tools for rapid food authentication and food-fraud screening.",
+    "publication_date": "2026-10-21",
+    "retrieved_at": "2026-12-18T20:40:24.707908+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Honey\" \"shahad\"",
+    "matched_queries": [
+      "\"Honey\" \"shahad\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Honey."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-7826de8e354908b1",
+            "AUTO-9f985de8bb9d52b2"
+          ],
+          "product_ids": [
+            "TF-P002",
+            "TF-P004"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-7826de8e354908b1",
+            "AUTO-9f985de8bb9d52b2"
+          ],
+          "product_ids": [
+            "TF-P002",
+            "TF-P004"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  }
+]

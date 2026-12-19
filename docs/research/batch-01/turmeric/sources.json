@@ -1,0 +1,621 @@
+[
+  {
+    "id": "T-S001",
+    "source_type": "government_standard_directory",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards Regulations - Spices and Condiments",
+    "url": "https://www.fssai.gov.in/food-law/regulations/compendium/food-products-standards",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "Legacy directory-level source record retained; the exact current Chapter 2.9 PDF is separately recorded in T-S002."
+  },
+  {
+    "id": "T-S002",
+    "source_type": "government_standard_compendium",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Chapter 2.9: Salt, Spices, Condiments and Related Products, Version 4",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%202_9_Salt_Spices_Condiments%20and%20related%20products.pdf",
+    "publication_date": "2025-08-01",
+    "compendium_date": "2025-08-01",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "The direct official PDF was downloaded and matched the research copy by SHA-256. It is an official consolidation, not a Gazette notification; the original Gazette history and effective date for regulation 2.9.18 were not verified."
+  },
+  {
+    "id": "T-S003",
+    "source_type": "government_microbiological_standard_compendium",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Appendix B: Microbiological Requirements, Version 2",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Appendix%20B(1).pdf",
+    "publication_date": "2024-11-04",
+    "compendium_date": "2024-11-04",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Table 3A and 3B row 3 covers ground or powdered spices and herbs. The 2020 Gazette amendment establishing the substituted table is separately recorded in T-S004."
+  },
+  {
+    "id": "T-S004",
+    "source_type": "government_gazette_amendment",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) Amendment Regulations, 2020, F. No. 1/Additional Additives-III/Standards/Notification/FSSAI/2017",
+    "url": "https://fssai.gov.in/docs/whatsnew/gazette/5f86e028b231eGazette_Notification_Spices_14_10_2020.pdf",
+    "notification_date": "2020-10-09",
+    "publication_date": "2020-10-13",
+    "effective_date": "2020-10-13",
+    "compliance_date": "2021-07-01",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "The Gazette substitutes Appendix B Table 3, Microbiological Standards for Spices and Herbs. It states the amendment comes into force on Gazette publication and food businesses must comply by 1 July 2021."
+  },
+  {
+    "id": "T-S005",
+    "source_type": "official_enforcement_advisory",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Letter dated 30 September 2025: Enforcement Drive on Spices (Whole & Powder) for October 2025 kept in abeyance",
+    "url": "https://fssai.gov.in/docs/whatsnew/advisories-orders/68df7ae5ce9f1Letter%20dated%2001st%20Oct%202025%20Enf%20Drive%20on%20hold.pdf",
+    "document_date": "2025-09-30",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "This is an administrative notice, not a testing or enforcement-results report."
+  },
+  {
+    "id": "T-S006",
+    "source_type": "peer_reviewed_research",
+    "organization": "Forsyth JE, Mistree D, Nash E, Angrish M, Luby SP",
+    "title": "Evidence of turmeric adulteration with lead chromate across South Asia",
+    "journal": "Science of the Total Environment",
+    "publication_date": "2024-07-23",
+    "issue_date": "2024-11",
+    "doi": "10.1016/j.scitotenv.2024.175003",
+    "url": "https://doi.org/10.1016/j.scitotenv.2024.175003",
+    "metadata_and_abstract_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39053552%26format=json%26resultType=core%26pageSize=1",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "Bibliographic metadata and abstract were checked in Europe PMC. The publisher full text is subscription-only and was not reviewed."
+  },
+  {
+    "id": "T-S007",
+    "source_type": "official_pesticide_residue_order",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Maximum Residue Limits (MRLs) of Pesticides for Spices and Culinary Herbs",
+    "url": "https://fssai.gov.in/docs/whatsnew/advisories-orders/6616351c775b5Order%20MRL%20Spices%20and%20culinary%20herbs.pdf",
+    "publication_date": "2024-04-10",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "The official four-page PDF is image-based; the turmeric-specific MRL table and applicability were not transcribed."
+  },
+  {
+    "id": "AUTO-ab677fe3f7d1ae34",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.webmd.com",
+    "title": "webmd.com https:// www.webmd.com  › vitamins-supplements › turmeric",
+    "url": "https://www.webmd.com/vitamins-supplements/turmeric",
+    "snippet": "webmd.com https:// www.webmd.com  › vitamins-supplements › turmeric Turmeric : Overview, Uses, Side Effects, Precautions ... - WebMD 21 Aug, 2026 · Overview: Turmeric is a spice that comes from the underground stem (rhizome) of the plant Curcuma longa, a …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:30.029161+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+      "(\"Turmeric powder\" OR \"haldi\") adulteration contaminants quality India",
+      "(\"Turmeric powder\" OR \"haldi\") laboratory testing report results India",
+      "(\"Turmeric powder\" OR \"haldi\") government FSSAI enforcement recall testing India",
+      "(\"Turmeric powder\" OR \"haldi\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:30.022907+00:00",
+      "content_type": "text/html",
+      "content_sha256": "c2b4c13ffcfa3b79d3b6b1ef1c3efabdb749f942bfde25687372a3462589e74a",
+      "text_excerpt": "Turmeric: Overview, Uses, Side Effects, Precautions, Interactions, Dosing and Reviews Skip to main content Home Conditions Back Conditions View All ADD/ADHD Allergies Arthritis Atrial fibrillation Breast Cancer Cancer Crohn's Disease Depression Diabetes DVT Eczema Eye Health Heart Disease HIV & AIDS Hypertension Lung Disease Lupus Mental Health Multiple Sclerosis Migraine Pain Management Psoriasis Psoriatic Arthritis Rheumatoid Arthritis Sexual Conditions Skin Problems Sleep Disorders Ulcerative Colitis View All Drugs & Supplements Back Drugs & Supplements Drugs & Supplements Pill Identifier Interaction Checker Drug Coupons Pet Medications Well-Being Back Well-Being Aging Well Baby Birth Control Children's Health Diet & Weight Management Fitness & Exercise Food & Recipes Health & Balance Healthy Beauty Men's Health Parenting Pet Health Pregnancy Sex & Relationships Teen Health Women's Health Symptom Checker Find a Doctor More Back More News Health Tools Blogs Podcasts Webinars Newsletters Videos Insights Lab WebMD Surveys WebMD Magazine Best Hospitals Support Groups Privacy & More Subscribe Log In Subscribe Drugs & Supplements Turmeric Turmeric - Uses, Side Effects, and More Written by Beth Johnston, BCPS, PharmD | Medically Reviewed by Rachel Maynard, PharmD on Aug 21, 2026 Common/Generic Name(s): Curcuma longa, curcumin, curcuminoids, haldi, Indian saffron, turmeric, turmeric root, turmeric rhizome Classes: Vitamins and Supplements Availability: over-the-counter (OTC) Uses Side Effects Warnings & Precautions Interactions Overdose/Missed Dose Reviews (416) 8 mins read Overview: Turmeric is a spice that comes from the underground stem (rhizome) of the plant Curcuma longa , a member of the ginger family. It is sold as an over-the-counter dietary supplement, most often as capsules, tablets, and powders. People often take turmeric for its anti-inflammatory and antioxidant effects and to help with joint pain from osteoarthritis. Turmeric is also used for digestive complaints, blood sugar, metabolic health, and many other conditions, but the benefits for most of these uses are not well defined. Turmeric is generally well tolerated. Its most common side effects are mild digestive symptoms. Liver problems have been reported very rarely. Before taking turmeric, tell your health care provider about any health conditions you have and any medicines you are taking. Uses What is turmeric used for? Turmeric is a spice made from the rhizome (underground stem) of the plant Curcuma longa . Turmeric supplements are commonly used for the following reasons. Anti-inflammatory and antioxidant effects. This is one of the better-studied effects of turmeric. Joint pain and stiffness from osteoarthritis , such as osteoarthritis of the knee or hip. This is one of the more studied uses. Digestive complaints (such as upset stomach), as well as blood sugar and metabolic health, including as part of an approach to type 2 diabetes . Some studies suggest possible benefits, but these uses are not well defined. Turmeric is also used for many other purposes, such as skin conditions, mood , heart and cholesterol health, cancer , dental health , and general wellness. The benefits of turmeric for these and other uses are not well defined. Note: The FDA has not reviewed turmeric for safety and effectiveness. Learn more about dietary supplements here . How does turmeric work (mechanism of action)? Turmeric is a spice made from the rhizome (the thick underground stem) of the plant Curcuma longa , which belongs to the ginger family ( Zingiberaceae ). The bright yellow-orange color of turmeric comes from a group of chemicals called curcuminoids. The three main curcuminoids are curcumin, demethoxycurcumin, and bisdemethoxycurcumin. Curcumin is the most studied one and is thought to be most responsible for turmeric's effects. Turmeric has a long history of use as a food, tea , coloring agent, and traditional medicine. Researchers believe curcumin works mainly by lowering inflammation and acting as an antioxidant. Lab studies show that curcumin can block signals causing inflammation and lower the production of inflammatory messengers. As an antioxidant, it helps protect cells from damage caused by unstable molecules called free radicals . In clinical studies, turmeric and curcumin lowered blood markers of inflammation, including C-reactive protein (CRP) , tumor necrosis factor-alpha (TNF-α) , and interleukin-6 (IL-6), and improved measures of antioxidant activity. These effects are thought to explain why turmeric is used for conditions such as osteoarthritis. Because curcumin is poorly absorbed by the body, only small amounts reach the bloodstream when turmeric is taken by mouth; the body quickly breaks curcumin down and clears it. To improve absorption, many products use special formulations (such as micelle, colloidal, or phytosome preparations) or add black pepper extract (piperine), which can slow how fast the body clears curcumin. Studies show that these formulations can raise the amount of curcumin that reaches the blood, sometimes by a large amount. Because absorption depends so much on the product, the effects of one turmeric product may differ from another. For its anti-inflammatory and antioxidant effects, turmeric is among the better-studied supplements. For many of its other uses, the evidence in people is limited, conflicting, or based mainly on lab research, so the benefits are not well defined. Herbal products such as turmeric naturally contain many chemicals, such as curcuminoids. The amounts of each chemical in a specific turmeric product may vary. Different amounts of curcuminoids may change the effects of turmeric on the body. Some turmeric dietary supplements are made to contain a set amount of these substances, but others only contain curcuminoids. How should I store turmeric? You should store turmeric according to the product label. Most dietary supplements should be kept in a cool, dry location that is out of the reach of children and pets and not in direct sunlight. Side Effects What are the most common side effects of turmeric? The most common side effects of turmeric are listed below. These side effects may vary depending on the dose you are taking or the specific product you are using. Tell your health care provider if you have any of these side effects that bother you. Upset stomach or stomach pain Nausea Diarrhea or loose stools Constipation Gas There may be other side effects of turmeric that are not listed here. Contact your health care provider if you think you are having a side effect of a supplement. In the U.S., you can report side effects to the FDA at www.safetyreporting.hhs.gov or by calling 888-SAFEFOOD (888-723-3366). In Canada, you can report side effects to Health Canada at www.health.gc.ca/medeffect or by calling 866-234-2345. What are the serious side effects of turmeric? While less common, the most serious side effects of turmeric are described below, along with what to do if they happen. Severe Allergic Reactions. Turmeric may cause allergic reactions , which can be serious. Stop taking turmeric and get help right away if you have any of the following symptoms of a serious allergic reaction. Breathing problems or wheezing Racing heart Fever or general ill feeling Swollen lymph nodes Swelling of the face, lips, mouth, tongue, or throat Trouble swallowing or throat tightness Itching or skin rash Bumps on the skin called hives that can be red, pink, white, or brown depending on your skin tone Nausea or vomiting Dizziness, feeling lightheaded, or fainting Stomach cramps Joint pain Liver Problems. Liver problems have been rarely reported in people taking turmeric supplements. In most reported cases, liver injury developed after about one to four months of use and usually got better after the person stopped taking the product. Rare cases of severe liver injury have been reported. Stop taking turmeric and get medical help right away if you have symptoms of",
+      "page_count": null,
+      "final_url": "https://www.webmd.com/vitamins-supplements/turmeric",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "turmeric",
+        "haldi"
+      ],
+      "publisher_domain_observed": "www.webmd.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b4c66b8e85fe3fa3",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org  › wiki › Turmeric",
+    "url": "https://en.wikipedia.org/wiki/Turmeric",
+    "snippet": "wikipedia.org https:// en.wikipedia.org  › wiki › Turmeric Turmeric - Wikipedia Turmeric is a perennial herbaceous plant that reaches up to 1 m (3 ft 3 in) tall. [1] . It has highly branched, yellow to orange, …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:30.599216+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+      "(\"Turmeric powder\" OR \"haldi\") adulteration contaminants quality India",
+      "(\"Turmeric powder\" OR \"haldi\") laboratory testing report results India",
+      "(\"Turmeric powder\" OR \"haldi\") government FSSAI enforcement recall testing India",
+      "(\"Turmeric powder\" OR \"haldi\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:30.594213+00:00",
+      "content_type": "text/html",
+      "content_sha256": "0ca7672c303a52038897005cede2adeb5974a5061d726112dfbe61c4765ad591",
+      "text_excerpt": "Turmeric - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Origin and distribution 2 History 3 Etymology 4 Description Toggle Description subsection 4.1 Inflorescence, flower, and fruit 5 Phytochemistry 6 Uses Toggle Uses subsection 6.1 Culinary 6.2 Traditional uses 6.3 Indicator 7 Adulteration 8 Medical research 9 See also 10 References 11 External links Toggle the table of contents Turmeric 123 languages Acèh Afrikaans Alemannisch አማርኛ Aragonés العربية الدارجة مصرى অসমীয়া Asturianu अवधी Azərbaycanca Basa Bali Bikol Central Български Banjar বাংলা Bosanski Català Cebuano کوردی Čeština Cymraeg Dansk Dagbanli Deutsch Kadazandusun ދިވެހިބަސް Ελληνικά Esperanto Español Eesti Euskara فارسی Suomi Français Nordfriisk Gaeilge Gàidhlig गोंयची कोंकणी / Gõychi Konknni Bahasa Hulontalo ગુજરાતી עברית हिन्दी Hrvatski Hornjoserbsce Kreyòl ayisyen Magyar Bahasa Indonesia Ido Íslenska Italiano 日本語 Jawa Qaraqalpaqsha Kumoring Gĩkũyũ ಕನ್ನಡ 한국어 Перем коми کٲشُر Kurdî Latina Lingua Franca Nova Lietuvių Latviešu Malagasy Māori Minangkabau Македонски മലയാളം ဘာသာမန် मराठी Bahasa Melayu မြန်မာဘာသာ مازِرونی Plattdüütsch नेपाली Nederlands Norsk nynorsk Norsk bokmål Nouormand Occitan ଓଡ଼ିଆ ਪੰਜਾਬੀ Kapampangan Polski پنجابی پښتو Português Română Руски Русский संस्कृतम् ᱥᱟᱱᱛᱟᱲᱤ سنڌي සිංහල Simple English Slovenčina Slovenščina Soomaaliga Српски / srpski Sunda Svenska Kiswahili தமிழ் ತುಳು తెలుగు Тоҷикӣ ไทย Tagalog Lea faka-Tonga Türkçe Reo tahiti Українська اردو Oʻzbekcha / ўзбекча Tiếng Việt Winaray 吴语 閩南語 / Bân-lâm-gí 粵語 中文 Edit links Article Talk English Read Edit View history Save Tools Tools move to sidebar hide Actions Read Edit View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Wikimedia Commons Wikispecies Wikibooks Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Plant used as spice This article is about the plant and rhizome used as a spice. For other uses, see Turmeric (disambiguation) . \"Haridra\" redirects here. For the river in India, see Haridra River . Turmeric Inflorescence of Curcuma longa Turmeric rhizome and powder Scientific classification Kingdom: Plantae Clade : Tracheophytes Clade : Angiosperms Clade : Monocots Clade : Commelinids Order: Zingiberales Family: Zingiberaceae Genus: Curcuma Species: C. longa Binomial name Curcuma longa L. [ 1 ] Synonyms Curcuma domestica Valeton Turmeric ( / ˈ t ɜːr m ər ɪ k , ˈ tj uː -/ ), [ 2 ] [ 3 ] or Curcuma longa ( / ˈ k ɜːr k j ʊ m ə ˈ l ɒ ŋ ɡ ə / ), [ 4 ] [ 5 ] is a flowering plant in the ginger family Zingiberaceae . It is a perennial , rhizomatous , herbaceous plant native to the Indian subcontinent and Southeast Asia that requires temperatures between 20 and 30 °C (68 and 86 °F) and high annual rainfall to thrive. Plants are gathered each year for their rhizomes , some for propagation in the following season and some for consumption or dyeing . [ 6 ] The rhizomes can be used fresh, but they are often boiled in water and dried, after which they are ground into a deep orange-yellow shelf-stable spice powder commonly used as a coloring and flavoring agent in many Asian cuisines , especially for curries and is commonly included in curry powder . Turmeric powder has a warm, bitter, black pepper -like flavor and earthy, mustard -like aroma . [ 7 ] Although long used in Ayurvedic medicine , there is no high-quality clinical evidence that consuming turmeric or the principal turmeric constituent, curcumin , is effective for treating any disease. [ 8 ] [ 9 ] Curcumin, a bright yellow chemical produced by the turmeric plant, is approved as a food additive by the World Health Organization , European Union , and United States Food and Drug Administration . [ 6 ] Turmeric and its extract curcumin are generally safe but have recently been linked, especially in high- bioavailability forms, to rare cases of immune-mediated acute liver injury that typically resolve after stopping use, though severe outcomes can occur if use continues. [ 10 ] [ 11 ] Botanical view of Curcuma longa Origin and distribution [ edit ] The greatest diversity of Curcuma species by number alone is in India , at around 40 to 45 species. Thailand has a comparable 30 to 40 species. Other countries in tropical Asia also have numerous wild species of Curcuma . Recent studies have also shown that the taxonomy of C. longa is problematic, with only the specimens from South India being identifiable as C. longa . The phylogeny, relationships, intraspecific and interspecific variation, and even identity of other species and cultivars in other parts of the world still need to be established and validated. Various species currently utilized and sold as \"turmeric\" in other parts of Asia have been shown to belong to several physically similar taxa, with overlapping local names. [ 12 ] [ 13 ] History [ edit ] Turmeric has been used in Asia for centuries and is a major part of Ayurveda , Siddha medicine , traditional Chinese medicine , Unani , [ 14 ] and the animistic rituals of Austronesian peoples . [ 15 ] [ 16 ] It was first used as a dye , and then later for its supposed properties in folk medicine . [ 8 ] [ 9 ] In India, it spread with Hinduism and Buddhism, as the yellow dye is used to color the robes of monks and priests. [ 17 ] In Maritime Southeast Asia , there is linguistic and circumstantial evidence of the ancient use of turmeric among the Austronesian peoples soon after dispersal from Taiwan (starting c. 3000 BCE ), before contact with India. In Indonesia and the Philippines , turmeric was used for food, dyeing textiles, medicine, as well as body painting. It was commonly an important ingredient in various animistic rituals. Kikusawa and Reid (2007) have concluded that * kunij , the oldest reconstructed Proto-Malayo-Polynesian form for \"turmeric\" in the Austronesian languages, is primarily associated with the importance of its use as a dye. Other members of the genus Curcuma native to Southeast Asia (like Curcuma zedoaria ) were also used for food and spice, but not as dyes. [ 15 ] Turmeric (along with Curcuma zedoaria ) was also spread with the Lapita people of the Austronesian expansion into Oceania . Turmeric can only be propagated with rhizomes, thus its pre-contact distribution into the Pacific Islands can only be via human introduction. The populations in Micronesia , Island Melanesia , and Polynesia (including as far as Hawaii and Easter Island ) use turmeric widely for both food and dye before European contact. [ 15 ] [ 16 ] [ 17 ] In Micronesia , it was an important trade item in the sawei maritime exchange between Yap and further atolls in the Carolines , where it could not grow. In some smaller islands, the dye was extracted from the leaves, since the rhizomes remained too small in sandy soils. It was also carried by the Austronesian migrations to Madagascar . [ 15 ] Turmeric was found in Farmana , dating to between 2600 and 2200 BCE, and in a merchant's tomb in Megiddo, Israel , dating from the second millennium BCE. [ 18 ] It was noted as a dye plant in the Assyrians ' cuneiform medical texts from Ashurbanipal 's library at Nineveh from 7th century BCE. [ 17 ] In Medieval Europe , turmeric was called \"Indian saffron .\" [ 17 ] Etymology [ edit ] The name possibly derives from Middle English or Early Modern English as turmeryte or tarmaret . It may be of Latin origin, terra merita (\"deserved earth\"). [ 4 ] The Latin specific epithet longa means long. [ 19 ] Description [ edit ] This section needs more citations . Please help ",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Turmeric",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "RELEVANT_NOT_FULLY_VERIFIED",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "A product-specific phrase occurs in retrieved page text, but not in the opening page heading; relevance or context needs review.",
+      "product_form_terms_in_page_text": [
+        "turmeric powder"
+      ],
+      "related_terms_in_page_text": [
+        "turmeric"
+      ],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-3fac48c764661b19",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.healthline.com",
+    "title": "healthline.com https:// www.healthline.com  › nutrition",
+    "url": "https://www.healthline.com/nutrition/top-10-evidence-based-health-benefits-of-turmeric",
+    "snippet": "healthline.com https:// www.healthline.com  › nutrition 10 Health Benefits of Turmeric and Curcumin 8 Jul, 2025 · Turmeric — and especially its most active compound, curcumin — has many potential health benefits, such as …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:31.698992+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+      "(\"Turmeric powder\" OR \"haldi\") adulteration contaminants quality India",
+      "(\"Turmeric powder\" OR \"haldi\") laboratory testing report results India",
+      "(\"Turmeric powder\" OR \"haldi\") government FSSAI enforcement recall testing India",
+      "(\"Turmeric powder\" OR \"haldi\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:31.692743+00:00",
+      "content_type": "text/html",
+      "content_sha256": "2dc45dc5599c78916a6befb474d96339de18de2c3840130218fc6a4fe6ba37c8",
+      "text_excerpt": "10 Health Benefits of Tumeric and Curcumin Skip to main content Subscribe Health Conditions Health Conditions Alzheimer's Disease Breast Cancer Cancer Care Chronic Kidney Disease Chronic Obstructive Pulmonary Disease (COPD) Colon Cancer Digestive Health Eczema Eye Health Heart Health Menopause Mental Health Migraine Multiple Sclerosis (MS) Parkinson's Disease Psoriasis Rheumatoid Arthritis (RA) Sleep Health Type 2 Diabetes Weight Management Wellness Wellness Topics Allergies CBD Fitness Men's Wellness Mental Well-Being Nutrition Parenthood Sexual Health Skin Care Vitamins and Supplements Women's Wellness Medications Prescription Medications Botox Dupixent Eylea GLP-1s Repatha Rexulti Skyrizi Trintellix Ubrelvy Vraylar Product Reviews Product Reviews At-Home Testing CBD Fitness Men's Health Mental Health Nutrition Sleep Vitamins and Supplements Women's Health Resources Tools A1C Explorer Calorie Calculator Macronutrient Calculator Pill Identifier Sleep Calculator Engage Bezzy Communities Daily Dose Lessons GLP-1 Guide Health News Newsletters Recipes Video Library Join our community Follow Healthline on our socials for all things health. Find a Doctor FindCare Cardiology Dentistry Dermatology Neurology OB-GYN Orthopedic Surgery Pediatrics Primary Care Psychiatry Urology Search Healthline Subscribe Nutrition Meal Kits Overview Diets Meal Kits Prepared Meals Comparisons Grocery Delivery Special Diets Healthy Eating Food Freedom Conditions Feel Good Food Products Vitamins & Supplements Sustainability Weight Management Nutrition Evidence Based 10 Health Benefits of Turmeric and Curcumin Medically reviewed by Marie Lorraine Johnson MS, RD, CPT — Written by Kris Gunnars, BSc — Updated on July 8, 2025 Medicinal properties Anti-inflammatory Antioxidants Brain health Heart disease Cancer Alzheimer's disease Arthritis Depression Aging FAQs Bottom line Key Takeaways Curcumin, turmeric’s active compound, may fight inflammation and oxidative damage. It may support brain and heart health, potentially lowering Alzheimer’s and heart disease risk. Curcumin may also ease arthritis pain and depression symptoms; ask a doctor before daily use. Turmeric is a spice that comes from the ginger family. It has been used in India for thousands of years as both a spice and medicinal herb. Research has shown that turmeric contains compounds with medicinal properties. These compounds are called curcuminoids. The most important one is curcumin , which is the main active ingredient in turmeric. Read on to learn what the science says about turmeric and curcumin as well as their benefits. While turmeric has several potential benefits, it should never be used as a replacement for medical treatment. It may also interact with certain medications. A doctor can help you understand when it should be avoided. 1. Turmeric contains bioactive compounds Turmeric contains several bioactive compounds, which have several potential benefits, such as improving gut health and the immune system. Curcumin is also fat-soluble, which means it breaks down and dissolves in fat or oil. That’s why … Show more it may be a good idea to take curcumin supplements with a meal that’s high in fat. Learn: Turmeric vs. curcumin explained 2. Curcumin is a natural anti-inflammatory compound Curcumin is a bioactive substance that can help fight inflammation , though very high doses are required to produce medicinal results. Discover: Anti-inflammatory foods to try 3. Turmeric can increase the antioxidant capacity of the body Oxidative damage is believed to be one of the causes behind aging and many diseases. It involves free radicals, highly reactive molecules with can cause damage to other cells in your body. Curcumin is a potent antioxidant that can … Show more neutralize free radicals due to its chemical structure. Further clinical studies are needed to confirm these benefits. Explore: Turmeric milk benefits and recipe 4. Curcumin can boost the development of new brain cells Even in adulthood, brain neurons are capable of forming new connections, and in certain areas of the brain, they can multiply and increase in number. One of the main drivers of this process is brain-derived neurotrophic factor (BDNF) … Show more , which plays a role in memory and learning, and it can be found in areas of the brain responsible for eating, drinking, and body weight. Many common brain disorders have been linked to decreased levels of BDNF protein , including depression and Alzheimer’s disease. Studies have found that curcumin may increase brain levels of BDNF. By doing this, it may be effective in delaying or even reversing many brain diseases and age-related decreases in brain function. However, more studies are needed to confirm this. Read: Best foods to boost brain and memory 5. Curcumin may lower your risk of heart disease Heart disease is the number one cause of death in the world. Research suggests that curcumin may help protect against many steps in the heart disease process. See: Heart disease risk factors and prevention 6. Turmeric may help prevent cancer Many different forms of cancer appear to be affected by curcumin supplements. In fact, curcumin has been studied as a beneficial herb in cancer treatment and has been found to affect cancer growth and development. Studies have shown that … Show more it can: contribute to the death of cancerous cells reduce angiogenesis (growth of new blood vessels in tumors) reduce metastasis (spread of cancer) Find out: How antioxidants work in your body 7. Curcumin may be useful in treating Alzheimer’s disease Alzheimer’s disease is the most common form of dementia and may contribute to up to 70% of dementia cases . It’s known that inflammation and oxidative damage play a role in Alzheimer’s disease, and curcumin has been found to have beneficial … Show more effects on both. Check out: Alzheimer's disease symptoms and treatment 8. Arthritis patients respond well to curcumin supplements There are several different types of arthritis , most of which involve inflammation in the joints. In a study on people with osteoarthritis, curcumin appeared to be more effective in relieving pain than a placebo, and research has also … Show more found its effect to be similar to that of non-steroidal anti-inflammatory drugs (NSAIDs). Dive into: Rheumatoid arthritis symptoms and causes 9. Curcumin has benefits against depression Try: Natural ways to cope with depression 10. Curcumin may help delay aging and fight age-related chronic diseases If curcumin can really help prevent heart disease, cancer, and Alzheimer’s, it may have benefits for longevity as well. Given that oxidation and inflammation are believed to play a role in aging, curcumin may have effects that go way … Show more beyond just preventing disease. However, further research is still needed. Discover: Studies linking diet to slower aging Frequently asked questions Is it good to take turmeric every day? Given turmeric’s various beneficial properties to health, it’s not a bad idea to take it daily. If you stick to 10 g or less , you are not likely to experience side effects such as diarrhea, constipation, or vomiting. Who shouldn't take turmeric? People who are pregnant or nursing, people who have gallbladder or kidney problems, those with bleeding disorders, or iron deficiency should limit turmeric. If you have any of these conditions, speak with a doctor before taking turmeric. The bottom line Turmeric — and especially its most active compound, curcumin — has many potential health benefits, such as improving heart health and preventing Alzheimer’s and cancer. It’s a potent anti-inflammatory and antioxidant. It may also help improve symptoms of depression and arthritis. While these benefits are possible, they are limited at this time because of curcumin’s scarce bioavailability, and more research is needed to understand the exact effects. How we reviewed this article: Sources Sources Healthline has strict sourcing guidelines and relies on pee",
+      "page_count": null,
+      "final_url": "https://www.healthline.com/nutrition/top-10-evidence-based-health-benefits-of-turmeric",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "turmeric"
+      ],
+      "publisher_domain_observed": "www.healthline.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-3fac48c764661b19",
+            "AUTO-4f3a06b791ba66f9"
+          ],
+          "product_ids": [
+            "TF-P005",
+            "TF-P016"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-465675caa1ed0ce1",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.hopkinsmedicine.org",
+    "title": "hopkinsmedicine.org https:// www.hopkinsmedicine.org  › health › expert-qa › turmeric -benefits",
+    "url": "https://www.hopkinsmedicine.org/health/expert-qa/turmeric-benefits",
+    "snippet": "hopkinsmedicine.org https:// www.hopkinsmedicine.org  › health › expert-qa › turmeric -benefits Turmeric Benefits - Johns Hopkins Medicine 30 Apr, 2026 · Turmeric is a deep, golden-orange spice known for adding color, flavor and nutrition to foods. A relative of ginger, …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:32.025181+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+      "(\"Turmeric powder\" OR \"haldi\") adulteration contaminants quality India",
+      "(\"Turmeric powder\" OR \"haldi\") laboratory testing report results India",
+      "(\"Turmeric powder\" OR \"haldi\") government FSSAI enforcement recall testing India",
+      "(\"Turmeric powder\" OR \"haldi\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.hopkinsmedicine.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-527c47c0dbd56005",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.webmd.com",
+    "title": "webmd.com https:// www.webmd.com  › diet › ss › slideshow- turmeric",
+    "url": "https://www.webmd.com/diet/ss/slideshow-turmeric",
+    "snippet": "webmd.com https:// www.webmd.com  › diet › ss › slideshow- turmeric Health Benefits of Turmeric - WebMD 17 Feb, 2026 · Lately, turmeric has been touted as a super food that can fight cancer, ease depression, and more. Find out what …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:32.963251+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Turmeric powder\" OR \"haldi\") FSSAI standards regulations amendments",
+      "(\"Turmeric powder\" OR \"haldi\") adulteration contaminants quality India",
+      "(\"Turmeric powder\" OR \"haldi\") laboratory testing report results India",
+      "(\"Turmeric powder\" OR \"haldi\") government FSSAI enforcement recall testing India",
+      "(\"Turmeric powder\" OR \"haldi\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:32.955921+00:00",
+      "content_type": "text/html",
+      "content_sha256": "6a264bb66d8ff6b1cccdd932d1a5e5aa383fcecd146b85d1ed977d7e0905c6d3",
+      "text_excerpt": "Health Benefits of Turmeric Skip to main content Home Conditions Back Conditions View All ADD/ADHD Allergies Arthritis Atrial fibrillation Breast Cancer Cancer Crohn's Disease Depression Diabetes DVT Eczema Eye Health Heart Disease HIV & AIDS Hypertension Lung Disease Lupus Mental Health Multiple Sclerosis Migraine Pain Management Psoriasis Psoriatic Arthritis Rheumatoid Arthritis Sexual Conditions Skin Problems Sleep Disorders Ulcerative Colitis View All Drugs & Supplements Back Drugs & Supplements Drugs & Supplements Pill Identifier Interaction Checker Drug Coupons Pet Medications Well-Being Back Well-Being Aging Well Baby Birth Control Children's Health Diet & Weight Management Fitness & Exercise Food & Recipes Health & Balance Healthy Beauty Men's Health Parenting Pet Health Pregnancy Sex & Relationships Teen Health Women's Health Symptom Checker Find a Doctor More Back More News Health Tools Blogs Podcasts Webinars Newsletters Videos Insights Lab WebMD Surveys WebMD Magazine Best Hospitals Support Groups Privacy & More Subscribe Log In Subscribe Diet & Weight Management Slideshows Health & Diet Guide Popular Diet Plans Healthy Weight Resources Healthy Eating & Nutrition Vitamins and Nutrients Understanding Fats Calorie Counting Best & Worst Choices View Full Guide Health Benefits of Turmeric Written by Christine Richmond Medically Reviewed by Raja Durai Sam Nishanth, MBBS, MD on February 17, 2026 1 / 12 Help or Hype? A relative of ginger , this vivid yellow-orange spice is common in Indian, Southeast Asian, and Middle Eastern cooking. It's also been used as medicine in places like India for centuries to treat issues such as breathing problems. Lately, turmeric has been touted as a super food that can fight cancer , ease depression , and more. Find out what turmeric can -- and can't -- do for your health. 2 / 12 Depression Several compounds in turmeric may support your health. The most well-known of these is curcumin. Scientists are excited about curcumin's potential to ease depression and help antidepressants work better. But so far, research results have been mixed. 3 / 12 Type 2 Diabetes Because curcumin can help fight inflammation and keep blood sugar levels steady, it could be a useful tool to prevent or treat type 2 diabetes . One study followed 240 adults with prediabetes and found that taking a curcumin supplement over 9 months lowered their odds of developing diabetes. Research is ongoing, but a lot of the studies so far have been on animals, not people. 4 / 12 Viral Infections The next time you're under the weather, you may want to sip some turmeric tea. Curcumin might help you to fight off a variety of viruses, including herpes and the flu . (But most of the research on this was done in a lab, not on people.) Keep in mind that turmeric is only about 3% curcumin, and your body doesn't absorb curcumin well, so the occasional cup of tea won't be a cure-all. 5 / 12 Premenstrual Syndrome A recent study that followed women for three menstrual cycles in a row found that curcumin supplements helped ease PMS symptoms. A study on muscles from guinea pigs and rats suggests that turmeric could bring relief from menstrual cramps, too. 6 / 12 High Cholesterol Research on turmeric's ability to protect your ticker has been mixed. Some studies have found that turmeric can lower LDL \"bad\" cholesterol , while others concluded that the spice has no effect. Scientists continue to look into the heart-protective possibilities of turmeric. One small study found that turmeric can help ward off heart attacks in people who have had bypass surgery. 7 / 12 Alzheimer's Disease People with Alzheimer's have chronic inflammation, and turmeric seems to have natural anti-inflammatory effects. So does turmeric fight Alzheimer's? Sorry, there's no strong scientific evidence yet that taking turmeric is an effective way to prevent the disease. 8 / 12 Arthritis Turmeric has shown promise for its ability to ease joint pain, stiffness, and inflammation. However, we need more research before turmeric becomes a go-to arthritis treatment. If you decide to try it for your joint pain, help your body absorb natural curcumin by eating your turmeric along with black pepper. 9 / 12 Cancer In lab and animal studies, turmeric has stopped the growth of tumor cells, helped detoxifying enzymes work better, and more. What these studies can't tell us, though, is what will happen in the human body when a person eats turmeric. Plus, there's a chance that turmeric might interfere with some chemotherapy drugs. 10 / 12 Irritable Bowel Syndrome Early research, including a pilot study of 207 adults and another one using rats, has found that turmeric could help improve IBS symptoms such as abdominal pain. Like many things we've already covered here, more research is needed. Turmeric is also being studied as a treatment for diseases like Crohn's and ulcerative colitis . 11 / 12 Headaches Since its relative ginger is a well-known natural headache remedy, it's no surprise that turmeric gets recommended as a headache treatment, too -- especially for migraines. Although people sing its praises online, there's little scientific evidence showing that turmeric can treat or prevent headaches, although one study suggests it could be part of a new approach. 12 / 12 Acne Some people claim that putting a turmeric mask on their skin or eating turmeric will help fight stubborn pimples -- perhaps because of the spice's reported antibacterial and anti-inflammatory properties. Unfortunately, there's no hard science to back this up. Sources Update History Share Print IMAGES PROVIDED BY: 1) AnnaPustynnikova / Thinkstock 2) Ridofranz / Thinkstock 3) moodboard / Thinkstock 4) pinkomelet / Thinkstock 5) champja / Thinkstock 6) 7activestudio / Thinkstock 7) K_E_N / Thinkstock 8) seb_ra / Thinkstock 9) Sutthaburawonk / Thinkstock 10) Jozef Culák / Thinkstock 11) g-stockstudio / Thinkstock 12) Vstock LLC / Thinkstock Linus Pauling Institute Micronutrient Information Center: \"Curcumin.\" National Center for Complementary and Integrative Health: \"Turmeric.\" Journal of Clinical Psychiatry : \"A Critical Examination of Studies on Curcumin for Depression.\" Phytotherapy Research : \"The Role of Curcumin Administration in Patients with Major Depressive Disorder: Mini Meta-Analysis of Clinical Trials,\" \"Effects of supplementation with curcuminoids on dyslipidemia in obese patients: a randomized crossover trial,\" \"Comparison between the efficacy of ginger and sumatriptan in the ablative treatment of the common migraine.\" Evidence-Based Complementary and Alternative Medicine : \"Curcumin and Diabetes: A Systematic Review.\" Diabetes Care : \"Curcumin Extract for Prevention of Type 2 Diabetes.\" BioMed Research International : \"A Review on Antibacterial, Antiviral, and Antifungal Activity of Curcumin.\" Nutrition and Cancer : \"Curcumin content of turmeric and curry powders.\" Neuropeptides : \"Effect of curcumin on serum brain-derived neurotrophic factor levels in women with premenstrual syndrome: A randomized, double-blind, placebo-controlled trial.\" Journal of the Medical Association of Thailand : \"Antispasmodic effects of curcuminoids on isolated guinea-pig ileum and rat uterus.\" Molecular Nutrition & Food Research : \"Long-term curcumin administration protects against atherosclerosis via hepatic regulation of lipoprotein cholesterol metabolism.\" Pharmacological Research : \"Curcumin effects on blood lipid profile in a 6-month human study.\" American Journal of Cardiology : \"Effects of Curcuminoids on Frequency of Acute Myocardial Infarction After Coronary Artery Bypass Grafting.\" The Dana Foundation: \"A New Look at Brain Inflammation in Alzheimer's.\" Mary S. Easton UCLA Alzheimer Translation Center: \"Curcumin.\" Journal of Medicinal Food : \"Efficacy of Turmeric Extracts and Curcumin for Alleviating the Symptoms of Joint Arthritis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.\" Planta Medica : \"Influence of piperine on the",
+      "page_count": null,
+      "final_url": "https://www.webmd.com/diet/ss/slideshow-turmeric",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "LOW_RELEVANCE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text concerns a related crop, ingredient, or broader category rather than the exact curated product form.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [
+        "turmeric"
+      ],
+      "publisher_domain_observed": "www.webmd.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-f9908df45cc9cd5a",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Portable Near-Infrared Spectroscopy Study for Turmeric Adulteration Detection.",
+    "url": "https://doi.org/10.1093/jaoacint/qsag068",
+    "snippet": "<h4>Background</h4>Turmeric powder is commonly adulterated with low-cost plant-based materials for economic gain; however, rapid on-site detection methods remain limited.<h4>Objective</h4>This study is based on the development of a rapid, nondestructive method that uses portable near-infrared spectroscopy, chemometrics, and deep learning, enabling the detection of corn flour adulteration in turmeric powder.<h4>Methods</h4>A total of 330 adulterated samples (0-50% corn flour) were prepared, and corresponding NIR spectra were collected across the range of 900-1700 nm. A systematic comparison was carried out using eight preprocessing methods, three feature selection strategies (PCA, CARS, UVE), and multiple modeling algorithms. A dual-attention CNN-LSTM multitask network was developed to simultaneously perform adulteration classification and content regression.<h4>Results</h4>The optimization of the PLS model was performed through second derivative (D2) preprocessing and UVE feature selection (78.5% compression). The CNN-LSTM dual-attention model achieved a classification accuracy of 98.9% and a remarkable regression performance (R2 = 0.9927, RMSE = 1.3825, and RPD = 11.64), significantly outperforming traditional PLS models. Weight visualization revealed that the learned attention maps corresponded closely to the characteristic spectral features associated with the curcumin attenuation and starch enhancement.<h4>Conclusions</h4>The integration of portable NIR spectroscopy with a multitask deep learning model offers a robust, efficient, and accurate strategy for on-site rapid screening of turmeric adulteration under controlled experimental conditions.",
+    "publication_date": "2026-11-01",
+    "retrieved_at": "2026-12-18T20:40:32.963251+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Turmeric powder\" \"haldi\"",
+    "matched_queries": [
+      "\"Turmeric powder\" \"haldi\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Turmeric powder."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-3f19d1f13e2fa6ef",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Detection of adulterants and heavy metal contamination in chilli, turmeric, and salt powders sold in western Hararghe, Ethiopia.",
+    "url": "https://doi.org/10.1186/s13104-026-07965-6",
+    "snippet": "<h4>Objective</h4>Food adulteration remains an issue in Ethiopia due to surveillance and enforcement weaknesses. Evidence on adulteration and heavy metal contamination in Western Hararghe spices is limited. The study examined adulterants in chilli, turmeric, and salt powders, compared branded and non-branded products, and evaluated lead and mercury contamination in chilli and turmeric.<h4>Results description</h4>Ninety samples, comprising 30 each of chilli, turmeric, and salt powders, were collected from markets in Chiro, Hirna, and Bedessa. Adulteration prevailed more in non-branded than branded products. Chilli powder contained brick powder (40%), Sudan III dye (26.7%), and oil-soluble coal tar dye (16.7%). Turmeric powder was adulterated with metanil yellow (36.7%) and lead chromate (13.3%). Among salt samples, 45% were non-iodized and 32.5% contained chalk powder. Lead in chilli and turmeric samples surpassed the FAO/WHO limit of 0.1 ppm; mercury was not detected. Results indicate adulteration, particularly in non-branded products, requiring enhanced surveillance, monitoring, regulatory enforcement, and awareness.",
+    "publication_date": "2026-08-20",
+    "retrieved_at": "2026-12-18T20:40:32.963251+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Turmeric powder\" \"haldi\"",
+    "matched_queries": [
+      "\"Turmeric powder\" \"haldi\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Turmeric powder."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-cf869bec186d8dac",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Machine Learning and the Use of Spectroscopy for Adulteration Detection in Turmeric Powder.",
+    "url": "https://doi.org/10.3390/molecules31101774",
+    "snippet": "This research aimed to develop a rapid, non-destructive, and accurate method for detecting adulteration in turmeric using Visible-Near-Infrared (UV/Vis and NIR) spectroscopy combined with machine learning algorithms. Spectral data from the samples were collected and analyzed in two ranges: 170-870 nm (UV/Vis) and 900-2170 nm (NIR). Four supervised learning algorithms, including Support Vector Machine (SVM), Linear Discriminant Analysis (LDA), the Multilayer Perceptron (MLP) neural network, and Decision Tree, were evaluated for modeling. To quantitatively assess model performance, we employed not only the accuracy metric but also complementary performance indicators including precision, recall, and the F1-score to provide a more comprehensive evaluation of classification effectiveness. The models developed in the 900-2170 nm spectral range demonstrated highly significant performance, with most models achieving 100% accuracy on the independent test set. To reduce data dimensionality and enhance computational efficiency, a hybrid feature selection method combining SVM with five algorithms-League Championship Algorithm (LCA), Genetic Algorithm (GA), Particle Swarm Optimization (PSO), Ant Colony Optimization (ACO), and Imperialist Competitive Algorithm (ICA)-was employed. Upon evaluation of each method, the SVM-LCA was selected as the optimal feature selection technique. This algorithm successfully extracted the most effective wavelengths with the highest correlation and lowest error, which maintained or improved the accuracy of the classification models. This study confirms the high potential of UV/Vis and NIR spectroscopy as rapid, non-destructive, and precise tools for detecting adulteration in turmeric. The findings can pave the way for the development of intelligent qua",
+    "publication_date": "2026-05-21",
+    "retrieved_at": "2026-12-18T20:40:32.963251+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Turmeric powder\" \"haldi\"",
+    "matched_queries": [
+      "\"Turmeric powder\" \"haldi\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Turmeric powder."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-3878ee020f9a6a10",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Africa, an Emerging Exporter of Turmeric: Combating Fraud with Rapid Detection Systems.",
+    "url": "https://doi.org/10.3390/foods14091590",
+    "snippet": "Turmeric powder has gained widespread popularity due to its culinary and medicinal value and has become a target for economically motivated fraud. The history and exportation of turmeric in Africa were reviewed, and the safety issues of some toxic adulterants were discussed. Priority adulterants were determined from global food safety alerts. A systematic bibliographic search on Scopus, PubMed, Google Scholar, and Web of Science was performed to identify appropriate methods and techniques for authentication and safety. The quality of each study was assessed according to PRISMA guidelines/protocol. African turmeric exportation is on the rise due to recent insights into the suitability of local cultivars, soil and climate for growing high-quality turmeric, with curcumin levels >3%. There are limited data on turmeric adulteration for domestic consumption and export markets. This is important when considering that some turmeric adulterants may serve as risk factors for cancer following exposure. Global alert databases revealed lead chromate as the top hazard identified of all adulterants. Current techniques to detect adulterants are laboratory-based, and while efficient, there is a need for more rapid, field-friendly, non-destructive analytical tools for turmeric fraud/authenticity testing. This enables on-the-spot decision-making to inform rapid alerts. Portable technologies, such as portable X-ray fluorescence, were highlighted as showing potential as a Tier 1 screening tool within a \"Food Fortress\" systems approach for food safety, combined with validation from mass spectrometry-based Tier 2 testing.",
+    "publication_date": "2025-04-30",
+    "retrieved_at": "2026-12-18T20:40:32.963251+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Turmeric powder\" \"haldi\"",
+    "matched_queries": [
+      "\"Turmeric powder\" \"haldi\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Turmeric powder."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-cd8beb1a61bba215",
+    "product_id": "TF-P005",
+    "product_name": "Turmeric powder",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "The Perception Filler: A Proposed Conceptual Framework for Ingredient-Interpretation Gaps in Food Supplements.",
+    "url": "https://doi.org/10.1016/j.tjnut.2026.101803",
+    "snippet": "Food supplement labels distinguish declared active ingredients from excipients, but this distinction does not address whether a declared active ingredient makes a substantive supplemental contribution in the form and quantity used. This Perspective article proposes the term perception filler as an analytical and descriptive construct for identifying situations in which a declared ingredient may contribute more to the perceived completeness or strength of a formulation than to an interpretable nutritional or botanical contribution. The concept is most relevant to low quantities of raw botanical powders presented among active ingredients, particularly where the declared form provides no basis for estimating active constituent content. Existing regulatory taxonomies governing supplement formulation (active ingredients, excipients, and proprietary blends) do not capture this category: a raw botanical powder declared in the active panel is classified as an active ingredient by default, without any mechanism for evaluating whether its form and declared quantity reflect a substantive supplemental contribution. Using turmeric powder as the primary illustrative example, this article distinguishes perception fillers from excipients, proprietary blends, extract equivalence labeling, and botanical adulteration. It proposes working criteria for identification and argues for clearer disclosure of botanical ingredient form and standardization percentage where applicable. The concept does not depend on agreed dose thresholds; it rests on the observation that certain declarations are more likely to contribute to a product's formulation narrative than to its stated supplemental function.",
+    "publication_date": "2026-08-27",
+    "retrieved_at": "2026-12-18T20:40:32.963251+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Turmeric powder\" \"haldi\"",
+    "matched_queries": [
+      "\"Turmeric powder\" \"haldi\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Turmeric powder."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

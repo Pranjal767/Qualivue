@@ -1,0 +1,60 @@
+[
+  {
+    "id": "S001",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Chapter 2.1 Dairy Products and Analogues",
+    "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_1_Dairy%20products%20and%20analogues.pdf",
+    "publication_date": null,
+    "effective_date": "2024-11-04",
+    "retrieved_at": "2026-12-19",
+    "verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "notes": "Primary FSSAI compendium PDF inspected locally. It lists 2.1.16 and composition requirements."
+  },
+  {
+    "id": "S002",
+    "source_type": "voluntary_standard",
+    "organization": "Bureau of Indian Standards",
+    "title": "IS 10484:2021 Paneer - Specification",
+    "url": "https://archive.org/details/gov.in.is.10484.2021",
+    "mirror_url": "https://archive.org/stream/gov.in.is.10484.2021/IS10484%3A2021_djvu.txt",
+    "publication_date": "2021-07-07",
+    "effective_date": "2021-07-07",
+    "retrieved_at": "2026-12-19",
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "notes": "Full OCR text and the archive record were inspected. The archive is not the BIS publishing interface, so BIS's current status should be rechecked."
+  },
+  {
+    "id": "S003",
+    "source_type": "official_testing_report",
+    "organization": "Department of Consumer Affairs / Consumer Voice",
+    "title": "Paneer - Comparative Test",
+    "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/Paneer_consumer_products.pdf",
+    "publication_date": "2018-09",
+    "retrieved_at": "2026-12-19",
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "notes": "Original accessible PDF inspected. It states tests were conducted at an NABL-accredited laboratory but does not identify the laboratory, sample batch or test dates."
+  },
+  {
+    "id": "S004",
+    "source_type": "peer_reviewed_study",
+    "organization": "PubMed",
+    "title": "Modelling viability of Listeria monocytogenes in paneer",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33653517/",
+    "publication_date": "2021-01-12",
+    "retrieved_at": "2026-12-19",
+    "verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "notes": "PubMed search record and publication metadata inspected; population/process-level evidence only."
+  },
+  {
+    "id": "S005",
+    "source_type": "peer_reviewed_study",
+    "organization": "PubMed",
+    "title": "Growth and survival of Escherichia coli O157:H7 during manufacture and storage of Indian cheese (paneer)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16761944/",
+    "publication_date": "2006",
+    "retrieved_at": "2026-12-19",
+    "verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "notes": "Controlled peer-reviewed study; not evidence of a current commercial product defect."
+  }
+]

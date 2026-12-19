@@ -56,8 +56,8 @@ class StandardsTests(unittest.TestCase):
     def test_product_and_reviewed_label_routes_include_standards_and_rating(self):
         with patch.dict("os.environ", {"SUPABASE_URL": "", "SUPABASE_SECRET_KEY": "", "OFF_ENABLED": "false"}):
             with TestClient(app) as client:
-                results = client.get("/api/v1/products", params={"q": "maple oat", "catalog": "demo"}).json()
-                product = client.get(f"/api/v1/products/{results['items'][0]['id']}")
+                results = client.get("/api/v1/archive/products", params={"q": "maple oat", "catalog": "demo"}).json()
+                product = client.get(f"/api/v1/archive/products/{results['items'][0]['id']}")
                 reviewed = client.post("/api/v1/labels/analyze", json={
                     "source": "confirmed_ocr",
                     "label": {"category": "beverages", "nutrition": [

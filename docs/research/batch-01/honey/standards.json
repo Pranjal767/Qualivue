@@ -1,0 +1,66 @@
+[
+  {
+    "id":"fssai-2-8-3-honey-current",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011",
+    "section":"2.8.3 Honey and its by-products - Honey",
+    "document_version":"Version 1",
+    "compendium_date":"2023-09-01",
+    "effective_date":null,
+    "source_revision_id":"H-S003",
+    "compendium_source_revision_id":"H-S002",
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "publication_status":"published",
+    "parameters":[
+      {"parameter":"specific_gravity","unit":"specific gravity at 27 C","basis":"as_received","operator":">=","limit_numeric":1.35},
+      {"parameter":"moisture","unit":"% m/m","basis":"as_received","operator":"<=","limit_numeric":20.0},
+      {"parameter":"total_reducing_sugars","unit":"% m/m","basis":"as_received","operator":"category_dependent_minimum","requirements":[
+        {"category":"honey_not_otherwise_listed","operator":">=","limit_numeric":65.0},
+        {"category":"carvia_callosa_or_honeydew_honey","operator":">=","limit_numeric":60.0},
+        {"category":"blend_honeydew_and_blossom_honey","operator":">=","limit_numeric":45.0}
+      ]},
+      {"parameter":"sucrose","unit":"% m/m","basis":"as_received","operator":"category_dependent_maximum","requirements":[
+        {"category":"honey_not_otherwise_listed","operator":"<=","limit_numeric":5.0},
+        {"category":"carvia_callosa_or_honeydew_honey","operator":"<=","limit_numeric":10.0}
+      ]},
+      {"parameter":"fructose_to_glucose_ratio","unit":"ratio","basis":"sugar_profile","operator":"range","lower_limit":0.95,"upper_limit":1.50},
+      {"parameter":"total_ash","unit":"% m/m","basis":"as_received","operator":"<=","limit_numeric":0.50},
+      {"parameter":"acidity_as_formic_acid","unit":"% m/m","basis":"as_received","operator":"<=","limit_numeric":0.20},
+      {"parameter":"free_acidity","unit":"milliequivalents acid/1000 g","basis":"as_received","operator":"<=","limit_numeric":50.0},
+      {"parameter":"hydroxymethylfurfural","unit":"mg/kg","basis":"as_received","operator":"<=","limit_numeric":80.0},
+      {"parameter":"diastase_activity","unit":"Schade units/g","basis":"as_received","operator":">=","limit_numeric":3.0},
+      {"parameter":"water_insoluble_matter","unit":"% m/m","basis":"as_received","operator":"category_dependent_maximum","requirements":[
+        {"category":"honey_not_pressed","operator":"<=","limit_numeric":0.10},
+        {"category":"pressed_honey","operator":"<=","limit_numeric":0.5}
+      ]},
+      {"parameter":"c4_sugar","unit":"% m/m","basis":"sugar_profile","operator":"<=","limit_numeric":7.0},
+      {"parameter":"pollen_count_and_plant_elements","unit":"count/g","basis":"as_received","operator":">=","limit_numeric":5000},
+      {"parameter":"2_acetylfuran_3_glucopyranoside","unit":"presence","basis":"rice_syrup_marker","operator":"eq","text_limit":"absent","minimum_required_performance_level_mg_per_kg":1.0},
+      {"parameter":"foreign_oligosaccharides","unit":"% peak area","basis":"sugar_profile","operator":"<=","limit_numeric":0.7},
+      {"parameter":"proline","unit":"mg/kg","basis":"as_received","operator":">=","limit_numeric":180.0},
+      {"parameter":"electrical_conductivity","unit":"mS/cm","basis":"as_received","operator":"category_dependent","requirements":[
+        {"category":"honey_not_listed_under_honeydew","operator":"<=","limit_numeric":0.8},
+        {"category":"honeydew_honey","operator":">=","limit_numeric":0.8}
+      ]},
+      {"parameter":"delta_13c_max_difference","unit":"per mil","basis":"isotope_ratio","operator":"range","lower_limit":-2.1,"upper_limit":2.1},
+      {"parameter":"delta_13c_fructose_glucose_difference","unit":"per mil","basis":"isotope_ratio","operator":"range","lower_limit":-1.0,"upper_limit":1.0},
+      {"parameter":"delta_13c_protein_honey_difference","unit":"per mil","basis":"isotope_ratio","operator":">=","limit_numeric":-1.0}
+    ],
+    "requirements":[
+      "Honey sold as such shall not have added food ingredients or food additives.",
+      "Honey shall not be heated or processed so that its essential composition is changed or its quality impaired.",
+      "These honey criteria apply to packaged/processed honey."
+    ],
+    "amendments":[
+      {
+        "title":"Food Safety and Standards (Food Products Standards and Food Additives) Fifth Amendment Regulations, 2021",
+        "gazette_date":"2021-11-15",
+        "effective_date":"2021-11-15",
+        "compliance_date":"2022-06-01",
+        "source_revision_id":"H-S003"
+      }
+    ],
+    "note":"Current values cross-checked against the original 2021 Gazette amendment and FSSAI's 2023 compendium. Complete analytical method documents were not located."
+  }
+]

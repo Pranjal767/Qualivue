@@ -1,0 +1,110 @@
+[
+  {
+    "id": "fssai-2-1-16-paneer",
+    "issuer": "FSSAI",
+    "document_title": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011",
+    "section": "2.1.16 Standard for Chhana and Paneer",
+    "document_version": "Version 2",
+    "effective_date": "2024-11-04",
+    "source_revision_id": "S001",
+    "parameters": [
+      {
+        "parameter": "moisture",
+        "definition": "Moisture content as percent by mass",
+        "applicable_categories": ["paneer", "medium_fat_paneer", "low_fat_paneer"],
+        "unit": "% m/m",
+        "basis": "as_received",
+        "requirements": [
+          {"category": "paneer", "operator": "<=", "limit_numeric": 60.0},
+          {"category": "medium_fat_paneer", "operator": "<=", "limit_numeric": 60.0},
+          {"category": "low_fat_paneer", "operator": "<=", "limit_numeric": 70.0}
+        ]
+      },
+      {
+        "parameter": "milk_fat",
+        "definition": "Milk fat as percent by mass on dry-matter basis",
+        "applicable_categories": ["paneer", "medium_fat_paneer", "low_fat_paneer"],
+        "unit": "% m/m",
+        "basis": "dry_matter",
+        "requirements": [
+          {"category": "paneer", "operator": ">=", "limit_numeric": 50.0},
+          {"category": "medium_fat_paneer", "operator": "range", "lower_limit": 20.0, "lower_exclusive": true, "upper_limit": 50.0, "upper_exclusive": true},
+          {"category": "low_fat_paneer", "operator": "<=", "limit_numeric": 20.0}
+        ]
+      }
+    ],
+    "requirements": [
+      "Comply with applicable permitted ingredients and food additives limits.",
+      "Comply with contaminants, toxins and residues regulations.",
+      "Conform to applicable hygiene and microbiological requirements.",
+      "Use the name Paneer, Medium Fat Paneer or Low Fat Paneer according to composition.",
+      "Apply FSSAI-prescribed sampling and analysis methods."
+    ]
+  },
+  {
+    "id": "bis-is-10484-2021",
+    "issuer": "Bureau of Indian Standards",
+    "document_title": "IS 10484:2021 Paneer - Specification",
+    "section": "Table 1, Table 2 and packing/marking clauses",
+    "document_version": "First Revision",
+    "effective_date": "2021-07-07",
+    "source_revision_id": "S002",
+    "parameters": [
+      {
+        "parameter": "moisture",
+        "unit": "% by mass",
+        "basis": "as_received",
+        "analytical_method": "IS 10484:2021 Annex A",
+        "requirements": [
+          {"category": "paneer", "operator": "<=", "limit_numeric": 60.0},
+          {"category": "medium_fat_paneer", "operator": "<=", "limit_numeric": 60.0},
+          {"category": "low_fat_paneer", "operator": "<=", "limit_numeric": 70.0}
+        ]
+      },
+      {
+        "parameter": "milk_fat",
+        "unit": "% by mass",
+        "basis": "dry_matter",
+        "analytical_method": "IS 10484:2021 Annex B",
+        "requirements": [
+          {"category": "paneer", "operator": ">=", "limit_numeric": 50.0},
+          {"category": "medium_fat_paneer", "operator": "range", "lower_limit": 20.0, "lower_exclusive": true, "upper_limit": 50.0, "upper_exclusive": true},
+          {"category": "low_fat_paneer", "operator": "<=", "limit_numeric": 20.0}
+        ]
+      },
+      {
+        "parameter": "titratable_acidity",
+        "unit": "% m/m as lactic acid",
+        "basis": "as_received",
+        "analytical_method": "IS 10484:2021 Annex C",
+        "requirements": [
+          {"category": "paneer", "operator": "<=", "limit_numeric": 0.50},
+          {"category": "medium_fat_paneer", "operator": "<=", "limit_numeric": 0.50},
+          {"category": "low_fat_paneer", "operator": "<=", "limit_numeric": 0.50}
+        ]
+      },
+      {
+        "parameter": "protein",
+        "unit": "% m/m",
+        "basis": "dry_matter",
+        "analytical_method": "IS 11917",
+        "requirements": [
+          {"category": "paneer", "operator": ">=", "limit_numeric": 30.0},
+          {"category": "medium_fat_paneer", "operator": ">=", "limit_numeric": 30.0},
+          {"category": "low_fat_paneer", "operator": ">=", "limit_numeric": 35.0}
+        ]
+      },
+      {
+        "parameter": "ash",
+        "unit": "% m/m",
+        "basis": "dry_matter",
+        "analytical_method": "IS 10484:2021 Annex D",
+        "requirements": [
+          {"category": "paneer", "operator": "<=", "limit_numeric": 5.0},
+          {"category": "medium_fat_paneer", "operator": "<=", "limit_numeric": 5.0},
+          {"category": "low_fat_paneer", "operator": "<=", "limit_numeric": 5.0}
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,486 @@
+[
+  {
+    "id": "AUTO-7e9dca9bfbf69df5",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org › wiki › Tea",
+    "url": "https://en.wikipedia.org/wiki/Tea",
+    "snippet": "wikipedia.org https:// en.wikipedia.org › wiki › Tea Tea - Wikipedia Tea is most commonly consumed as a hot beverage in a plain hot water infusion, although it can also be in mixed drink forms, such … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:10.164009+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") adulteration contaminants quality India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") laboratory testing report results India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") government FSSAI enforcement recall testing India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:46:10.159416+00:00",
+      "content_type": "text/html",
+      "content_sha256": "68376624eb85ae77c38677580b317d915a2fd8776614bdbcf75ab9df6ddfedd8",
+      "text_excerpt": "Tea - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Etymology 2 Origin and history Toggle Origin and history subsection 2.1 Botanical origin 2.2 Early tea drinking 2.3 Developments 2.4 Worldwide spread 3 Chemical composition 4 Health effects 5 Cultivation and harvesting 6 Production Toggle Production subsection 6.1 Storage 6.2 Processing and classification 6.3 Blending and additives 7 Packaging Toggle Packaging subsection 7.1 Tea bags 7.2 Loose tea 7.3 Compressed tea 7.4 Instant tea 7.5 Bottled and canned tea 8 Tea culture 9 Economics Toggle Economics subsection 9.1 Producers and consumers 9.2 Certification 10 Contemporary issues Toggle Contemporary issues subsection 10.1 Effects of climate change 10.2 Safety 10.3 Fraud 10.4 Labour 11 See also 12 References Toggle References subsection 12.1 Citations 12.2 General and cited sources Toggle the table of contents Tea 219 languages Acèh Afrikaans Alemannisch አማርኛ Aragonés Ænglisc अंगिका العربية الدارجة مصرى অসমীয়া Asturianu Atikamekw अवधी Aymar aru Azərbaycanca تۆرکجه Башҡортса Basa Bali Boarisch Žemaitėška Bikol Central Беларуская (тарашкевіца) Беларуская Betawi Български भोजपुरी Banjar বাংলা བོད་ཡིག Brezhoneg Bosanski Буряад Català 閩東語 / Mìng-dĕ̤ng-ngṳ̄ Нохчийн Cebuano ᏣᎳᎩ Tsetsêhestâhese کوردی Čeština Kaszëbsczi Чӑвашла Cymraeg Dansk Deutsch Zazaki डोटेली ދިވެހިބަސް ཇོང་ཁ Ελληνικά Esperanto Español Eesti Euskara Estremeñu فارسی Suomi Võro Føroyskt Français Nordfriisk Furlan Gaeilge 贛語 Kriyòl gwiyannen Gàidhlig Galego گیلکی Avañe'ẽ 𐌲𐌿𐍄𐌹𐍃𐌺 ગુજરાતી 客家語 / Hak-kâ-ngî עברית हिन्दी Fiji Hindi Hrvatski Magyar Հայերեն Արեւմտահայերէն Interlingua Jaku Iban Bahasa Indonesia Interlingue Iñupiatun Ilokano Ido Íslenska Medžuslovjansky Italiano ᐃᓄᒃᑎᑐᑦ / inuktitut 日本語 Patois La .lojban. Jawa ქართული Qaraqalpaqsha Kabɩyɛ Kumoring Қазақша ភាសាខ្មែរ ಕನ್ನಡ 한국어 Къарачай-малкъар کٲشُر Ripoarisch Kurdî Kernowek Кыргызча Latina Ladino Lëtzebuergesch Лакку Лезги Lingua Franca Nova Limburgs Ligure Lombard ລາວ Lietuvių Latviešu Madhurâ मगही मैथिली Malagasy Олык марий Minangkabau Македонски മലയാളം Монгол ꯃꯤꯇꯩ ꯂꯣꯟ मराठी Bahasa Melayu Mirandés မြန်မာဘာသာ مازِرونی Nedersaksies Plattdüütsch नेपाली नेपाल भाषा Li Niha Nederlands Norsk nynorsk Norsk bokmål Nouormand Diné bizaad Occitan Livvinkarjala ଓଡ଼ିଆ Ирон ਪੰਜਾਬੀ Pälzisch Polski Piemontèis پنجابی پښتو Português Runa Simi Română Armãneashti Русский Русиньскый Ikinyarwanda संस्कृतम् Саха тыла ᱥᱟᱱᱛᱟᱲᱤ Sicilianu Scots سنڌي Srpskohrvatski / српскохрватски Taclḥit တႆး සිංහල Simple English Slovenčina Slovenščina ChiShona Soomaaliga Shqip Српски / srpski Sranantongo Sunda Svenska Kiswahili ꠍꠤꠟꠐꠤ Ślůnski Sakizaya தமிழ் తెలుగు Тоҷикӣ ไทย Türkmençe Tagalog Tolışi Toki pona Tok Pisin Türkçe Татарча / tatarça Тыва дыл ئۇيغۇرچە / Uyghurche Українська اردو Oʻzbekcha / ўзбекча Vèneto Vepsän kel’ Tiếng Việt Walon Winaray 吴语 მარგალური ייִדיש Vahcuengh Zeêuws ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵏⴰⵡⴰⵢⵜ 文言 閩南語 / Bân-lâm-gí 粵語 中文 IsiZulu Edit links Article Talk English Read View source View history Save Tools Tools move to sidebar hide Actions Read View source View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Abstract Wikipedia Wikimedia Commons Wikibooks Wikinews Wikiquote Wikivoyage Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Brewed beverage made from tea leaves This article is about the beverage made from the tea plant. For beverages made by steeping other plants, see Herbal tea . For other uses, see Tea (disambiguation) . Tea Longjing green tea being infused in a gaiwan Type Hot or cold beverage Origin China [ 1 ] Introduced First recorded in China in 59 BC, possibly originated earlier [ 2 ] Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis , an evergreen shrub native to East Asia that originated in the borderlands of southwestern China , northeast India and northern Myanmar . [ 3 ] [ 4 ] [ 5 ] Tea has a stimulant effect in humans, primarily due to its caffeine content. [ 6 ] After plain drinking water , tea is the most widely consumed beverage in the world. [ 7 ] There are many varieties of tea according to differences in cultivars , processing and blends ; some have a cooling, slightly bitter and astringent flavor , while others have taste profiles that include sweet, nutty, floral or grassy notes . [ 8 ] Traditionally, tea is made by steeping loose tea leaves in hot water (usually in a teapot or teacup ) for a period of time, or in the case of compressed and fermented tea , via decoction ( simmering ) in a kettle . Convenient preparations, such as tea bag , infuser and press as well as powdered instant tea such as matcha , konacha and chai latte , are also common. Tea is most commonly consumed as a hot beverage in a plain hot water infusion, although it can also be in mixed drink forms, such as milk tea and butter tea , sometimes sweetened with added sugar or sugar substitutes , or alternatively flavored with salt and spices . In modern times, tea can also be served as a cold beverage in the form of iced tea or in soft drink mixtures such as bubble tea . Early credible record of tea drinking dates to the 3rd century AD, in a Chinese medical text written by Eastern Han dynasty physician Hua Tuo . [ 9 ] Tea was consumed as a recreational and social beverage during the Tang dynasty , and Chinese tea culture -inspired ceremonial drinking spread to other Sinospheric countries such as Japan (where it is known as chado ), Korea (known as darye ) and Vietnam (typically as part of a wedding ritual ). Tea drinking also spread into Inner Asia and South Asia via the Silk Road and the Tea Horse Road , particularly during the expansion of the Mongols , for whom the salted milk tea ( süütei tsai ) has remained part of the staple diet. Outside of the Far East , Portuguese priests and merchants introduced tea drinking to Europe during the 16th century. [ 10 ] During the 17th century, drinking tea became fashionable in Western Europe as part of the rise of Chinoiserie influence, especially among the British , who had such a high import demand of tea that they later started to cultivate tea on a large scale in colonial India and Ceylon , where tea had previously been used only as a herbal medicine . Etymology Main article: Etymology of tea The etymology of the various words for tea reflects the history of transmission of tea drinking and trade from China. [ 11 ] Nearly all of the words for tea worldwide fall into three broad groups: te , cha and chai , present in English as tea , cha or char , and chai . The earliest of the three to enter English is cha , which came in the 1590s via the Portuguese , who traded in Macao and picked up the Cantonese pronunciation of the word. [ 12 ] [ 13 ] The more common tea form arrived in the 17th century via the Dutch , who acquired it via trades from their colonial empire either indirectly from the Malay teh , or directly from the tê pronunciation in Min Chinese . [ 12 ] The third form chai (meaning \"spiced tea\") originated from a northern Chinese pronunciation of cha , which travelled via the overland Silk Road to Central Asia and Persia , where it picked up a Persian ending yi . The Chinese word for tea itself was perhaps derived from the non-Sinitic languages of the botanical homeland of the tea plant in southwest China and northeastern Burma (modern-day Kachin and Shan ), possibly from an archaic Austro-Asiatic root word * la , meaning \"leaf\". [ 14 ] Origin and history Botanical origin Fu",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Tea",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "tea",
+        "chai"
+      ],
+      "related_terms_in_page_text": [
+        "tea",
+        "chai"
+      ],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-2738bcf6b7669e91",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.britannica.com",
+    "title": "britannica.com https:// www.britannica.com › topic › tea -beverage",
+    "url": "https://www.britannica.com/topic/tea-beverage",
+    "snippet": "britannica.com https:// www.britannica.com › topic › tea -beverage Tea | Definition, Types, & History | Britannica 29 Nov, 2026 · Tea, beverage produced by steeping in freshly boiled water the young leaves and leaf buds of the tea plant, Camellia … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:10.258427+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") adulteration contaminants quality India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") laboratory testing report results India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") government FSSAI enforcement recall testing India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.britannica.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-8ae3bbd34eb3926a",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.halmaritea.com",
+    "title": "halmaritea.com https://www.halmari tea .com › blog › top-best- tea -brands-in-india",
+    "url": "https://www.halmaritea.com/blog/top-best-tea-brands-in-india",
+    "snippet": "halmaritea.com https://www.halmari tea .com › blog › top-best- tea -brands-in-india Top 12 Indian Tea Brands Ranked for Quality & Taste (2026) 9 Nov, 2026 · Explore India’s top 10 tea brands of 2026 — discover premium blends, quality standards, sustainability practices and … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:10.647240+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") adulteration contaminants quality India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") laboratory testing report results India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") government FSSAI enforcement recall testing India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:46:10.647240+00:00",
+      "content_type": "text/html",
+      "content_sha256": "850b91c39ddb40e8a2c02f1ab705f4bace747ed33e2f84c87caff233f5b37c26",
+      "text_excerpt": "Top 12 Indian Tea Brands Ranked for Quality & Taste (2026) Skip to content soham@amarawatitea.com World wide delivery available Social with us:",
+      "page_count": null,
+      "final_url": "https://www.halmaritea.com/blog/top-best-tea-brands-in-india/",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "tea"
+      ],
+      "related_terms_in_page_text": [
+        "tea"
+      ],
+      "publisher_domain_observed": "www.halmaritea.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-706795010443703e",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.health.com",
+    "title": "health.com https:// www.health.com",
+    "url": "https://www.health.com/types-of-tea-8619678",
+    "snippet": "health.com https:// www.health.com 10 Healthiest Types of Teas, Ranked 21 Sept, 2026 · The healthiest types of tea include green tea for weight loss and heart health, and peppermint tea for digestive relief. … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:11.362645+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") adulteration contaminants quality India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") laboratory testing report results India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") government FSSAI enforcement recall testing India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:46:11.356812+00:00",
+      "content_type": "text/html",
+      "content_sha256": "b3006c62168a967dffb084c9ebd59e046a0483a1eabc89ac5ff8df57069181e3",
+      "text_excerpt": "10 Healthiest Types of Teas, Ranked Skip to content HEALTH Search the site GO Please fill out this field. Newsletters Search Please fill out this field. News News Recalls and Food Safety View All Conditions A - Z Conditions A - Z Cancer Cardiovascular Disorders Digestive Disorders Infectious Diseases Skin, Hair & Nail Conditions Type 2 Diabetes View All Nutrition Nutrition Eat Well Nutrition Basics Vitamins and Supplements View All Wellness Wellness Fitness Skincare Healthy Aging Mental Health View All What to Buy What to Buy Nutrition & Supplements Oral & Dental Care Sleep Products Over the Counter Skincare View All About Us About Us Editorial Process Medical Expert Board Testing and Vetting Products Read More Stay informed with emails from us Search the site GO Please fill out this field. Newsletter Sign Up News Recalls and Food Safety Conditions A - Z Cancer Cardiovascular Disorders Digestive Disorders Infectious Diseases Skin, Hair & Nail Conditions Type 2 Diabetes View All Nutrition Eat Well Nutrition Basics Vitamins and Supplements View All Wellness Fitness Skincare Healthy Aging Mental Health View All What to Buy Nutrition & Supplements Oral & Dental Care Sleep Products Over the Counter Skincare View All About Us Editorial Process Medical Expert Board Testing and Vetting Products Top Stories 5 Main Health Benefits of Yams Foods to Avoid Mixing With Vitamin D 7 Foods for Better Blood Sugar Balance Foods Rich in Vitamin D 10 Healthiest Types of Teas, Ranked By Lauren Manaker MS, RDN, LD Lauren Manaker MS, RDN, LD Lauren Manaker is an award-winning registered dietitian, book author, speaker, and entrepreneur. She has been practicing dietetics since 2004, and has worked in a wide variety of settings. She earned a bachelor's degree from the University of Florida, a master's degree in clinical nutrition from Rush University, and she completed her dietetic internship through the Rush University Medical Center system in Chicago. Lauren has been featured in a wide variety of media outlets and is a regular contributor to many more outlets, while also being a member of the Medical Review Board for Eat This, Not That. Lauren lives in Charleston, South Carolina with her husband and young daughter. They take advantage of everything the Lowcountry has to offer, and they are always up for an oyster roast or a sunset cruise around the Charleston harbor. HEALTH's editorial guidelines Updated on September 21, 2026 Medically reviewed by Allison Herries, RDN Medically reviewed by Allison Herries, RDN Allison Herries, RDN, is a registered dietitian for a telehealth company, providing nutrition education and counseling to help her clients set and reach their personal health goals. learn more Add to favorites Close Why this matters: Drinking tea can support heart health, digestion, and relaxation. What you can do: Choose teas specific to their health benefits, such as chamomile for relaxation and ginger for digestion. The payoff: Regularly drinking these teas can enhance sleep, reduce uncomfortable symptoms, and combat various health conditions. The healthiest types of tea include green and black teas. These teas provide antioxidants and support heart function and digestion. 1. Green Tea Frank Rothe / Getty Images Green tea stands out as one of the healthiest choices among teas, primarily due to its high concentration of antioxidants . Green tea comes from the Camellia sinensis plant. Just like other true teas, green tea is unique in its preparation. The leaves are quickly harvested and steamed to prevent oxidation, which allows them to retain their natural green color and potent nutritional profile. This process ensures that green tea is rich in catechins, particularly epigallocatechin gallate (EGCG). This powerful antioxidant is known for its various benefits. These benefits include weight loss, brain function, and heart health. Green tea is linked to a lower risk of certain cancers and has anti-inflammatory effects. 2. Black Tea Kilito Chan / Getty Images Black tea, distinguished by its rich flavor and dark coloration, is another excellent choice. Characterized as a fully oxidized tea, it undergoes a longer fermentation process than green tea, which contributes to its distinctively robust flavor and higher caffeine content. Originating from the same Camellia sinensis plant, the difference in black tea’s health benefits and profile is primarily due to its unique processing method. This procedure boosts its concentration of flavonoids, particularly theaflavins and thearubigins. These potent antioxidants support heart health by helping lower cholesterol levels, improving gut health , and decreasing blood pressure. Black tea is also linked to decreased risk of stroke and dementia. 3. Peppermint Tea NATALIA KHIMICH / Getty Images Peppermint tea is a popular herbal tea made from the leaves of the peppermint plant, known scientifically as Mentha piperita . It’s not only cherished for its refreshing taste but also for its wide range of health benefits. Rich in antioxidants, peppermint tea supports digestion and relieves muscle spasms and stomach discomfort. It’s caffeine-free, making it ideal for reducing caffeine intake while enjoying a soothing, flavorful drink. 4. Chamomile Tea Tetra Images / Getty Images Chamomile tea, made from dried chamomile flowers, is a widely consumed herbal tea known for its calming effects. Chamomile tea is rich in antioxidants, which may help reduce the risk of heart disease and cancer. Chamomile is also known for its potential to promote better sleep quality due to its apigenin content, an antioxidant that binds to certain receptors in the brain to decrease anxiety and initiate sleep. Chamomile tea may help with digestion and ease menstrual pain. Its gentle, soothing qualities make it an excellent beverage for relaxation and stress management. 5. Oolong Tea GuidoVrola / Getty Images Oolong tea, a traditional Chinese tea that falls somewhere between green and black tea in oxidation, presents several benefits. Its unique processing involves withering the plant in the strong sun, then oxidizing it before curling and twisting. This particular method retains antioxidant properties and mineral content. Both are beneficial for decreasing inflammation, boosting metabolism , and supporting heart health. 6. Dandelion Tea Stefan Tomic / Getty Images Dandelion tea, made from the roots and leaves of the dandelion plant, has vitamins, minerals, and antioxidants. These compounds may support liver health , stimulate digestion, and decrease inflammation . Dandelion tea also has diuretic properties that help flush out toxins, promoting kidney health. The presence of potent antioxidants further enhances its ability to combat oxidative stress . 7. White Tea Stefania Pelfini, La Waziya Photography / Getty Images White tea, named for the fine white fuzz that covers its buds, is a minimally processed tea known for its delicate flavor and aroma. This tea originates primarily from the Camellia sinensis plant’s young leaves and buds. A standout feature of white tea is its high antioxidant content. These compounds can help combat oxidative stress and may decrease the risk of disease. White tea’s low caffeine content provides a gentle, calming energy boost without the jitters of stronger drinks. White tea is revered for its potential benefits, including supporting heart health, helping with weight management, and boosting skin health. 8. Rooibos Tea Liudmila Chernetska / Getty Images Rooibos tea, originating from the South African fynbos region, is a caffeine-free herbal tea made from the leaves of the Aspalathus linearis plant. This reddish-brown tea is celebrated for its sweet, earthy flavor and a variety of health benefits. Rooibos is rich in antioxidants, which help combat free radicals and lower the risk of cancer and heart disease. It’s also known for its calming properties, which ease stress and promote restful sleep . 9. Hibiscus Tea mescioglu / Getty Images ",
+      "page_count": null,
+      "final_url": "https://www.health.com/types-of-tea-8619678",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "RELEVANT_NOT_FULLY_VERIFIED",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "A product-specific phrase occurs in retrieved page text, but not in the opening page heading; relevance or context needs review.",
+      "product_form_terms_in_page_text": [
+        "tea",
+        "black tea"
+      ],
+      "related_terms_in_page_text": [
+        "tea"
+      ],
+      "publisher_domain_observed": "www.health.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2112a0cc83db639d",
+            "AUTO-706795010443703e"
+          ],
+          "product_ids": [
+            "TF-P028",
+            "TF-P037"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-5c4d284592fe3ba4",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.nutritionadvance.com",
+    "title": "nutritionadvance.com https://www.nutritionadvance.com › healthy-foods › types-of- tea",
+    "url": "https://www.nutritionadvance.com/healthy-foods/types-of-tea",
+    "snippet": "nutritionadvance.com https://www.nutritionadvance.com › healthy-foods › types-of- tea 30 Types of Tea : Different Teas, Flavors & Potential Benefits 16 Sept, 2026 · In this article, we introduce you to 30 types of tea, examining the flavor and scientific properties of each one, … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:46:14.476425+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Tea\" OR \"chai\" OR \"black tea\") FSSAI standards regulations amendments",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") adulteration contaminants quality India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") laboratory testing report results India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") government FSSAI enforcement recall testing India",
+      "(\"Tea\" OR \"chai\" OR \"black tea\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:46:14.468431+00:00",
+      "content_type": "text/html",
+      "content_sha256": "7df16b2b6195bfc154f173836286464b11094bce50a73c4d19179a9b2daa2167",
+      "text_excerpt": "30 Types of Tea: Different Teas, Flavors & Potential Benefits - Nutrition Advance Skip to content Menu Drinks Coffee Fruit Juice Tea Vegetable Juice Foods Chocolate Condiments Cooking Fats Dairy Eggs Fruit Grains Legumes Meat Nuts Seafood Seeds Vegetables Nutrition Diets Fat Fiber Minerals Polyphenols Protein Sweeteners Vitamins Weight 30 Types of Tea: Different Teas, Flavors & Potential Benefits Last updated: September 16, 2026 by Michael Joseph, MSc, ANutr Tea comes in a wide range of varieties and flavors, and most types of tea are almost calorie-free drinks that may, in some cases, offer potential health benefits. Considering its lack of added sugars, low calorie content, and polyphenols, tea can be a healthy drink choice . However, there are many different teas with distinct characteristics to learn about. In this article, we introduce you to 30 types of tea, examining the flavor and scientific properties of each one, covering true tea, popular herbal teas, and some lesser-known tea infusions. Table of contents True Teas Popular Herbal Teas Other Tea Infusions Which Tea is the Best Choice For You? True Teas All “true tea” comes from the leaves of the Camellia sinensis plant. The differences between varieties can be due to the cultivar and how the leaves are prepared and processed. 1) Black Tea Name Black tea Scientific name Camellia sinensis Caffeine Yes Flavor Slightly bitter, fruity, malty Made with the dried and oxidized leaves of the Camellia sinensis plant, black tea is a true tea. It’s also one of the most popular drinks in the world, enjoying notable popularity in countries like India, Ireland, and the United Kingdom. In fact, British people are thought to drink approximately 100 million cups of black tea every single day. Due to the slightly bitter taste of stronger black tea varieties, some people enjoy adding a small amount of milk to them. Black tea is a rich source of polyphenols, and systematic reviews indicate it may help to lower blood pressure , but further research is necessary. Learn more: Does Black Tea Have Health Benefits? 2) Chai Tea Name Chai tea Scientific name N/A (it’s a blend) Caffeine Yes Flavor Milky, mildly sweet, spicy While chai tea is not a specific variety of tea, it is a popular tea drink made by combining black tea, steamed milk, and various herbs and spices. These spices typically include cinnamon, cardamom, cloves, and ginger, among others. Depending on the specific tea and spices used, the flavor can vary, but it is generally mildly spicy, slightly sweet, and it has a warming mouthfeel. It is worth noting that some modern varieties of chai tea found in cafes may provide high amounts of added sugars. For example, a Grande Chai Latte from Starbucks contains 29 grams of sugar. 3) Green Tea Name Green tea Scientific name Camellia sinensis Caffeine Yes Flavor Earthy, grassy While black tea is the popular choice in the Western world, East Asia favors green tea, particularly in countries like China and Japan. Compared to black tea, green tea has a lighter, grassy flavor, which some people may find smoother to drink. There are many different varieties of green tea, with some of the most famous including sencha, genmaicha, and matcha. There has been quite a lot of research looking at the potential effects of green tea on health. For instance, a 2025 systematic review found that green tea supplementation may lower blood pressure . However, the doses in this review ranged from 99 mg of green tea extract to 10g of green tea leaves, which is likely equivalent to a high number of cups of green tea. An exact dose-equivalent is difficult to calculate. 4) Matcha Tea Name Matcha green tea Scientific name Camellia sinensis Caffeine Yes Flavor Bitter, bold, grassy Matcha is a unique variety of green tea. Unlike regular green tea drinks where you brew the leaves, matcha is made of powdered green tea leaves. This powder is mixed with hot water or steamed milk to make matcha tea. Matcha is popular in Japan and it has been steadily growing in global appeal. The drink has a strong, bitter, and grassy taste, but some matcha latte products can be very sweet due to high amounts of added sugar. Marketing for matcha tea products often makes strong claims of health benefits due to matcha providing a higher number of polyphenols than regular green tea. It is likely true that it provides more polyphenols since the leaves are powdered and consumed rather than simply being infused in water. However, there is a lack of scientific research to support the claims of increased benefits. Learn more: What Is Matcha Tea and What Benefits Does It Have? 5) Oolong Tea Name Oolong tea Scientific name Camellia sinensis Caffeine Yes Flavor Earthy, grassy Oolong is another of the “true” teas and it is made from the partially oxidized leaves of the Camellia sinensis plant. Its flavor profile sits somewhere in the middle of the minimally oxidized green tea and fully oxidized black tea. Depending on how oxidized its leaves are, it can taste relatively light and grassy like green tea or take on a bolder, distinct flavor like black tea. Learn more: What Is Oolong Tea and Does It Have Any Benefits? 6) Pu-erh tea Name Pu-erh tea Scientific name Camellia sinensis Caffeine Yes Flavor Bold, earthy, woody Unlike the other true tea drinks, pu-erh tea is made by fermenting the leaves of the Camellia sinensis plant with a fungus such as Aspergillus niger . Pu-erh is a traditional Chinese drink with a very different flavor profile from black tea. Despite having complex earthy flavors, it is smoother and not as bitter. Pu-erh can be made from a range of different tea leaves, and will have a similar caffeine content to the type of green or black tea it is made from. 7) White Tea Name White tea Scientific name Camellia sinensis Caffeine Yes Flavor Earthy, grassy If black is the strongest of the true teas, then white is the mildest. As with all true teas, white tea comes from the Camellia sinensis plant and uses the youngest, least oxidized leaves available. This is because the leaves don’t undergo processing such as rolling or oxidation, leaving them with a naturally milder, lighter taste. Learn more: What Is White Tea and Does It Have Benefits? Popular Herbal Teas 8) Chamomile Tea Name Chamomile tea Scientific name Matricaria chamomilla Caffeine No Flavor Floral, fruity Chamomile tea comes from the edible flowers of the Matricaria chamomilla plant, more simply known as chamomile. When people think of chamomile tea, they may relate to relaxing or bedtime due to how the tea is commonly marketed. Chamomile is among the most popular types of herbal tea and it provides a relatively light and floral taste. Its lack of caffeine and the research into its sleep properties makes it a good alternative to caffeinated drinks in the evening. Learn more: Does Chamomile Tea Help You Sleep? Benefits + Research 9) Hibiscus Tea Name Hibiscus tea Scientific name Hibiscus sabdariffa Caffeine No Flavor Fruity, tart Hibiscus is a dark, blood-red tea made from the dried petals of the roselle flower with a tart and fruity flavor. The reason for the tart taste is the high acid content of hibiscus, with the tea containing hibiscus acid and malic, tartaric, citric, and ascorbic acids. In fact, previous research has found that the total acid content of hibiscus petals is approximately 35–61% . In terms of its potential health effects, a large amount of research has focused on hibiscus tea’s potential to help reduce blood pressure. A 2025 systematic review included 26 randomized controlled trials on hibiscus and blood pressure, finding that hibiscus reduced blood pressure compared to other teas and placebo. Learn more: Hibiscus Tea: What Health Benefits (and Risks) Does It Have? 10) Peppermint Tea Name Peppermint tea Scientific name Mentha x piperita Caffeine No Flavor Bold, minty The dried leaves of the peppermint plant ( Mentha x piperita ) make a bold, refreshing, and very minty tea. If you like m",
+      "page_count": null,
+      "final_url": "https://www.nutritionadvance.com/healthy-foods/types-of-tea/",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "tea",
+        "chai",
+        "black tea"
+      ],
+      "related_terms_in_page_text": [
+        "tea",
+        "chai"
+      ],
+      "publisher_domain_observed": "www.nutritionadvance.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-aecfd2841b4f314d",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Enhancing Yingde Black Tea Quality Grading by Multi-Level Fusion of Near-Infrared and Mid-Infrared Spectroscopy.",
+    "url": "https://doi.org/10.3390/foods15224186",
+    "snippet": "Traditional tea grading is subjective and inefficient, thus demanding rapid, objective alternatives. Near-infrared spectroscopy (NIRS) and mid-infrared spectroscopy (MIRS) show promise for tea quality assessment, yet single-modal models suffer from limited discrimination and interference sensitivity. Data fusion could combine these complementary spectra, but its comparative effectiveness for black tea grading remains unexplored. In this study, we systematically collected NIRS and MIRS data from Yingde black tea samples of three quality grades and constructed classification models using three discriminant algorithms with varying strategies (data-level, feature-level, or decision-level). The results showed that fusion approaches outperformed methods using only a single spectral block. Feature-level fusion, concatenating latent variables extracted by partial least squares (PLS) from each spectral block, yielded optimal performance. The optimal PLS-derived support vector machine discriminant analysis (SVMDA) model achieved an overall accuracy of 95.45% and a recall exceeding 90% for each grade, indicating excellent sensitivity and specificity. Monte Carlo resampling was used to further verify the robustness of each model to variations. These findings demonstrate that feature-level fusion of NIRS and MIRS, combined with a nonlinear classifier, provides a promising strategy toward the development of rapid tea quality assessment approaches suitable for potential industrial applications.",
+    "publication_date": "2026-11-20",
+    "retrieved_at": "2026-12-18T20:46:14.476425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Tea\" \"chai\" \"black tea\"",
+    "matched_queries": [
+      "\"Tea\" \"chai\" \"black tea\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-3422960bc0a2d776",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Artificial Intelligence-Driven Tea Quality Evaluation: A State-of-the-Art Review.",
+    "url": "https://doi.org/10.3390/foods15213981",
+    "snippet": "Traditional tea quality evaluation relies largely on subjective human sensory assessment and destructive chemical laboratory assays, suffering from poor objectivity, low throughput and limited scalability. In the past five years, artificial intelligence-driven deep learning has enabled rapid, non-destructive, data-oriented quality inspection for various teas. This review summarizes representative advances covering computer vision, electronic nose, near-infrared spectroscopy, hyperspectral imaging, electronic tongue and multi-sensor multimodal fusion. CNNs, YOLO-series detectors, Transformer and CLIP achieve 85-99% classification accuracy in tea grading, aroma analysis, fermentation monitoring and geographical tracing, alongside accurate quantitative prediction of individual chemical constituents (e.g., R<sup>2</sup> = 0.92-0.97 for four catechins in black tea). In most reviewed studies, multimodal frameworks achieved higher performance than single-sensor systems by exploiting complementary sensing information. However, industrial deployment is hindered by small non-standard datasets, low model interpretability, sensor drift, poor cross-domain transferability and high costs. Future directions include standardized benchmark datasets, explainable multimodal models, lightweight networks and compatible multi-sensor hardware platforms.",
+    "publication_date": "2026-11-06",
+    "retrieved_at": "2026-12-18T20:46:14.476425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Tea\" \"chai\" \"black tea\"",
+    "matched_queries": [
+      "\"Tea\" \"chai\" \"black tea\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-47933f4ab6b0316e",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Effects of Withering Duration on Quality Characteristics and the Volatile Metabolome of Green Tea and Black Tea from the New Cultivar \"Chanjin No. 3\".",
+    "url": "https://doi.org/10.3390/foods15224116",
+    "snippet": "Withering is a vital preliminary process in determining tea quality. To explore the effects of withering duration (2 h, 6 h, 10 h) on green tea and black tea from the new cultivar \"Chanjin No. 3\", leaf moisture dynamics, sensory attributes, pigment profiles, major quality components, and volatile metabolites were systematically evaluated. Leaf relative water content continuously declined with prolonged withering. Sensory evaluation showed that 6 h withering yielded high overall quality for both teas. However, excessive 10 h withering impaired green-tea sensory performance, whereas black tea maintained acceptable quality. Withering exerted distinct regulatory effects on pigment and intrinsic metabolites: 6 h treatment favored theaflavin and theabrownin accumulation in black tea, while overwithering caused substantial total pigment loss. Prolonged withering elevated water extract and soluble sugar contents in black tea, yet reduced water extracts and increased polyphenols in green tea. Gas chromatography/mass spectrometry (GC-MS) identified 173 volatile compounds. Withering increased volatile counts and the content of alcohols in green tea and promoted grassy-leaf, floral-honey, and chestnut-nutty aroma substances in black tea. This study indicates that 6 h natural withering is an appropriate option for producing high-quality \"Chanjin No. 3\" tea and provides processing references for this cultivar.",
+    "publication_date": "2026-11-17",
+    "retrieved_at": "2026-12-18T20:46:14.476425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Tea\" \"chai\" \"black tea\"",
+    "matched_queries": [
+      "\"Tea\" \"chai\" \"black tea\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b00c4b8f6acf7048",
+    "product_id": "TF-P037",
+    "product_name": "Tea",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Associations of Altitude, Soil Properties, and Soil Microbes with Black Tea Aroma in the Sichuan Local Small-Leaf Landrace.",
+    "url": "https://doi.org/10.3390/plants15233804",
+    "snippet": "Altitude serves as a vital ecological driver determining tea quality. Nevertheless, the cascade mechanism linking altitude to black tea aroma divergence via the soil microenvironment, microorganisms, and tea metabolism remains unclear, and the regulatory weight of different aroma types has not been quantified. This study aimed to elucidate this regulatory mechanism. Three tea cultivars (<i>Camellia sinensis</i> cv. Sichuan local small-leaf landrace, <i>C. sinensis</i> cv. Yunnan large-leaf tea, and <i>C. sinensis</i> cv. Fuding Dabai tea) were sampled at 199 m (low altitude) and 702 m (high altitude). A suite of integrated analyses covering fresh tea leaf physicochemical characterization, soil property assays, high-throughput microbial sequencing, and widely targeted metabolomics based on gas chromatography-mass spectrometry (GC-MS) was carried out. A partial least squares regression (PLSR) model was subsequently used to quantify how these factors contribute to black tea aroma characteristics. Cultivar-altitude interactions jointly govern fresh-leaf processing suitability. Low-altitude soils had higher soil organic matter (SOM) and alkali-hydrolyzable nitrogen (AN), whereas high-altitude soils contained more potassium (AK). Bacterial communities differed markedly according to altitude, whereas fungal communities were stable. In total, 176 differential metabolites were identified, with altitude and SOM being the primary drivers of aroma variation. This study constructs an \"altitude-soil-microbe-aroma\" regulatory cascade, offering references for terroir-oriented black tea quality modulation and tea-garden precision management.",
+    "publication_date": "2026-12-03",
+    "retrieved_at": "2026-12-18T20:46:14.476425+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Tea\" \"chai\" \"black tea\"",
+    "matched_queries": [
+      "\"Tea\" \"chai\" \"black tea\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Tea."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

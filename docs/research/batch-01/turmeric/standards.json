@@ -1,0 +1,184 @@
+[
+  {
+    "id": "fssai-2-9-18-turmeric-powder-2025",
+    "issuer": "FSSAI",
+    "document_title": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011",
+    "section": "2.9.18(2), Turmeric (Haldi) powder",
+    "document_version": "Version 4",
+    "compendium_date": "2025-08-01",
+    "effective_date": null,
+    "source_revision_id": "T-S002",
+    "parameters": [
+      {
+        "parameter": "moisture",
+        "operator": "<=",
+        "limit_numeric": 10.0,
+        "unit": "% by weight",
+        "basis": "as_stated",
+        "clause": "2.9.18(2)(i)"
+      },
+      {
+        "parameter": "total_ash",
+        "operator": "<=",
+        "limit_numeric": 9.0,
+        "unit": "% by weight",
+        "basis": "dry_basis",
+        "clause": "2.9.18(2)(ii)"
+      },
+      {
+        "parameter": "acid_insoluble_ash",
+        "operator": "<=",
+        "limit_numeric": 1.5,
+        "unit": "% by weight",
+        "basis": "dry_basis",
+        "clause": "2.9.18(2)(iii)"
+      },
+      {
+        "parameter": "curcuminoid_content",
+        "definition": "Colouring power expressed as curcuminoid content",
+        "operator": ">=",
+        "limit_numeric": 2.0,
+        "unit": "% by weight",
+        "basis": "dry_basis",
+        "clause": "2.9.18(2)(iv)"
+      },
+      {
+        "parameter": "total_starch",
+        "operator": "<=",
+        "limit_numeric": 60.0,
+        "unit": "% by weight",
+        "basis": null,
+        "clause": "2.9.18(2)(v)",
+        "note": "The clause does not state a dry-matter basis."
+      },
+      {
+        "parameter": "lead_chromate_test",
+        "operator": "equals",
+        "limit_text": "Negative",
+        "unit": null,
+        "basis": "qualitative_test",
+        "clause": "2.9.18(2)(vi)"
+      }
+    ],
+    "requirements": [
+      "No added colouring matter, including lead chromate.",
+      "No morphologically extraneous matter, including foreign starch."
+    ],
+    "note": "The separate 3.5% curcuminoid minimum in regulation 2.9.32 concerns spice oleoresins, not turmeric powder. The official compendium is not itself a Gazette notification; the original Gazette history and effective date of regulation 2.9.18(2) were not verified."
+  },
+  {
+    "id": "fssai-2-9-18-whole-turmeric-2025",
+    "issuer": "FSSAI",
+    "document_title": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011",
+    "section": "2.9.18(1), Turmeric (Haldi) whole",
+    "document_version": "Version 4",
+    "compendium_date": "2025-08-01",
+    "effective_date": null,
+    "source_revision_id": "T-S002",
+    "parameters": [
+      {
+        "parameter": "extraneous_matter",
+        "operator": "<=",
+        "limit_numeric": 1.0,
+        "unit": "% by weight",
+        "basis": "as_stated"
+      },
+      {
+        "parameter": "defective_rhizomes",
+        "operator": "<=",
+        "limit_numeric": 5.0,
+        "unit": "% by weight",
+        "basis": "as_stated"
+      },
+      {
+        "parameter": "moisture",
+        "operator": "<=",
+        "limit_numeric": 12.0,
+        "unit": "% by weight",
+        "basis": "as_stated"
+      },
+      {
+        "parameter": "insect_damaged_matter",
+        "operator": "<=",
+        "limit_numeric": 1.0,
+        "unit": "% by weight",
+        "basis": "as_stated"
+      },
+      {
+        "parameter": "lead_chromate_test",
+        "operator": "equals",
+        "limit_text": "Negative",
+        "unit": null,
+        "basis": "qualitative_test"
+      }
+    ],
+    "requirements": [
+      "No lead chromate, added starch or other extraneous colouring matter."
+    ]
+  },
+  {
+    "id": "fssai-appendix-b-table-3-ground-spices-2024",
+    "issuer": "FSSAI",
+    "document_title": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 - Appendix B",
+    "section": "Table 3A and Table 3B, row 3: Ground or Powdered Spices and Herbs",
+    "document_version": "Version 2",
+    "compendium_date": "2024-11-04",
+    "publication_date": "2020-10-13",
+    "effective_date": "2020-10-13",
+    "compliance_date": "2021-07-01",
+    "source_revision_id": "T-S003",
+    "corroborating_source_revision_id": "T-S004",
+    "parameters": [
+      {
+        "parameter": "aerobic_colony_count",
+        "unit": "CFU/g",
+        "basis": "process_hygiene_sampling_plan",
+        "sampling_plan": {"n": 5, "c": 2, "m": 1000000, "M": 10000000},
+        "analytical_method": "IS 5402 / ISO 4833"
+      },
+      {
+        "parameter": "yeast_and_mould_count",
+        "unit": "CFU/g",
+        "basis": "process_hygiene_sampling_plan",
+        "sampling_plan": {"n": 5, "c": 2, "m": 10000, "M": 100000},
+        "analytical_method": "IS 5403 / ISO 21527 Parts 1 and 2"
+      },
+      {
+        "parameter": "enterobacteriaceae",
+        "unit": "CFU/g",
+        "basis": "process_hygiene_sampling_plan",
+        "sampling_plan": {"n": 5, "c": 2, "m": 100, "M": 1000},
+        "analytical_method": "IS/ISO 7402 / ISO 21528 Part 2"
+      },
+      {
+        "parameter": "staphylococcus_aureus",
+        "unit": "CFU/g",
+        "basis": "process_hygiene_sampling_plan",
+        "sampling_plan": {"n": 5, "c": 2, "m": 100, "M": 1000},
+        "analytical_method": "IS 5887 Parts 2 and 8 (Section 1) / ISO 6888-1 or IS 5887 Part 8 (Section 2) / ISO 6888-2"
+      },
+      {
+        "parameter": "salmonella",
+        "unit": "presence/absence per 25 g",
+        "basis": "food_safety_sampling_plan",
+        "sampling_plan": {"n": 5, "c": 0, "m": "absent", "M": null},
+        "analytical_method": "IS 5887 Part 3 / ISO 6579"
+      },
+      {
+        "parameter": "sulphite_reducing_clostridia",
+        "unit": "CFU/g",
+        "basis": "food_safety_sampling_plan",
+        "sampling_plan": {"n": 5, "c": 2, "m": 100, "M": 1000},
+        "analytical_method": "ISO 15213"
+      },
+      {
+        "parameter": "bacillus_cereus",
+        "unit": "CFU/g",
+        "basis": "food_safety_sampling_plan",
+        "sampling_plan": {"n": 5, "c": 2, "m": 1000, "M": 10000},
+        "analytical_method": "IS 5887 Part 6 / ISO 7932"
+      }
+    ],
+    "note": "The 2020 Gazette amendment substituted the spice-and-herb Table 3. It came into force on publication and required compliance by 1 July 2021. Table 3A is a process-hygiene criterion, not a market-release criterion; Table 3B is a food-safety criterion."
+  }
+]

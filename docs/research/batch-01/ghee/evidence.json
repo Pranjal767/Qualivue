@@ -1,0 +1,58 @@
+[
+  {
+    "id":"G-E001",
+    "evidence_type":"government_standard",
+    "subject":{"product":"Ghee","category":"dairy"},
+    "verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "publication_status":"published",
+    "source_revision_id":"G-S001",
+    "finding":"FSSAI 2.1.8 specifies ghee composition and adulteration-related parameters.",
+    "original_source_excerpt":"Ghee ... almost total removal of water and milk solids-not-fat.",
+    "interpretation":"The values apply to ghee meeting the FSSAI definition. The source is an official compendium; the 2021 Gazette amendment is separately recorded."
+  },
+  {
+    "id":"G-E002",
+    "evidence_type":"independent_laboratory_report",
+    "subject":{"product":"Ghee","category":"dairy"},
+    "verification_status":"NOT_FOUND",
+    "source_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No original brand/batch-specific ghee laboratory report was verified.",
+    "interpretation":"No measured result is claimed."
+  },
+  {
+    "id":"G-E003",
+    "evidence_type":"official_enforcement",
+    "subject":{"product":"Ghee","category":"dairy"},
+    "verification_status":"NOT_FOUND",
+    "source_verification_status":"NOT_FOUND",
+    "publication_status":"not_published",
+    "finding":"No current brand/batch-specific official enforcement or recall record was verified.",
+    "interpretation":"No enforcement finding is assigned."
+  },
+  {
+    "id":"G-E004",
+    "evidence_type":"government_standard",
+    "subject":{"product":"Ghee","category":"dairy","variant":"ghee"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status":"published",
+    "source_revision_id":"G-S002",
+    "finding":"The current FSSAI Version 3 dairy compendium lists ghee composition limits, GLC fatty-acid ranges, and the cited RP-HPLC method reference for vegetable-oil adulteration.",
+    "original_source_excerpt":"Ghee: moisture maximum 0.5% m/m; milk fat minimum 99.5% m/m; fatty acid composition shall meet Table 1.",
+    "interpretation":"Current values are transcribed from the official compendium, but the complete Gazette history for all parameters and the original RP-HPLC Office Order were not verified."
+  },
+  {
+    "id":"G-E005",
+    "evidence_type":"government_standard",
+    "subject":{"product":"Ghee","category":"dairy","variant":"ghee"},
+    "source_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status":"VERIFIED_PRIMARY_SOURCE",
+    "publication_status":"published",
+    "source_revision_id":"G-S003",
+    "finding":"The 2021 Sixth Amendment replaced the 2.1.8 composition table and deferred mandatory fatty-acid composition compliance until two years after Gazette publication.",
+    "original_source_excerpt":"The regulations come into force on publication; operators shall comply by 01 July 2022, except mandatory fatty acid composition for ghee, which comes into force after two years from publication.",
+    "interpretation":"The Gazette was published on 27 December 2021; the fatty-acid composition requirement became mandatory on 27 December 2023."
+  }
+]

@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "AUTO-dea3c1e1a9a812d4",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "jingyan.baidu.com",
+    "title": "baidu.com https://jingyan.baidu.com › article",
+    "url": "https://jingyan.baidu.com/article/d3b74d64954ab55f77e609f3.html",
+    "snippet": "baidu.com https://jingyan.baidu.com › article 【怀旧服任务】冬泉信使在哪刷？冬泉酋长后续-百度经验 7 Oct, 2019 · 【找信使】前往费伍德森林\"魔爪村\"的一处角落找到\"冬泉信使\"（坐标60,5），击杀冬泉信使，拾取他掉落的\"冬泉箱子\" …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.687267+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "jingyan.baidu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-733e1529aeac4378",
+            "AUTO-d348b0471922172e",
+            "AUTO-dea3c1e1a9a812d4"
+          ],
+          "product_ids": [
+            "TF-P012",
+            "TF-P017"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-d348b0471922172e",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "jingyan.baidu.com",
+    "title": "baidu.com https://jingyan.baidu.com › article",
+    "url": "https://jingyan.baidu.com/article/597a0643b4115d702b5243cd.html",
+    "snippet": "baidu.com https://jingyan.baidu.com › article 魔兽世界怀旧服黑下副本隐藏BOSS乌洛克大王攻略-百度经验 15 Feb, 2020 · 魔兽世界怀旧服黑下副本隐藏BOSS乌洛克大王攻略,乌洛克是黑石塔下层的一个隐藏BOSS，是食人魔首领，需要召唤 …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.687267+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "jingyan.baidu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-733e1529aeac4378",
+            "AUTO-d348b0471922172e",
+            "AUTO-dea3c1e1a9a812d4"
+          ],
+          "product_ids": [
+            "TF-P012",
+            "TF-P017"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-bbddb445e5f410c9",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.windows-10-forum.com",
+    "title": "windows-10-forum.com https://www.windows-10-forum.com › threads",
+    "url": "https://www.windows-10-forum.com/threads/snipping-tool-tastenkombination-aendern.144355",
+    "snippet": "windows-10-forum.com https://www.windows-10-forum.com › threads Snipping Tool Tastenkombination ändern - Windows 10 Forum 8 Mar, 2021 · Snipping Tool Tastenkombination ändern Helfe beim Thema Snipping Tool Tastenkombination ändern in Windows 10 …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.687267+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.windows-10-forum.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0b10ea62d0123136",
+            "AUTO-bbddb445e5f410c9"
+          ],
+          "product_ids": [
+            "TF-P017"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-0b10ea62d0123136",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.windows-10-forum.com",
+    "title": "windows-10-forum.com https://www.windows-10-forum.com › threads",
+    "url": "https://www.windows-10-forum.com/threads/windows-10-e-mails-direkt-aus-microsoft-word-oder-scannerprogramm.131618",
+    "snippet": "windows-10-forum.com https://www.windows-10-forum.com › threads Windows 10: E-Mails direkt aus Microsoft Word oder Scannerprogramm 18 Aug, 2020 · Snipping-Tool unter Windows 10 per Shortcuts starten Das Snipping – Tool ist einfach zu bedienen und Sie kommen …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.687267+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.windows-10-forum.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0b10ea62d0123136",
+            "AUTO-bbddb445e5f410c9"
+          ],
+          "product_ids": [
+            "TF-P017"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-f9c72c7fbeb88ab4",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "stackoverflow.com",
+    "title": "stackoverflow.com https://stackoverflow.com › questions",
+    "url": "https://stackoverflow.com/questions/9898093/where-did-i-branch-from",
+    "snippet": "stackoverflow.com https://stackoverflow.com › questions git - Where did I branch from? - Stack Overflow 14 Aug, 2019 · Also this is manifestly what you probably want if your question is, \"Where did I branch from?\". For me, at least, I have …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "stackoverflow.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2aee3cb7e456bd9a",
+            "AUTO-2f8c4b3573b88f5e",
+            "AUTO-605d2e996f4115c9",
+            "AUTO-6c077c3ce946facc",
+            "AUTO-7283ca6f0ee3a5f7",
+            "AUTO-7759aa4c6182b124",
+            "AUTO-99efa37398be4051",
+            "AUTO-b9c6a07e93dc26c5",
+            "AUTO-f9c72c7fbeb88ab4"
+          ],
+          "product_ids": [
+            "TF-P017",
+            "TF-P024",
+            "TF-P034"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-605d2e996f4115c9",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "stackoverflow.com",
+    "title": "stackoverflow.com https://stackoverflow.com › questions",
+    "url": "https://stackoverflow.com/questions/12453358/see-repositories-where-i-am-collaborator",
+    "snippet": "stackoverflow.com https://stackoverflow.com › questions See Repositories where I am Collaborator - Stack Overflow 17 Sept, 2012 · I am a collaborator on a private repo, but it doesn't show up under my repositories. I also cannot see it on the other …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "stackoverflow.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2aee3cb7e456bd9a",
+            "AUTO-2f8c4b3573b88f5e",
+            "AUTO-605d2e996f4115c9",
+            "AUTO-6c077c3ce946facc",
+            "AUTO-7283ca6f0ee3a5f7",
+            "AUTO-7759aa4c6182b124",
+            "AUTO-99efa37398be4051",
+            "AUTO-b9c6a07e93dc26c5",
+            "AUTO-f9c72c7fbeb88ab4"
+          ],
+          "product_ids": [
+            "TF-P017",
+            "TF-P024",
+            "TF-P034"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-59e5da45bd25596c",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/19962457",
+    "snippet": "zhihu.com https://www.zhihu.com › question 请问一句西方谚语的出处？ “Tell me and I forget; Show me and I … 10 Dec, 2011 · 请问一句西方谚语的出处？ “Tell me and I forget; Show me and I remember. Involve me and I understand”",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-49025e62edb30de4",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/338045403",
+    "snippet": "zhihu.com https://www.zhihu.com › question win10玩i社老游戏卡怎么解决？ - 知乎 I社的老游戏非常多，问题的话也是千奇百怪。从早期的2D界面，再到后面的3D作品，都会产生各种各样的问题，WIN10之后的机子很 …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-b92f9b2a03817552",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "pt.stackoverflow.com",
+    "title": "stackoverflow.com https://pt.stackoverflow.com › questions › qual-é-a-diferença-entre-i-e-i",
+    "url": "https://pt.stackoverflow.com/questions/243108/qual-%c3%a9-a-diferen%c3%a7a-entre-i-e-i",
+    "snippet": "stackoverflow.com https://pt.stackoverflow.com › questions › qual-é-a-diferença-entre-i-e-i Qual é a diferença entre i++ e ++i? - Stack Overflow em Português 4 Oct, 2017 · Para o exemplo apresentado no laço de repetição for tanto o pré incremento: for (int i = 0; i < 10; ++i) { Como o pós …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "pt.stackoverflow.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-eb658b2fca1ba49e",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.creditpilot.net",
+    "title": "creditpilot.net https://www. creditpilot .net",
+    "url": "https://www.creditpilot.net/",
+    "snippet": "creditpilot.net https://www. creditpilot .net Credit Pilot Credit Pilot combines an RBI-registered lending partner with a fast, paper-light application to bring you transparent, fairly-priced … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.creditpilot.net",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-a0493957706bcd3d",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.creditpilot.com",
+    "title": "creditpilot.com https://www. creditpilot .com",
+    "url": "https://www.creditpilot.com/",
+    "snippet": "creditpilot.com https://www. creditpilot .com CreditPilot PLC CreditPilot powers a global infrastructure behind telecom vouchers – enabling MVNOs, telecom operators, and payment processors … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.creditpilot.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-6cb9b77116adc633",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.creditpilotin.com",
+    "title": "creditpilotin.com https://www. creditpilot in.com",
+    "url": "https://www.creditpilotin.com/",
+    "snippet": "creditpilotin.com https://www. creditpilot in.com CreditPilot Know Your Credit Score, Master Your Financial Future. CreditPilot is India’s trusted credit score app that helps you check your credit … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.creditpilotin.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-86aca7ab6632c3a1",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.wingpath.in",
+    "title": "wingpath.in https://www.wingpath.in › blogs › what-is-a-cadet- pilot -india",
+    "url": "https://www.wingpath.in/blogs/what-is-a-cadet-pilot-india",
+    "snippet": "wingpath.in https://www.wingpath.in › blogs › what-is-a-cadet- pilot -india What Is a Cadet Pilot ? India’s Airline-Linked Training Path Explained A cadet pilot is an ab-initio trainee selected into an airline-linked training pathway that typically integrates DGCA CPL training and an … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.wingpath.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-e43bae141d8d29ec",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.usgbc.org",
+    "title": "usgbc.org https://support.usgbc.org › hc › en-us › articles",
+    "url": "https://support.usgbc.org/hc/en-us/articles/4404108072211-Pilot-credits-and-pilot-alternative-compliance-paths-ACPs",
+    "snippet": "usgbc.org https://support.usgbc.org › hc › en-us › articles Pilot credits and pilot alternative compliance paths (ACPs) Pilot credits are proposed credits that are used to test and evaluate a strategy before they can be considered for incorporation into … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.usgbc.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-15b932b6bc0fa35b",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "hi.xhamster.desi",
+    "title": "xhamster.desi https://hi.xhamster.desi › search › xxxxx +हिंदी",
+    "url": "https://hi.xhamster.desi/search/xxxxx+%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80?quality=2160p",
+    "snippet": "xhamster.desi https://hi.xhamster.desi › search › xxxxx +हिंदी XHamster पर के xxxxx हिंदी UHD 4K 2160p वीडियो बिलकुल … Xxxxx हिंदी पोर्न वीडियो देखे। xHamster पर 2026 मे UHD 4K 2160p XXX फिल्म के साथ संभोग दृश्यो का भरपूर … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "hi.xhamster.desi",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-a7bdddf7ab536cbe",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.broxxx.com",
+    "title": "broxxx.com https://www.bro xxx .com",
+    "url": "https://www.broxxx.com/",
+    "snippet": "broxxx.com https://www.bro xxx .com Brazzers XXX HD Sex - Hot Nude Pornstars & Milfs - Broxxx.com Browse a massive collection of HD xxx films on Broxxx.com. Enjoy fast-streaming Brazzers sex videos with vivid, detailed scenes … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.broxxx.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-af712d5efcc4e356",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "xhamster3.com",
+    "title": "xhamster3.com https://xhamster3.com › search › xxxxxx \\",
+    "url": "https://xhamster3.com/search/xxxxxx%5C",
+    "snippet": "xhamster3.com https://xhamster3.com › search › xxxxxx \\ Xxxxxx\\ Porn Videos | xHamster Watch xxxxxx\\ porn videos. Explore tons of XXX movies with sex scenes in 2026 on xHamster!",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "xhamster3.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-37e8be36de90a480",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en-us.xnxx.place",
+    "title": "xnxx.place https://en-us.xnxx.place › todays-selection",
+    "url": "https://en-us.xnxx.place/todays-selection",
+    "snippet": "xnxx.place https://en-us.xnxx.place › todays-selection Today's selection - XNXX.COM Stepmom Without Panties Shares Bed With Stepson. She Can’t Be Alone Without Cock In Her Wet Pussy. Sharing a room with my … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "en-us.xnxx.place",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-92b67b42c9873131",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.rottentomatoes.com",
+    "title": "rottentomatoes.com https:// www.rottentomatoes.com › xxx › videos",
+    "url": "https://www.rottentomatoes.com/m/xxx/videos/1828701251997",
+    "snippet": "rottentomatoes.com https:// www.rottentomatoes.com › xxx › videos XXX - Trailers & Videos | Rotten Tomatoes Watch XXX with a subscription on Netflix, rent on Fandango, or buy on Fandango. View HD Trailers and Videos for XXX on Rotten … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Black pepper\" OR \"kali mirch\" OR \"black peppercorn\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.rottentomatoes.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-1c6e564faf8a614f",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Rapid Detection of Black Pepper Adulteration with Endogenous and Exogenous Materials: Assessment of Benchtop and Handheld Infrared Spectrometers.",
+    "url": "https://doi.org/10.3390/foods15040754",
+    "snippet": "Black pepper is the most widely used spice crop globally and has significant economic value, making it a target for economically motivated adulteration. A wide range of organic and inorganic bulking materials has been used as adulterants in black pepper. Development of rapid non-targeted screening methods for use at different stages of the black pepper supply chain is extremely important for the identification and prevention of evolving fraudulent practices. This study has assessed the potential of benchtop Fourier Transform infrared with attenuated total reflectance (FTIR-ATR), benchtop Fourier Transform near-infrared (FT-NIR), and two handheld NIR spectrometers, coupled with chemometrics, for the discrimination of black pepper (<i>Piper nigrum</i>), pepper from other species and genera (non-<i>Piper nigrum</i>) and a broad range (<i>n</i> = 27) of endogenous and exogenous adulterants. Spiked samples were prepared to imitate pepper adulteration with seven different adulterants at five levels of adulteration (5%, 25%, 50%, 75%, 95% <i>w</i>/<i>w</i>). Orthogonal partial least squares discriminant analysis (OPLS-DA) achieved 100% total prediction accuracy for both FTIR-ATR and FT-NIR in differentiating authentic <i>Piper nigrum</i> and adulterant samples. The handheld microNIR 1700ES resulted in a 91.30% correct classification rate, while the SCiO model achieved 86.96% prediction accuracy. Detection of black pepper adulteration with multiple adulterants was performed using data-driven soft independent modelling of class analogy (DD-SIMCA). The highest performance of the DD-SIMCA model was achieved by FTIR-ATR (100% sensitivity and 100% specificity) followed by FT-NIR (98% sensitivity and 99% specificity). The handheld microNIR 1700ES resulted in 95% sensitivity and 90% s",
+    "publication_date": "2026-02-19",
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Black pepper\" \"kali mirch\" \"black peppercorn\"",
+    "matched_queries": [
+      "\"Black pepper\" \"kali mirch\" \"black peppercorn\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Black pepper."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-0fb11c7f4335c2f2",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Inactivation of Salmonella Enteritidis on black peppercorn by combined blue light and gaseous ClO₂: Efficacy, quality retention, and transcriptomic insights.",
+    "url": "https://doi.org/10.1016/j.foodres.2026.121158",
+    "snippet": "Black peppercorn is a low-moisture spice which is consistently contaminated with Salmonella spp. during postharvest handling and storage. Traditional thermal decontamination methods often affect its quality. Thus, this study established a non-thermal decontamination strategy by combining blue light and gaseous chlorine dioxide (ClO₂) and evaluated its bacterial inactivation efficacy, quality retention, and inactivation mechanisms against Salmonella enterica serovar Enteritidis PT30 inoculated on black peppercorns. By comparing individual, sequential, and simultaneous treatments, the simultaneous treatment of 405 nm blue light and 15 mg/L gaseous ClO₂ showed the best inactivation efficacy, reducing S. enteritidis PT30 by 3.0 log CFU/g after 60 min, approximately 50% more than with blue light alone. Moreover, this simultaneous treatment triggered the decomposition of ClO₂, resulting in a 60% lower chemical residue (1.70 mg/kg) compared to the single ClO₂ treatment (4.22 mg/kg), while causing only limited changes in the color, antioxidant activity, and piperine content of black peppercorn. The transcriptomic analysis showed that the combined treatment downregulated genes associated with membrane transport, amino acid metabolism, and energy/redox metabolism. Overall, these results suggest that simultaneous blue light and ClO₂ treatment can disrupt membrane transport and central metabolism, offering an effective non-thermal decontamination strategy for the spice industry.",
+    "publication_date": "2026-11-02",
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Black pepper\" \"kali mirch\" \"black peppercorn\"",
+    "matched_queries": [
+      "\"Black pepper\" \"kali mirch\" \"black peppercorn\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Black pepper."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-2e3bc9f22771600b",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "PiperNet: a hybrid deep learning approach for monitoring papaya seed adulteration in black pepper using hyperspectral imaging.",
+    "url": "https://doi.org/10.1080/19440049.2025.2598389",
+    "snippet": "Adulteration of spices is a growing concern, compromising food quality, consumer safety, and industry trust. Black pepper (<i>Piper nigrum</i>), a high-value spice, is frequently adulterated with dried papaya seeds, which closely resemble pepper but lack nutritional value and may cause digestive issues. Conventional inspection methods often fail to detect such visually similar adulterants, highlighting the need for advanced alternatives. This study proposes a hyperspectral imaging (HSI)-based deep learning framework for detecting papaya seed adulteration in black pepper. Hyperspectral images were acquired using a Resonon Pika L camera (400-1000 nm), resulting in a dataset of 600 samples across three categories: pure pepper, pure papaya seeds, and adulterated mixtures. Pre-processing involved normalisation and conversion into 100 × 100 × 300 spectral-spatial patches, followed by one-hot encoding for classification. A 2D Convolutional Neural Network (CNN) integrated with Squeeze-and-Excitation (SE) module and Bidirectional Gated Recurrent Unit (Bi-GRU) layers was designed to jointly capture spatial textures, emphasise informative spectral channels, and model sequential wavelength dependencies. The proposed model achieved 97.5% classification accuracy, outperforming conventional imaging approaches. These findings demonstrate the potential of HSI combined with deep learning for non-destructive, automated spice authentication, supporting food quality assurance, regulatory compliance, and consumer protection.",
+    "publication_date": "2025-12-15",
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Black pepper\" \"kali mirch\" \"black peppercorn\"",
+    "matched_queries": [
+      "\"Black pepper\" \"kali mirch\" \"black peppercorn\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Black pepper."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-ce8dc1c09aa53fbd",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "europepmc.org",
+    "title": "Enhancement without a rationale? Black pepper extract (piperine) in dietary supplements and the future of formulation: a perspective from Japan",
+    "url": "https://europepmc.org/article/PMC/PMC13719291",
+    "snippet": null,
+    "publication_date": "2026-10-31",
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Black pepper\" \"kali mirch\" \"black peppercorn\"",
+    "matched_queries": [
+      "\"Black pepper\" \"kali mirch\" \"black peppercorn\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Black pepper."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "europepmc.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-25d72a6884bc25da",
+    "product_id": "TF-P017",
+    "product_name": "Black pepper",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "From soil to market: Microbiome dynamics and food safety implications along Brazilian black pepper production chain.",
+    "url": "https://doi.org/10.1016/j.foodres.2026.120948",
+    "snippet": "Understanding how the microbiome is influenced throughout food production chains is crucial for advancing microbial ecology and food safety. However, integrative studies tracking microbiome dynamics from field to consumer remain scarce. In this study, we investigated the structure of the bacterial microbiome along the production chain of black pepper (Piper nigrum L.) produced in Brazil, using 16S rRNA gene metabarcoding combined with culture-dependent and conventional molecular methods (BAX® system and Sanger sequencing). We analyzed 180 samples collected along the production chain in the states of Pará and Espírito Santo, as well as from retail outlets in São Paulo. Enterobacterales counts ranged from <10 to 7.7 × 10<sup>8</sup> CFU/g, with the highest levels observed during storage (intermediary collectors) and persistent detection throughout the entire production chain. Microbiome analysis revealed a clear ecological succession: soil exhibited the highest alpha diversity (Chao1 > 4300; Shannon >10), followed by a progressive reduction in diversity during drying and storage stages, and a partial recovery in retail samples. The stages displayed distinct microbial profiles, with a predominance of oligotrophic taxa in soil, fermentative genera in field samples, and desiccation-tolerant taxa, particularly Bacillus and Enterobacteriaceae, becoming more prevalent in dried and retail samples. Salmonella spp. was detected in only 3.9% of samples, appearing in fresh, dried, and retail pepper, indicating both pre- and post-harvest contamination pathways. Molecular characterization identified Salmonella enterica subsp. salamae and subsp. diarizonae, representing the first report of these subspecies in black pepper. These results provide new insights into microbiome succession a",
+    "publication_date": "2026-10-03",
+    "retrieved_at": "2026-12-18T20:43:06.688442+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Black pepper\" \"kali mirch\" \"black peppercorn\"",
+    "matched_queries": [
+      "\"Black pepper\" \"kali mirch\" \"black peppercorn\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Black pepper."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

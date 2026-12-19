@@ -7,3 +7,10 @@
 - Locate post-2018 brand/batch-specific laboratory reports.
 - Search official recall/enforcement records.
 - Do not infer current brand safety from the historical comparative tests.
+
+## Automated source discovery — 2026-12-18 20:42 UTC
+
+- Search candidates discovered: 27; newly appended: 27.
+- Search provider: Bing public search page; scientific provider: Europe PMC.
+- PDFs extracted: 0.
+- Every candidate is unverified and unpublished; no evidence or standards were promoted.

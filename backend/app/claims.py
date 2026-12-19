@@ -5,6 +5,7 @@ from uuid import UUID
 
 from pydantic import BaseModel, Field, model_validator
 
+from .ingredient_checks import IngredientReview, ingredient_entries, normalize, scan_ingredients
 from .schemas import LabelInput, Reference
 
 FSSAI = Reference(
@@ -61,13 +62,17 @@ NON_INGREDIENT_PHRASE = re.compile(
     r"\b(?:sugars?[- ]free|free (?:from|of) sugars?|(?:naturally occurring|total|added) sugars?|sugar alcohols?)\b"
 )
 BASIS = {"per_100_g": "per 100 g", "per_100_ml": "per 100 mL", "per_serving": "per serving"}
+ProductForm = Literal["solid", "liquid"]
+FortificationMarking = Literal["both_present", "missing_required_marking"]
 
 
 class ClaimRequest(BaseModel):
-    claim: str = Field(min_length=1, max_length=160, pattern=r"\S")
+    claim: str | None = Field(default=None, min_length=1, max_length=160, pattern=r"\S")
     product_id: UUID | None = None
     label: LabelInput | None = None
     label_source: Literal["manual_label", "confirmed_ocr"] | None = None
+    product_form: ProductForm | None = None
+    fortification_marking: FortificationMarking | None = None
 
     @model_validator(mode="after")
     def validate_evidence_source(self) -> Self:
@@ -91,11 +96,88 @@ class ClaimResult(BaseModel):
     explanation: str
     reference: Reference | None = None
     additional_references: list[Reference] = Field(default_factory=list)
+    ingredient_review: IngredientReview
 
 
-def check_claim(claim: str, label: LabelInput) -> ClaimResult:
-    claim = " ".join(claim.split())
-    normalized = " ".join(re.findall(r"[^\W_]+", claim.casefold()))
+NUTRIENT_CLAIMS = {
+    "sugar free": ("total_sugars", "Total sugars", Decimal("0.5"), Decimal("0.5"), 9, "10"),
+    "low fat": ("total_fat", "Total fat", Decimal("3"), Decimal("1.5"), 8, "2"),
+}
+NATURAL_REFERENCE = FSSAI.model_copy(update={
+    "id": "fssai-natural", "url": FSSAI.url.replace("#page=4", "#page=14"),
+    "locator": "Schedule V, item 1 (Natural)",
+})
+ORGANIC_REFERENCE = Reference(
+    id="fssai-organic", title="FSSAI Organic Foods Regulations",
+    url="https://jaivikbharat.fssai.gov.in/fssr-regulations.php", locator="Organic Foods Regulations, 2017",
+)
+FORTIFIED_REFERENCE = Reference(
+    id="fssai-fortified-label", title="FSSAI Labelling and Display guidance",
+    url="https://fssai.gov.in/upload/uploadfiles/files/FAQ_Labelling_Display_01_11_2023.pdf#page=6",
+    locator="Schedule I, fortified food labelling, as explained in the FSSAI FAQ",
+)
+
+
+def check_claim(
+    claim: str | None, label: LabelInput, product_form: ProductForm | None = None,
+    fortification_marking: FortificationMarking | None = None,
+) -> ClaimResult:
+    entries = ingredient_entries(label.ingredients_text or "")
+    review = scan_ingredients(label, entries)
+    wording = " ".join(claim.split()) if claim else "Ingredient declaration"
+    if claim is None:
+        return ClaimResult(
+            claim=wording, ingredient_review=review,
+            status="potential_discrepancy" if review.issues else "insufficient_evidence",
+            explanation="Review the ingredient findings below." if review.issues else
+            "The ingredient screen does not establish compliance.",
+        )
+    result = evaluate_claim(wording, label, entries, review, product_form, fortification_marking)
+    return ClaimResult.model_validate({**result, "ingredient_review": review})
+
+
+def evaluate_claim(
+    claim: str, label: LabelInput, entries: list[str], review: IngredientReview,
+    product_form: ProductForm | None, fortification_marking: FortificationMarking | None,
+) -> dict:
+    normalized = normalize(claim)
+    if normalized in NUTRIENT_CLAIMS:
+        return check_content_claim(claim, normalized, label, product_form)
+    if normalized in {"natural", "all natural", "100 natural", "made from natural ingredients"}:
+        composite = len(entries) > 1 and not any(issue.kind in {"duplicate", "synonym"} for issue in review.issues)
+        direct = normalized != "made from natural ingredients"
+        return dict(
+            claim=claim, reference=NATURAL_REFERENCE,
+            status="potential_discrepancy" if direct and composite else "insufficient_evidence",
+            evidence=[ClaimEvidence(field="Ingredients", value=label.ingredients_text)] if label.ingredients_text else [],
+            explanation=(
+                "The declaration lists multiple ingredients. Schedule V restricts describing a composite food itself as natural. Review the exact wording and its placement."
+                if direct and composite else
+                "Verify ingredient and additive origins, what was added, and the processing method against Schedule V. Review whether the wording describes the whole food, its ingredients, or a brand name."
+            ),
+        )
+    if normalized in {"organic", "certified organic", "100 organic"}:
+        return dict(
+            claim=claim, status="insufficient_evidence", reference=ORGANIC_REFERENCE,
+            explanation="Check the product and operator against the applicable organic certification and labelling requirements, including any exemption. Confirm the certification through the relevant scheme, such as NPOP or PGS-India.",
+        )
+    if normalized == "fortified" or normalized.startswith("fortified with "):
+        markings = {
+            "both_present": "Named fortificant and +F logo reported on the package",
+            "missing_required_marking": "Named fortificant, +F logo, or both reported absent after reviewing the full pack",
+        }
+        missing = fortification_marking == "missing_required_marking"
+        return dict(
+            claim=claim, status="potential_discrepancy" if missing else "insufficient_evidence",
+            reference=FORTIFIED_REFERENCE,
+            evidence=[ClaimEvidence(field="Package markings", value=markings[fortification_marking])]
+            if fortification_marking else [],
+            explanation=(
+                "If the product is fortified under the FSSAI regulations, review the missing label marking against Schedule I."
+                if missing else
+                "Check for the named fortificant and +F logo where the fortification regulations apply. Product-specific evidence is needed to assess the applicable standard and fortificant levels."
+            ),
+        )
     if normalized in PRESERVATIVE_CLAIMS:
         return check_additive(claim, label, PRESERVATIVE, "preservative")
     if normalized in COLOUR_CLAIMS:
@@ -103,7 +185,7 @@ def check_claim(claim: str, label: LabelInput) -> ClaimResult:
     if normalized in PROTEIN_CLAIMS:
         return check_protein(claim, label)
     if normalized not in SUGAR_CLAIMS:
-        return ClaimResult(
+        return dict(
             claim=claim, status="insufficient_evidence",
             explanation="There is no label rule for the wording entered. Pick a claim from the suggestions.",
         )
@@ -127,7 +209,7 @@ def check_claim(claim: str, label: LabelInput) -> ClaimResult:
     elif match:
         status = "potential_discrepancy"
         explanation = f"The ingredient declaration mentions {match.group()}. Check how it is listed on the pack."
-    elif not ingredients or not added:
+    elif not entries or not added:
         status = "insufficient_evidence"
         explanation = "The check needs both an ingredient list and an explicit added-sugars value. Total sugars alone cannot establish whether sugar was added."
     elif SUGAR_CONTEXT.search(declaration):
@@ -137,10 +219,34 @@ def check_claim(claim: str, label: LabelInput) -> ClaimResult:
         status = "supported"
         explanation = "The label declares 0 g added sugars, and the ingredient list shows no clear added sugar in this check. This is a label-consistency finding."
 
-    return ClaimResult(claim=claim, status=status, evidence=evidence, explanation=explanation, reference=FSSAI)
+    return dict(claim=claim, status=status, evidence=evidence, explanation=explanation, reference=FSSAI)
 
 
-def check_additive(claim: str, label: LabelInput, pattern: re.Pattern[str], additive: str) -> ClaimResult:
+def check_content_claim(claim: str, normalized: str, label: LabelInput, product_form: ProductForm | None) -> dict:
+    key, nutrient, solid, liquid, page, item = NUTRIENT_CLAIMS[normalized]
+    reference = FSSAI.model_copy(update={
+        "id": f"fssai-content-{key}", "url": FSSAI.url.replace("#page=4", f"#page={page}"),
+        "locator": f"Schedule I, item {item} ({claim})",
+    })
+    if product_form is None:
+        product_form = {"beverages": "liquid", "cereals": "solid", "biscuits": "solid",
+                        "snacks": "solid"}.get(label.category)
+    basis = {"solid": "per_100_g", "liquid": "per_100_ml"}.get(product_form)
+    evidence = [ClaimEvidence(field=f"{nutrient} ({BASIS[panel.basis]})", value=f"{panel.values[key]:g} g")
+                for panel in label.nutrition if panel.values.get(key) is not None]
+    value = next((panel.values.get(key) for panel in label.nutrition if panel.basis == basis), None)
+    status = "insufficient_evidence"
+    explanation = "Confirm the food form and supply a directly declared value on the applicable per-100 g or per-100 mL basis."
+    if basis is not None and value is not None:
+        maximum = solid if product_form == "solid" else liquid
+        status = "supported" if Decimal(str(value)) <= maximum else "potential_discrepancy"
+        evidence.append(ClaimEvidence(field="FSSAI criterion", value=f"At most {maximum} g {BASIS[basis]}"))
+        explanation = ("The declared amount meets the nutrient-content criterion on this basis." if status == "supported"
+                       else "The declared amount exceeds the nutrient-content threshold on this basis.")
+    return dict(claim=claim, status=status, evidence=evidence, explanation=explanation, reference=reference)
+
+
+def check_additive(claim: str, label: LabelInput, pattern: re.Pattern[str], additive: str) -> dict:
     ingredients = (label.ingredients_text or "").strip()
     evidence = [ClaimEvidence(field="Ingredients", value=ingredients)] if ingredients else []
     declaration = NEGATED_ADDITIVE.sub(" ", ingredients)
@@ -160,12 +266,12 @@ def check_additive(claim: str, label: LabelInput, pattern: re.Pattern[str], addi
         status = "supported"
         explanation = f"No declared {additive} was identified in the available ingredient list. The finding is limited to the label."
 
-    return ClaimResult(
+    return dict(
         claim=claim, status=status, explanation=explanation, evidence=evidence, reference=ADDITIVES_REFERENCE,
     )
 
 
-def check_protein(claim: str, label: LabelInput) -> ClaimResult:
+def check_protein(claim: str, label: LabelInput) -> dict:
     evidence = []
     comparisons = []
     applicable = {"per_serving", "per_100_kcal"}
@@ -217,7 +323,7 @@ def check_protein(claim: str, label: LabelInput) -> ClaimResult:
         status = "insufficient_evidence"
         explanation = "The available values do not settle the claim across the adult reference values. Check for missing protein, serving, energy or product-form information."
 
-    return ClaimResult(
+    return dict(
         claim=claim, status=status, evidence=evidence, explanation=explanation, reference=PROTEIN_REFERENCE,
         additional_references=[Reference(
             id="icmr-nin-adult-protein", title="ICMR–NIN adult protein RDA", url=RDA_SOURCE, locator="Annexure IA",

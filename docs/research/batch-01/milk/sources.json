@@ -1,0 +1,665 @@
+[
+  {
+    "id": "M-S001",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Chapter 2.1 Dairy Products and Analogues",
+    "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Chapter%202_1_Dairy%20products%20and%20analogues.pdf",
+    "publication_date": "2024-11-04",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Historical FSSAI Version 2 compendium inspected. Its date is the compendium date, not a verified legal effective date."
+  },
+  {
+    "id": "M-S002",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Chapter 2.1 Dairy Products and Analogues, Version 3",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%202_1_Dairy_products_and_analogues.pdf",
+    "publication_date": "2025-05-07",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "Official FSSAI compendium inspected. It is not itself a legal document; Gazette notices were checked only for the selected milk changes listed in the dossier."
+  },
+  {
+    "id": "M-S003",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Appendix B, Version 2",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Appendix%20B(1).pdf",
+    "publication_date": "2024-11-04",
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "Official FSSAI compendium inspected. Table 2A and 2B contain criteria for pasteurized/boiled milk and flavoured milk; the Gazette history and effective date for these rows were not verified."
+  },
+  {
+    "id": "M-S004",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) Fifth Amendment Regulations, 2019",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/amendments/food-products-standards/5de756dbc57f2Gazette_Notification_Goat_Sheep_Milk_04_12_2019.pdf",
+    "publication_date": "2019-12-04",
+    "effective_date": "2019-12-04",
+    "compliance_date": "2020-07-01",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Original Gazette PDF inspected. It revised the combined Goat or Sheep Milk row; the later 2023 amendment separated these classes."
+  },
+  {
+    "id": "M-S005",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) Sixth Amendment Regulations, 2020",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/amendments/food-products-standards/5f50bca66e5bdGazette_Notification_Standards_Milk_Cheese_03_09_2020.pdf",
+    "publication_date": "2020-09-03",
+    "effective_date": "2020-09-03",
+    "compliance_date": "2021-07-01",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Original Gazette PDF inspected. It introduced Low Lactose and Lactose Free milk descriptions and lactose thresholds."
+  },
+  {
+    "id": "M-S006",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) First Amendment Regulations, 2023",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/amendments/food-products-standards/Gazette_Notification.pdf",
+    "publication_date": "2023-01-11",
+    "effective_date": "2023-08-01",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Original Gazette PDF inspected. It sets Double Toned Milk fat at 1.3% minimum and SNF at 9.0% minimum; this amendment states it comes into force on 01 August 2023."
+  },
+  {
+    "id": "M-S007",
+    "source_type": "government_standard",
+    "organization": "Food Safety and Standards Authority of India",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) Second Amendment Regulations, 2023",
+    "url": "https://fssai.gov.in/docs/food-law/regulations/amendments/food-products-standards/63fdb05adf62csample.pdf",
+    "publication_date": "2023-02-21",
+    "effective_date": "2023-09-01",
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "notes": "Original Gazette PDF inspected. It separates Goat Milk and Sheep Milk standards and states it comes into force on 01 September 2023."
+  },
+  {
+    "id": "M-S008",
+    "source_type": "historical_comparative_test",
+    "organization": "CONCERT / Consumer Voice, hosted by Department of Consumer Affairs",
+    "title": "Comparative Test of Milk",
+    "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/consumer_products/Milk_consumer_products.pdf",
+    "publication_date": null,
+    "effective_date": null,
+    "retrieved_at": "2026-12-19",
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "notes": "Accessible original report PDF inspected. It covers packaged toned and standardized milk sampled in four South Indian states. The report does not identify a laboratory, accreditation, test date, sample batch or methods. PDF metadata records creation 2012-01-23 and modification 2012-04-02; these are not treated as report or test dates."
+  },
+  {
+    "id": "AUTO-36d2e448ecd927ef",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.m.wikipedia.org",
+    "title": "wikipedia.org https://en.m. wikipedia.org › wiki › Milk",
+    "url": "https://en.m.wikipedia.org/wiki/Milk",
+    "snippet": "wikipedia.org https://en.m. wikipedia.org › wiki › Milk Milk - Wikipedia There are two distinct categories of milk consumption: all infant mammals drink milk directly from their mothers' bodies, and it is their … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:02.341543+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+      "(\"Milk\" OR \"doodh\") adulteration contaminants quality India",
+      "(\"Milk\" OR \"doodh\") laboratory testing report results India",
+      "(\"Milk\" OR \"doodh\") government FSSAI enforcement recall testing India",
+      "(\"Milk\" OR \"doodh\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:02.334668+00:00",
+      "content_type": "text/html",
+      "content_sha256": "a0084514432453ca8fcb6a2198801ecb7b8078164043b78ca96dce37a2b7ff65",
+      "text_excerpt": "Milk - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special pages Search Search Appearance Donate Create account Log in Personal tools Donate Create account Log in Contents move to sidebar hide (Top) 1 Terminology 2 Types of consumption Toggle Types of consumption subsection 2.1 Nutrition for newborns 2.2 Food for humans 3 History Toggle History subsection 3.1 Industrialization 4 Sources Toggle Sources subsection 4.1 Other animal-based sources 5 Production Toggle Production subsection 5.1 Yields 5.2 Price 6 Composition Toggle Composition subsection 6.1 pH 6.2 Lipids 6.3 Proteins 6.4 Salts, minerals, and vitamins 6.4.1 Calcium phosphate structure 6.5 Sugars and carbohydrates 6.6 Miscellaneous contents 6.7 Appearance 7 Processing Toggle Processing subsection 7.1 Pasteurization 7.1.1 Filtration 7.2 Creaming and homogenization 7.3 UHT 8 Nutrition and health Toggle Nutrition and health subsection 8.1 Cow's milk: variation by breed 8.2 Nutritional value 8.2.1 Hydration 8.3 Disease 8.4 Allergy 8.5 Lactose intolerance 9 Evolution of lactation 10 Bovine growth hormone supplementation Toggle Bovine growth hormone supplementation subsection 10.1 Human health 10.2 Animal welfare 11 Varieties and brands Toggle Varieties and brands subsection 11.1 Fat content 11.2 Reduction or elimination of lactose 11.3 Additives and flavoring 11.4 Distribution 11.4.1 Australia and New Zealand 11.4.2 India 11.4.3 Pakistan 11.4.4 United Kingdom 11.4.5 United States 11.5 Packaging 11.6 Spoilage and fermented milk products 11.7 Powdered milk 12 Use in other food products 13 In language and culture 14 Non-culinary uses 15 Interspecies milk consumption 16 See also 17 References 18 Further reading Toggle the table of contents Milk 223 languages Afrikaans Alemannisch አማርኛ Aragonés Ænglisc العربية ܐܪܡܝܐ الدارجة مصرى অসমীয়া Asturianu Atikamekw Авар अवधी Aymar aru Azərbaycanca تۆرکجه Башҡортса Basa Bali Boarisch Žemaitėška Bikol Central Беларуская (тарашкевіца) Беларуская Betawi Български भोजपुरी Banjar Bamanankan বাংলা Brezhoneg Bosanski Буряад Català 閩東語 / Mìng-dĕ̤ng-ngṳ̄ Нохчийн Cebuano Tsetsêhestâhese کوردی Corsu Čeština Kaszëbsczi Словѣньскъ / ⰔⰎⰑⰂⰡⰐⰠⰔⰍⰟ Чӑвашла Cymraeg Dansk Dagbanli Deutsch Zazaki डोटेली Ελληνικά Esperanto Español Eesti Euskara Estremeñu فارسی Suomi Võro Na Vosa Vakaviti Føroyskt Français Nordfriisk Furlan Frysk Gaeilge 贛語 Kriyòl gwiyannen Gàidhlig Galego Avañe'ẽ 𐌲𐌿𐍄𐌹𐍃𐌺 ગુજરાતી Wayuunaiki Gaelg Hausa עברית हिन्दी Fiji Hindi Hrvatski Kreyòl ayisyen Magyar Հայերեն Interlingua Jaku Iban Bahasa Indonesia Iñupiatun Ilokano ГӀалгӀай Ido Íslenska Medžuslovjansky Italiano 日本語 Patois La .lojban. Jawa ქართული Taqbaylit Kabɩyɛ Tyap Kumoring Қазақша ಕನ್ನಡ 한국어 Къарачай-малкъар کٲشُر Ripoarisch Kurdî Kernowek Кыргызча Latina Ladino Lëtzebuergesch Lingua Franca Nova Limburgs Ligure Lombard Lingála ລາວ Lietuvių Latviešu Madhurâ मैथिली Basa Banyumasan Мокшень Malagasy Māori Minangkabau Македонски മലയാളം Монгол Moore मराठी Bahasa Melayu Mirandés မြန်မာဘာသာ Эрзянь مازِرونی Nāhuatl Nedersaksies Plattdüütsch नेपाली नेपाल भाषा Nederlands Norsk nynorsk Norsk bokmål Nouormand Diné bizaad Occitan Livvinkarjala ଓଡ଼ିଆ Ирон ਪੰਜਾਬੀ Picard Pälzisch Polski Piemontèis پنجابی پښتو Português Runa Simi Ikirundi Română Armãneashti Русский Русиньскый संस्कृतम् Саха тыла ᱥᱟᱱᱛᱟᱲᱤ Sicilianu Scots سنڌي Srpskohrvatski / српскохрватски Taclḥit တႆး සිංහල Simple English Slovenčina Slovenščina ChiShona Soomaaliga Shqip Српски / srpski Sranantongo Sunda Svenska Kiswahili Sakizaya தமிழ் ತುಳು తెలుగు Тоҷикӣ ไทย Türkmençe Tagalog Tolışi Setswana Toki pona Türkçe Татарча / tatarça Тыва дыл Удмурт Українська اردو Oʻzbekcha / ўзбекча Vèneto Vepsän kel’ Tiếng Việt West-Vlams Volapük Walon Winaray 吴语 მარგალური ייִדיש Vahcuengh ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵏⴰⵡⴰⵢⵜ 文言 閩南語 / Bân-lâm-gí 粵語 中文 IsiZulu Edit links Article Talk English Read View source View history Save Tools Tools move to sidebar hide Actions Read View source View history Save General What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser Print/export Download as PDF Printable version In other projects Abstract Wikipedia Wikimedia Commons Wikibooks Wikiquote Wikidata item Appearance move to sidebar hide From Wikipedia, the free encyclopedia Nutrient-rich liquid produced by mammals This article is about the fluid produced by the mammary glands of mammals. For the milk-like beverages derived from plants, see Plant milk . For other uses of the word, see Milk (disambiguation) . \"Dairy milk\" redirects here. For the chocolate bar sold by Cadbury, see Dairy Milk . A glass of cow milk Cows in a rotary milking parlor Milk is usually a white liquid food (but can be shades of yellow, cream, pink, or brown) produced by the mammary glands of lactating mammals. It is the primary source of nutrition for young mammals before they are able to digest solid food. [ 1 ] Milk contains many nutrients, including calcium and protein , as well as lactose and saturated fat ; [ 2 ] the enzyme lactase is needed to break down lactose. Immune factors and immune-modulating components in milk contribute to milk immunity . The first milk, which is called colostrum , contains antibodies and immune-modulating components that strengthen the immune system against many diseases. As an agricultural product, milk is collected from farm animals, mostly cattle , on a dairy . It is used by humans as a drink and as the base ingredient for dairy products . The US CDC recommends that children over the age of 12 months (the minimum age to stop giving breast milk or formula ) should have two servings of milk products a day, [ 3 ] and more than six billion people worldwide consume milk and milk products. [ 4 ] The ability for adult humans to digest milk relies on lactase persistence , so lactose intolerant individuals have trouble digesting lactose. In 2011, dairy farms produced around 730 million tonnes (800 million short tons) of milk [ 5 ] from 260 million dairy cows. [ 6 ] India is the world's largest producer of milk and the leading exporter of skimmed milk powder. [ 7 ] [ 8 ] New Zealand, Germany, and the Netherlands are the largest exporters of milk products. [ 9 ] Between 750 and 900 million people live in dairy-farming households. [ 4 ] Terminology The term milk comes from \"Old English meoluc (West Saxon), milc (Anglian), from Proto-Germanic * meluks ' milk ' (source also of Old Norse mjolk , Old Frisian melok , Old Saxon miluk , Dutch melk , Old High German miluh , German Milch , Gothic miluks )\". [ 10 ] Since 1961, the term milk has been defined under Codex Alimentarius standards as \"the normal mammary secretion of milking animals obtained from one or more milkings without either addition to it or extraction from it, intended for consumption as liquid milk or for further processing.\" [ 11 ] The term dairy refers to animal milk and animal milk production. Types of consumption There are two distinct categories of milk consumption: all infant mammals drink milk directly from their mothers' bodies, and it is their primary source of nutrition; and humans obtain milk from other mammals for consumption by humans of all ages, as one component of a varied diet. Nutrition for newborns Further information: Breastfeeding and Lactation In almost all mammals, milk is fed to infants through breastfeeding , either directly or by expressing the milk to be stored and consumed later. The early milk from mammals is called colostrum . Colostrum contains antibodies that provide protection to the newborn baby as well as nutrients and growth factors. [ 12 ] The makeup of the colostrum and the period of secretion varies from species to species. [ 13 ] For humans, the World Health Organization recommends exclusive breastfeeding for six months and breastfeeding in addition to other fo",
+      "page_count": null,
+      "final_url": "https://en.wikipedia.org/wiki/Milk",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "milk"
+      ],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "en.m.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b677185fb95866dc",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "nutritionsource.hsph.harvard.edu",
+    "title": "harvard.edu https://nutritionsource.hsph.harvard.edu › milk",
+    "url": "https://nutritionsource.hsph.harvard.edu/milk",
+    "snippet": "harvard.edu https://nutritionsource.hsph.harvard.edu › milk Milk - The Nutrition Source Milk is the liquid produced by the mammary glands of mammals, including humans. Breast milk is the preferred food for infants, as it … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:02.930427+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+      "(\"Milk\" OR \"doodh\") adulteration contaminants quality India",
+      "(\"Milk\" OR \"doodh\") laboratory testing report results India",
+      "(\"Milk\" OR \"doodh\") government FSSAI enforcement recall testing India",
+      "(\"Milk\" OR \"doodh\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:02.923544+00:00",
+      "content_type": "text/html",
+      "content_sha256": "f5a5ecac00d326b25aac7adabe53687c81b8c6f94f4d82b6eb63788dcce83567",
+      "text_excerpt": "Milk • The Nutrition Source Skip to content Search Toggle The Nutrition Source Healthy Eating Plate Nutrition News About Make a Gift Menu Search for: Submit The Nutrition Source > Milk The Nutrition Source Menu Home Nutrition News What Should I Eat? Healthy Eating Plate & Pyramid Healthy Eating Plate Translations Kid’s Healthy Eating Plate Whole Grains Protein Vegetables and Fruits Fats and Cholesterol Types of Fat Cholesterol Dietary Fat and Disease Vitamins and Minerals Healthy Drinks Water Other Healthy Beverage Options Drinks to Consume in Moderation Sugary Drinks Sports Drinks Energy Drinks Public Health Concerns: Sugary Drinks Low-Calorie Sweeteners Salt and Sodium Take Action: How to Reduce Your Intake Public Health Concerns Carbohydrates Carbohydrates and Blood Sugar Fiber Added Sugar Sustainability Plate and the Planet Food Waste Healthy Weight Body Fat The Best Diet: Quality Counts Healthy Dietary Styles Diet Reviews Staying Active Active Communities Stress Sleep Healthy Longevity Disease Prevention Obesity Preventing Obesity Heart Disease Prevention Diabetes Prevention Cancer Prevention Oral Health Precision Nutrition Nutrition and Immunity Healthy Food Environment Healthy Child Care Settings Healthy Schools Healthy Spaces for Youth Healthy Workplaces Healthy Health Care Recipes Food Service Resources Food Features About Contact Milk Milk is the liquid produced by the mammary glands of mammals, including humans. Breast milk is the preferred food for infants, as it is well-tolerated while their digestive tracts develop and mature. Dairy milk may be introduced at later ages if tolerated well. Although dairy milk may come from any mammal, cows, goats, buffalo, and sheep are common producers. This section will focus on dairy milk from cows, and briefly discuss non-dairy plant milk alternatives. Whole cow’s milk contains about 87% water. The remaining 13% contains protein, fat, carbohydrates, vitamins, and minerals. Processing techniques remove fat to produce lower fat varieties: “reduced fat” contains 2% milkfat, “lowfat” contains 1% milkfat, and “nonfat” or “skim” has virtually no milkfat. Cows are often pregnant while they are milked, so dairy milk contains hormones like insulin-like growth factor-1 (IGF-1), estrogens, and progestins. Some cows are given additional hormones to increase milk production. Source Of Calcium Protein Vitamin B2 (riboflavin) Vitamin B12 Potassium Phosphorus Vitamin A and Vitamin D (added during processing) Milk and Health The Dietary Guidelines for Americans recommends including three 8-ounce servings of milk daily (or equal portions of other dairy foods like cheese or yogurt), which is justified to increase calcium intake and reduce the risk of osteoporosis and fractures. Marketing efforts such as the iconic “Got Milk?” campaign with celebrities donning milk mustaches spread this message as well. However, research has not shown a consistent benefit on bone health with high intakes of milk, and furthermore has suggested potential harm with certain conditions like prostate cancer. [1] Research on milk often produces contrary findings. Some reasons may be the wide range of different nutritional qualities in milk and how milk intake is measured, as seen in the following factors: The amount of milk that is considered a “high” or “low” intake can vary among populations studied. For example, people from Japan tend to drink about less than half of the milk consumed in Western countries [2] Are different classifications of milk included, or just one type? Whole, reduced-fat, fat-free, or organic? The composition of milk (fat, protein from varying amino acids) may differ depending on the breed and feed of the cows. Are other factors in the diet considered, such as if the participants are eating plenty of fruits and vegetables, or large amounts of processed meat or refined carbohydrates, which can confound the true health effects of milk? Different forms of dairy foods , such as cheese , or yogurt , may have health effects different than milk. Cardiovascular disease The connection of milk and cardiovascular disease (CVD) is unclear. Whole milk contains saturated fat, which is known to increase total cholesterol, raising both LDL “bad” and HDL “good” cholesterol levels. However, the minerals in milk, specifically calcium and potassium may help to control blood pressure. Comparison of milk with other foods in the diet can affect study results. For example, if comparing milk with high saturated fat meats, milk may show no difference in heart health. However, if dairy fat in milk is compared with unsaturated plant oils, nuts, or seeds, milk may appear to increase CVD risk. A study following three large cohorts of men and women found that dairy fat including milk was not associated with overall CVD risk. However, when dairy fat was swapped with an equal amount of calories from polyunsaturated or vegetables oils, there was a 24% and 10% lower risk of CVD, respectively. There was a 6% increase in CVD risk when dairy fat was replaced with other animal fats (e.g., from red meat). [3] Whole milk was associated with 1.5 times the risk of heart disease in women drinking 1-2 glasses or more a day. Drinking skim milk was associated with a lower risk. [4] A meta-analysis of 15 prospective cohort studies found that low-fat and fermented milk were moderately protective of stroke, possibly due to a reduction in blood pressure. [5] Milk contains potassium, magnesium, and calcium, which helps to regulate blood pressure. However, randomized trials of low-fat milk have not consistently found milk to lower blood pressure. A review of 17 prospective studies found that milk intake was not associated with increased risk of mortality (early death) from cardiovascular diseases. There was no association when looking specifically at high-fat versus low-fat dairy products. [6] However, another study following three large cohorts of men and women found that whole milk was associated with higher risks of total mortality including mortality from cardiovascular disease. [7] Bone health Milk contains nutrients important for bone health: calcium, phosphorus, vitamin D, and protein. However, an association with milk intake and decreased hip fractures has not been made. Interestingly, the countries with the highest intakes of milk and calcium have the highest hip fracture rates. [8] Yet it’s unclear that milk alone is responsible because these studies are epidemiological and find associations rather than direct causes. It is known that higher milk intake tends to increase height, and a taller height is strongly related to fractures of the hip and other bones, particularly in men. [9] Two meta-analyses of prospective cohort studies did not find an association between milk intake and risk of hip fractures. [10, 11] This result was found even with high milk intakes of 3-4 glasses a day. Although it is believed that high calcium intakes at preadolescent and adolescent years may protect against bone loss later in life, studies have not supported this. The Recommended Daily Allowance for calcium in the U.S. for preadolescents ages 9-13 years is 1300 mg daily, but the calcium recommendations in other countries such as Japan and the United Kingdom are only on average 750 mg daily. Drinking three servings of milk daily for 18 months in adolescent boy and girls with a low calcium intake did not effect bone mass. [12] For further nutritional guidance for children and adolescents, visit Harvard’s Kid’s Healthy Eating Plate . Weight Contrary to widespread belief, research does not support that milk helps with weight control. Although a meta-analysis of 29 randomized controlled trials found that milk and other dairy foods were beneficial for body fat reduction in the short-term and if calories were restricted, no benefits on body weight were seen in the long-term and when calories were not restricted. [13] A later meta-analysis of 37 randomized controlled trials found simila",
+      "page_count": null,
+      "final_url": "https://nutritionsource.hsph.harvard.edu/milk/",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "milk"
+      ],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "nutritionsource.hsph.harvard.edu",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-218911dfcb98ee89",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.britannica.com",
+    "title": "britannica.com https:// www.britannica.com › topic › milk",
+    "url": "https://www.britannica.com/topic/milk",
+    "snippet": "britannica.com https:// www.britannica.com › topic › milk Milk | Definition, Types, Processing, & Nutritional Value | Britannica 7 Dec, 2026 · Milk is essentially an emulsion of fat and protein in water, along with dissolved sugar (carbohydrate), minerals, and … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:03.229621+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+      "(\"Milk\" OR \"doodh\") adulteration contaminants quality India",
+      "(\"Milk\" OR \"doodh\") laboratory testing report results India",
+      "(\"Milk\" OR \"doodh\") government FSSAI enforcement recall testing India",
+      "(\"Milk\" OR \"doodh\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.britannica.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-ef053560c16a82d4",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "manufacturer",
+    "source_classification": "manufacturer",
+    "classification_rationale": "Likely manufacturer-hosted or declared content; self-declared information.",
+    "organization": "shop.amul.com",
+    "title": "amul.com https://shop.amul.com › en › browse › milk",
+    "url": "https://shop.amul.com/en/browse/milk",
+    "snippet": "amul.com https://shop.amul.com › en › browse › milk Milk - shop.amul.com Amul Lactose Free Milk, 250 mL | Pack of 32 Lactose free milk MRP ₹864 (USP ₹108.00/L) ADD",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:03.521311+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+      "(\"Milk\" OR \"doodh\") adulteration contaminants quality India",
+      "(\"Milk\" OR \"doodh\") laboratory testing report results India",
+      "(\"Milk\" OR \"doodh\") government FSSAI enforcement recall testing India",
+      "(\"Milk\" OR \"doodh\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:03.514813+00:00",
+      "content_type": "text/html",
+      "content_sha256": "aa52ba566b9926b59057df188ce32764c7c1da17092ef30078124f33892af175",
+      "text_excerpt": "",
+      "page_count": null,
+      "final_url": "https://shop.amul.com/en/browse/milk",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "empty_extraction",
+      "review_basis": "A retrieval record exists but contains no usable extracted page text; relevance is not inferred.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "shop.amul.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-0948e44e06620fba",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.healthline.com",
+    "title": "healthline.com https:// www.healthline.com › nutrition › milk",
+    "url": "https://www.healthline.com/nutrition/milk",
+    "snippet": "healthline.com https:// www.healthline.com › nutrition › milk Milk 101: Nutrition Facts and Health Effects 1 Oct, 2025 · Milk is a highly nutritious liquid formed in the mammary glands of mammals to sustain their newborns during their first … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:40:04.873731+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Milk\" OR \"doodh\") FSSAI standards regulations amendments",
+      "(\"Milk\" OR \"doodh\") adulteration contaminants quality India",
+      "(\"Milk\" OR \"doodh\") laboratory testing report results India",
+      "(\"Milk\" OR \"doodh\") government FSSAI enforcement recall testing India",
+      "(\"Milk\" OR \"doodh\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": {
+      "retrieved_at": "2026-12-18T20:40:04.867068+00:00",
+      "content_type": "text/html",
+      "content_sha256": "d72f281c802466e23b7edbb30f750983eb6eecf52d1ebe0e364101dd219b7b89",
+      "text_excerpt": "Milk 101: Nutrition Facts and Health Effects Skip to main content Subscribe Health Conditions Health Conditions Alzheimer's Disease Breast Cancer Cancer Care Chronic Kidney Disease Chronic Obstructive Pulmonary Disease (COPD) Colon Cancer Digestive Health Eczema Eye Health Heart Health Menopause Mental Health Migraine Multiple Sclerosis (MS) Parkinson's Disease Psoriasis Rheumatoid Arthritis (RA) Sleep Health Type 2 Diabetes Weight Management Wellness Wellness Topics Allergies CBD Fitness Men's Wellness Mental Well-Being Nutrition Parenthood Sexual Health Skin Care Vitamins and Supplements Women's Wellness Medications Prescription Medications Botox Dupixent Eylea GLP-1s Repatha Rexulti Skyrizi Trintellix Ubrelvy Vraylar Product Reviews Product Reviews At-Home Testing CBD Fitness Men's Health Mental Health Nutrition Sleep Vitamins and Supplements Women's Health Resources Tools A1C Explorer Calorie Calculator Macronutrient Calculator Pill Identifier Sleep Calculator Engage Bezzy Communities Daily Dose Lessons GLP-1 Guide Health News Newsletters Recipes Video Library Join our community Follow Healthline on our socials for all things health. Find a Doctor FindCare Cardiology Dentistry Dermatology Neurology OB-GYN Orthopedic Surgery Pediatrics Primary Care Psychiatry Urology Search Healthline Subscribe Nutrition Meal Kits Overview Diets Meal Kits Prepared Meals Comparisons Grocery Delivery Special Diets Healthy Eating Food Freedom Conditions Feel Good Food Products Vitamins & Supplements Sustainability Weight Management Nutrition Evidence Based Milk 101: Nutrition Facts and Health Effects Medically reviewed by Mia Armstrong, MD — Written by Atli Arnarson BSc, PhD — Updated on October 1, 2025 Nutrition Vitamins & minerals Hormones Benefits Downsides Processing Raw vs. pasteurized Takeaway You may know cow’s milk for its calcium content, but it has much more to offer. A single cup provides nearly all the nutrients your body needs. This complex and nutritious liquid offers a variety of health benefits. Milk is a highly nutritious liquid formed in the mammary glands of mammals to sustain their newborns during their first months of life. This article focuses on cow’s milk. Cow’s milk is used to make a wide variety of food products, such as cheese, cream, butter, and yogurt. These foods are referred to as dairy or milk products and are a major part of the modern diet. Read on to learn what you need to know about cow’s milk. What are the nutrition facts about cow’s milk? The nutritional composition of milk is highly complex. It contains almost every single nutrient that your body needs. One cup (249 grams) of whole cow’s milk with 3.25% fat provides : Calories: 152 Water: 88% Protein: 8.14 grams Carbs: 12 grams Sugar: 12 grams Fiber: 0 grams Fat: 8 grams Milk proteins Milk is a rich source of protein — providing approximately 1 gram of this nutrient in each fluid ounce (30 mL), or 8.14 grams in each cup (249 mL). Proteins in milk can be divided into two groups based on their solubility in water: Insoluble milk proteins are called casein. Soluble milk proteins are known as whey proteins. Both groups of milk proteins are considered to be of excellent quality, with a high proportion of essential amino acids and good digestibility. Casein Casein forms the majority — or 80% — of proteins in milk. It’s really a family of different proteins, with alpha-casein being the most abundant. One important property of casein is its ability to increase the absorption of minerals, such as calcium and phosphorus. It may also promote lower blood pressure . Whey protein Whey is another family of proteins, accounting for 20% of the protein content in milk. It’s particularly rich in branched-chain amino acids (BCAAs) — such as leucine, isoleucine, and valine. Whey proteins have been linked to numerous beneficial health effects , including decreased blood pressure and improved mood during periods of stress. Whey protein is excellent for growing and maintaining muscles. As a result, it’s a popular supplement among athletes and bodybuilders. Milk fat Whole milk straight from the cow is around 4% fat. In many countries, the marketing of milk is mainly based on fat content. In the United States, whole milk is 3.25% fat, reduced-fat milk is 2%, and low fat milk is 1%. Milk fat is one of the most complex of all natural fats, containing about 400 different types of fatty acids. Whole milk is very high in saturated fats , which make up about 70% of its fatty acid content. Polyunsaturated fats are present in small amounts, accounting for approximately 2.3% of the total fat content. Monounsaturated fats make up the rest — about 28% of the total fat content. In addition, trans fats are naturally found in dairy products. In contrast to trans fats in processed foods, dairy trans fats — also called ruminant trans fats — are considered beneficial for health. Milk contains small amounts of trans fats, such as vaccenic acid and conjugated linoleic acid (CLA) . CLA has attracted considerable attention due to its potential for various health benefits — although the evidence is still limited. Some research suggests that CLA supplements may negatively affect metabolism. Carbs The carbohydrates in milk are mainly the simple sugar lactose, which makes up around 5% of milk. In your digestive system, lactose breaks down into glucose and galactose. These are absorbed into your bloodstream, at which point your liver converts galactose into glucose. Some people lack the enzyme required to break down lactose. This condition is known as lactose intolerance, which is discussed later. Vitamins and minerals Milk contains all the vitamins and minerals necessary to sustain growth and development in a young calf during its first months of life. It also provides almost every single nutrient needed by humans — making it one of the most nutritious foods available. The following vitamins and minerals are found in particularly large amounts in milk: Vitamin B12: Foods of animal origin are the only rich sources of this essential vitamin. Milk is very high in B12 . Calcium: Milk is not only one of the best dietary sources of calcium, but the calcium found in milk is also easily absorbed. Riboflavin: Dairy products are the biggest source of riboflavin — also known as vitamin B2 — in the Western diet. Phosphorus: Dairy products are a good source of phosphorus , a mineral that plays an essential role in many biological processes. Sometimes fortified with vitamin D Fortification is the process of adding minerals or vitamins to food products. As a public health strategy, fortifying milk products with vitamin D is common and even mandatory in some countries. In the United States, 1 cup (240 mL) of vitamin-D-fortified milk may contain 12% of the daily value for this nutrient. Milk hormones More than 50 different hormones are naturally present in cow’s milk, which are important for the development of a newborn calf. With the exception of insulin-like growth factor-1 (IGF-1), cow milk hormones have no known effects in humans. IGF-1 is also found in human breast milk and is the only hormone known to be absorbed from cow’s milk. It’s involved in growth and regeneration. Bovine growth hormone is another hormone naturally present in milk in small quantities. It’s only biologically active in cows and has no effect in people. Health benefits of milk Milk is one of the most nutritious foods you can find. It has been widely studied and seems to have several important health benefits . In particular, cow’s milk may positively affect your bones and blood pressure. Bone health and osteoporosis Osteoporosis — a condition characterized by a decrease in bone density — is the main risk factor for bone fractures among older adults. One function of cow’s milk is to promote bone growth and development in the young calf. Cow’s milk seems to have similar effects on people and has been associated with higher bone density. The high calcium and protein cont",
+      "page_count": null,
+      "final_url": "https://www.healthline.com/nutrition/milk",
+      "from_cache": false
+    },
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "VERIFIED_RELEVANT",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "retrieved_page_text",
+      "review_basis": "Retrieved page text begins with a heading matching the curated product or its exact product form; this verifies relevance only.",
+      "product_form_terms_in_page_text": [
+        "milk"
+      ],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.healthline.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-d019ce8d9f5afdcf",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Recent Advances in DNA-Based Methods for the Authentication of Dairy Products.",
+    "url": "https://doi.org/10.3390/foods15224173",
+    "snippet": "The global dairy industry is plagued by persistent challenges of economically motivated adulteration, such as species substitution, dilution of milk fat with foreign oils and mislabeling of geographical or botanical origins. Such fraudulent practices undermine consumer trust, cause substantial economic losses and pose potential health risks, particularly for those with allergies or sensitivities. Traditional physicochemical methods for authentication often lack the necessary specificity and sensitivity for complex or processed dairy products. In recent years, however, DNA-based molecular techniques have emerged as powerful and reliable tools for dairy product authentication. These techniques offer exceptional specificity and high sensitivity, and can be applied to various food matrices. This review focuses on the recent advances in DNA-based methods for dairy product authentication, systematically introducing the principles and application effects of various techniques, including traditional PCR and its derivatives, as well as emerging technologies such as LAMP, RPA, CRISPR/Cas-based methods, amplification-free methods and NGS. These DNA-based methods exhibit prominent advantages of high specificity, strong anti-interference, and high sensitivity, enabling accurate identification of dairy species origin, ingredient adulteration, and geographical mislabeling. The review also discusses the current challenges, such as matrix interference, high technical costs, and lack of unified standards. Finally, future research directions are prospected, emphasizing the integration of advanced technologies, establishment of standardized databases, and development of portable detection tools to further improve the practicality and universality of DNA-based authentication methods.",
+    "publication_date": "2026-11-19",
+    "retrieved_at": "2026-12-18T20:40:04.873731+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Milk\" \"doodh\"",
+    "matched_queries": [
+      "\"Milk\" \"doodh\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-f886e044db57af51",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Efficient and rapid screening of camel Milk powder adulteration using Raman spectroscopy with a hierarchical discrimination strategy model.",
+    "url": "https://doi.org/10.1016/j.saa.2026.128800",
+    "snippet": "This study developed a rapid and efficient method based on Raman spectroscopy and a hierarchical discrimination strategy for screening adulteration in camel milk powder. Raman spectra of pure camel milk powder and 3 common adulterants were collected and analyzed using chemometric methods to establish a \"purity-type-concentration\" hierarchical discrimination model. Firstly, a partial least squares-discriminant analysis (PLS-DA) model was used to accurately identify adulterated samples, achieving a prediction sensitivity of 1.000 and specificity of 0.987. Secondly, a multi-class classification model was established to identify the type of adulterant, with particularly high accuracy for soybean milk powder-adulterated samples (sensitivity 0.969, specificity 0.996). Finally, separate classification models for adulteration concentration levels were developed for each adulterant category, with discrimination performance varying considerably among adulterant types: good performance was obtained for low-level adulteration (5%/10%), whereas the sensitivity for certain concentration levels of goat milk powder-adulterated samples was as low as 0.111, under the experimental conditions investigated. Within the scope of the samples investigated, this method enables authenticity verification and adulterant type identification of camel milk powder, as well as adulteration level assessment for most adulterant types and concentration levels, with potential for application in food quality control and market supervision.",
+    "publication_date": "2026-09-16",
+    "retrieved_at": "2026-12-18T20:40:04.873731+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Milk\" \"doodh\"",
+    "matched_queries": [
+      "\"Milk\" \"doodh\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-7826de8e354908b1",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Biotechnological approaches for food frauds and rapid detection methods as preventive measures: a global perspective\", with a special emphasis on microfluidics.",
+    "url": "https://doi.org/10.1016/j.fochx.2026.104650",
+    "snippet": "Food fraud is an enormous challenge in the world with impact on consumer health, stability of the market, and trust. This review focuses on the key types of food fraud, such as adulteration, substitution, mislabelling and counterfeiting, as well as their ramifications with respect to food safety and regulation. For food authentication, traditional analytical methods such as chromatography, spectroscopy, and DNA-based assays are reliable but can be complicated, require a large amount of analysis, and require centralized laboratory facilities. Microfluidic paper-based analytical devices (PADs) have thus become attractive platforms for rapid and decentralized food-fraud screening. Their application to milk and dairy products, honey, edible oil, meat, drinks, seafood and functional foods is discussed. They are discussed particularly with regard to their potential for miniaturized analysis, fast detection and integration into portable readout systems. Issues that still have to be addressed are sensitivity, cross-reactivity, matrix effects, standardization, and validation in various food matrices. The need for transparency and accountability in food supply chains may be further fostered by having integration with digital traceability technologies. In summary, the microfluidic platform is a complementary tool to existing analytical tools for rapid food authentication and food-fraud screening.",
+    "publication_date": "2026-10-21",
+    "retrieved_at": "2026-12-18T20:40:04.873731+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Milk\" \"doodh\"",
+    "matched_queries": [
+      "\"Milk\" \"doodh\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-7826de8e354908b1",
+            "AUTO-9f985de8bb9d52b2"
+          ],
+          "product_ids": [
+            "TF-P002",
+            "TF-P004"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-7826de8e354908b1",
+            "AUTO-9f985de8bb9d52b2"
+          ],
+          "product_ids": [
+            "TF-P002",
+            "TF-P004"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-dbbd1b03ace710fc",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Artificial Intelligence-Driven Dairy Quality Assessment: From Advanced Sensing Technologies to Explainable Intelligence.",
+    "url": "https://doi.org/10.3390/foods15162925",
+    "snippet": "Artificial intelligence (AI) is transforming dairy quality assessment by enabling rapid, non-destructive, and data-driven monitoring across the dairy supply chain. Conventional analytical methods, although accurate, are often labor-intensive, time-consuming, and unsuitable for real-time applications. The integration of advanced sensing technologies with AI has therefore emerged as a promising approach for improving dairy quality control and food safety. This review examines recent advances in AI-enabled dairy quality assessment, covering spectroscopy-based sensing technologies, biomimetic sensing systems, machine vision, and multimodal data fusion. Particular attention is given to their applications in major dairy products, including raw milk, milk powder, cheese, and yogurt. Comparative analysis shows that AI-assisted sensing significantly enhances the accuracy, efficiency, and automation of compositional analysis, adulteration detection, microbial screening, freshness evaluation, and defect inspection, while multimodal approaches offer new opportunities for comprehensive quality assessment. The review further highlights the emerging role of explainable artificial intelligence (XAI) in improving the transparency and trustworthiness of dairy detection systems. Recent advances in feature attribution, decision interpretation, and uncertainty quantification are discussed, together with challenges related to data scarcity, model generalization, cross-instrument transferability, and explainability evaluation. Future developments in multimodal foundation models, standardized datasets, and explainable intelligent systems are expected to accelerate the deployment of trustworthy and scalable dairy quality assurance frameworks.",
+    "publication_date": "2026-08-20",
+    "retrieved_at": "2026-12-18T20:40:04.873731+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Milk\" \"doodh\"",
+    "matched_queries": [
+      "\"Milk\" \"doodh\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-35f4b936a505b194",
+            "AUTO-dbbd1b03ace710fc"
+          ],
+          "product_ids": [
+            "TF-P002",
+            "TF-P030"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-35f4b936a505b194",
+            "AUTO-dbbd1b03ace710fc"
+          ],
+          "product_ids": [
+            "TF-P002",
+            "TF-P030"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-78eccc8d99c1cc74",
+    "product_id": "TF-P002",
+    "product_name": "Milk",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Laser-Induced Breakdown Spectroscopy (LIBS) for the Analysis of Commercial Milk Samples.",
+    "url": "https://doi.org/10.3390/molecules31224226",
+    "snippet": "Ensuring milk quality and detecting adulteration are among the critical issues for maintaining regulatory compliance and for consumers' health and safety. In the present work, Laser-Induced Breakdown Spectroscopy (LIBS) is used for the rapid and in situ discrimination/classification of commercial milk samples originating from the major dairy product manufacturing companies in Greece. The milk samples are discriminated/classified based on animal origin, fat content, and bio/non-bio labeling. To analyze the LIBS spectroscopic data, three machine learning algorithms were evaluated: Linear Discriminant Analysis (LDA), Support Vector Machines (SVM), and Logistic Regression (LR). While these models achieved satisfactory accuracy in classifying milk samples based on animal origin and fat content, the discrimination between bio- and non-bio-labeled milk samples proved more challenging. In addition, the detection and quantification of adulteration/mixing of goat milk with cow milk are also examined. The spectroscopic data, analyzed by Partial Least Squares Regression (PLSR), yielded very good results, reaching high validation metrics (R<sup>2</sup> = 0.96, RMSE = 6.86), and successfully quantifying the degree of adulteration/mixing of goat milk with cow milk. The present results highlight the efficacy of integrating LIBS and machine learning for rapid milk characterization. Utilizing a single spectroscopic technique to classify samples and quantify adulteration presents practical applications in quality control, product authentication, and compositional assessment.",
+    "publication_date": "2026-11-20",
+    "retrieved_at": "2026-12-18T20:40:04.873731+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Milk\" \"doodh\"",
+    "matched_queries": [
+      "\"Milk\" \"doodh\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Milk."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

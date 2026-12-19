@@ -1,0 +1,135 @@
+[
+  {
+    "id": "T-E001",
+    "evidence_type": "government_standard",
+    "subject": {"product": "Turmeric Powder", "category": "spices"},
+    "verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "T-S001",
+    "finding": "An official FSSAI spices and condiments compendium exists, but the exact turmeric clause and numerical limits require final verification.",
+    "interpretation": "No numerical limit or claim is asserted beyond the need for further primary-source inspection."
+  },
+  {
+    "id": "T-E002",
+    "evidence_type": "independent_laboratory_report",
+    "subject": {"product": "Turmeric Powder", "category": "spices"},
+    "verification_status": "NOT_FOUND",
+    "source_verification_status": "NOT_FOUND",
+    "publication_status": "not_published",
+    "finding": "No original brand/batch-specific turmeric laboratory report was verified in this research pass.",
+    "interpretation": "No lead, adulterant or brand result is claimed."
+  },
+  {
+    "id": "T-E003",
+    "evidence_type": "official_enforcement",
+    "subject": {"product": "Turmeric Powder", "category": "spices"},
+    "verification_status": "NOT_FOUND",
+    "source_verification_status": "NOT_FOUND",
+    "publication_status": "not_published",
+    "finding": "No brand/batch-specific turmeric enforcement result or recall record was verified in this research pass.",
+    "interpretation": "The general 2025 spices-drive hold notice is recorded separately; it is not a sample result or product-specific enforcement finding."
+  },
+  {
+    "id": "T-E004",
+    "evidence_type": "government_standard",
+    "subject": {"product": "Turmeric Powder", "category": "spices", "variant": "plain ground turmeric powder"},
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "source_revision_id": "T-S002",
+    "finding": "FSSAI Chapter 2.9 Version 4, regulation 2.9.18(2), specifies moisture not more than 10.0%, total ash not more than 9.0% on dry basis, acid-insoluble ash not more than 1.5% on dry basis, curcuminoid content at least 2.0% on dry basis, total starch not more than 60.0% by weight, and a negative lead-chromate test.",
+    "interpretation": "The clause also prohibits added colours including lead chromate and morphologically extraneous matter including foreign starch. The 3.5% curcuminoid minimum in regulation 2.9.32 concerns oleoresin, not powder. The compendium is not the Gazette; the original Gazette history and effective date of regulation 2.9.18(2) remain unverified."
+  },
+  {
+    "id": "T-E005",
+    "evidence_type": "government_standard_and_amendment",
+    "subject": {"product": "Turmeric Powder", "category": "spices", "variant": "ground or powdered"},
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "source_revision_id": "T-S003",
+    "corroborating_source_revision_id": "T-S004",
+    "finding": "Appendix B Version 2, Table 3A and 3B row 3, gives the microbiological criteria and methods for ground or powdered spices and herbs. The 2020 Gazette amendment substituted the spice-and-herb Table 3, came into force on 13 October 2020, and required compliance by 1 July 2021.",
+    "interpretation": "The numerical sampling plans and methods are transcribed in standards.json. Table 3A process-hygiene criteria are not market-release criteria; Table 3B food-safety criteria apply to batches/lots and products during shelf life."
+  },
+  {
+    "id": "T-E006",
+    "evidence_type": "official_enforcement_advisory",
+    "subject": {"product": "Spices, whole and powder", "category": "general enforcement"},
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "publication_status": "published",
+    "source_revision_id": "T-S005",
+    "document_date": "2025-09-30",
+    "finding": "FSSAI stated that its planned October 2025 enforcement drive on whole and powdered spices was kept in abeyance until further orders.",
+    "interpretation": "The notice does not report testing, samples, brands, batches, violations or enforcement outcomes."
+  },
+  {
+    "id": "T-E007",
+    "evidence_type": "peer_reviewed_research",
+    "subject": {"product": "Turmeric", "category": "spices", "scope": "South Asian retail and wholesale samples"},
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "T-S006",
+    "publication_date": "2024-07-23",
+    "sample": {
+      "sample_count": 356,
+      "powder_sample_count": 176,
+      "dried_root_sample_count": 180,
+      "cities": 23,
+      "countries": ["India", "Pakistan", "Sri Lanka", "Nepal"],
+      "collection_period": "2020-12 to 2021-03",
+      "sampling_locations": "Wholesale and retail bazaars",
+      "brand_identifiers": null,
+      "batch_identifiers": null
+    },
+    "laboratory": {
+      "name": null,
+      "accreditation": null,
+      "method_details": "Not stated in the accessible abstract"
+    },
+    "tested_parameters": ["lead", "chromium"],
+    "results": [
+      {
+        "parameter": "lead",
+        "operator": ">",
+        "numeric_value": 2,
+        "unit": "µg/g",
+        "sample_count": 51,
+        "sample_denominator": 356,
+        "reported_percentage": 14,
+        "scope": "All turmeric samples"
+      },
+      {
+        "parameter": "lead",
+        "operator": ">",
+        "numeric_value": 1000,
+        "unit": "µg/g",
+        "location": "Patna, Bihar, India",
+        "scope": "Study reports levels in Patna; individual sample result not available in the abstract"
+      },
+      {
+        "parameter": "lead_to_chromium_molar_ratio",
+        "value": "near 1:1",
+        "unit": "molar ratio",
+        "condition": "Samples with lead at or above 18 µg/g",
+        "interpretation": "Described by the authors as suggestive of lead-chromate adulteration"
+      }
+    ],
+    "interpretation": "The accessible abstract reports aggregate study results, not brand- or batch-specific results. The publisher full text and detailed methods were not accessible in this pass. No comparison with an Indian legal limit or conclusion about current retail products is made."
+  },
+  {
+    "id": "T-E008",
+    "evidence_type": "official_pesticide_residue_order",
+    "subject": {"product": "Spices and culinary herbs", "category": "pesticide maximum residue limits"},
+    "source_verification_status": "VERIFIED_PRIMARY_SOURCE",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "published",
+    "source_revision_id": "T-S007",
+    "document_date": "2024-04-10",
+    "finding": "An FSSAI order titled Maximum Residue Limits (MRLs) of Pesticides for Spices and Culinary Herbs was located. The four-page PDF is image-based and did not yield extractable text in this pass.",
+    "interpretation": "No turmeric-specific pesticide limit was transcribed; human review of the original pages and applicability is required."
+  }
+]

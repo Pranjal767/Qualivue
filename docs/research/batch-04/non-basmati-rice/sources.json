@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "AUTO-13c7352ae79040e6",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.britannica.com",
+    "title": "britannica.com https:// www.britannica.com  › topic › Discord",
+    "url": "https://www.britannica.com/topic/Discord",
+    "snippet": "britannica.com https:// www.britannica.com  › topic › Discord Discord | History, Features, & Facts | Britannica 7 Dec, 2026 · Discord, privately owned American social media platform that provides spaces for online communities. Originally …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:33.437189+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.britannica.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-4eab740f529135c9",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "cmkamal.up.gov.in",
+    "title": "up.gov.in https:// cmkamal .up.gov.in › Default.aspx",
+    "url": "https://cmkamal.up.gov.in/Default.aspx",
+    "snippet": "up.gov.in https:// cmkamal .up.gov.in › Default.aspx मुख्य पृष्ठ — CM - KAMAL महिलाओं के स्वावलंबन की नई पहल आधार eKYC से पूरी तरह काग़ज़-रहित ऑनलाइन पंजीकरण। स्वयं आवेदन …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cmkamal.up.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-4eab740f529135c9",
+            "AUTO-862283737d5243f4",
+            "AUTO-a14639435192912f"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-4eab740f529135c9",
+            "AUTO-862283737d5243f4",
+            "AUTO-a14639435192912f"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-28d92337bb911472",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "www.cmkamal.up.gov.in",
+    "title": "up.gov.in http://www. cmkamal .up.gov.in",
+    "url": "http://www.cmkamal.up.gov.in/",
+    "snippet": "up.gov.in http://www. cmkamal .up.gov.in मुख्य पृष्ठ — CM - KAMAL 4 days ago · © 2026 CM - KAMAL Yojana Portal | उत्तर प्रदेश सरकार गोपनीयता नीति · नियम एवं शर्तें · सुगम्यता · …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.cmkamal.up.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-28d92337bb911472",
+            "AUTO-7d49ccf7e1b417d0",
+            "AUTO-a3d0db727025e776"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-28d92337bb911472",
+            "AUTO-7d49ccf7e1b417d0",
+            "AUTO-a3d0db727025e776"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-0c96843479d3b66b",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "cmkamal.up.in",
+    "title": "up.in https:// cmkamal .up.in",
+    "url": "https://cmkamal.up.in/",
+    "snippet": "up.in https:// cmkamal .up.in Cm Kamal Yojana - Cm kamal Yojana Up मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना की पात्रता, जरूरी दस्तावेज, आवेदन प्रक्रिया, …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cmkamal.up.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-0c96843479d3b66b",
+            "AUTO-f2936649e3113ccb"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0c96843479d3b66b",
+            "AUTO-f2936649e3113ccb"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-9a44b70fc661beba",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "cmkamalup.up.in",
+    "title": "up.in https:// cmkamal up.up.in",
+    "url": "https://cmkamalup.up.in/",
+    "snippet": "up.in https:// cmkamal up.up.in CM Kamal UP - Kamal Yojana Up 1 day ago · ★ CM Kamal Yojana UP ★ Cmkamal.up.gov.in CM Kamal Yojna ★ Cmkamal.up.gov.in CM Kamal Yojana 2026 Online …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cmkamalup.up.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-881cd18dc4012c80",
+            "AUTO-9a44b70fc661beba"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-881cd18dc4012c80",
+            "AUTO-9a44b70fc661beba"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-6e14aefdb05e4bfb",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "cm-kamal.com",
+    "title": "cm-kamal.com https:// cm - kamal .com",
+    "url": "https://cm-kamal.com/",
+    "snippet": "cm-kamal.com https:// cm - kamal .com CM - KAMAL – सीएम कमल योजना 2026, ऑनलाइन आवेदन CM - KAMAL सीएम कमल योजना 2026 की जानकारी। जानें ₹10,000 की सहायता, पात्रता, जरूरी दस्तावेज, …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cm-kamal.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-5c64ad38ac413aa9",
+            "AUTO-6e14aefdb05e4bfb"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-5c64ad38ac413aa9",
+            "AUTO-6e14aefdb05e4bfb"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-dd4e1dab07fdad2d",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "myaadhaar.uidai.gov.in",
+    "title": "uidai.gov.in https://myaadhaar.uidai.gov.in",
+    "url": "https://myaadhaar.uidai.gov.in/",
+    "snippet": "uidai.gov.in https://myaadhaar.uidai.gov.in myAadhaar - Unique Identification Authority of India | Government of … One portal for all online Aadhaar Services.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "myaadhaar.uidai.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b592b651f093ed82",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https://www.youtube.com",
+    "url": "https://www.youtube.com/",
+    "snippet": "youtube.com https://www.youtube.com YouTube Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-1b457b06f6d96107",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P021",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0a763251fb742a81",
+            "AUTO-1b457b06f6d96107",
+            "AUTO-38b29aed5fbe04a0",
+            "AUTO-61967e823ed47e97",
+            "AUTO-790d3b34c5d64467",
+            "AUTO-7e33d4cf36df9658",
+            "AUTO-8c129120a4dfd39d",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-9d85f216ec3a7098",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P019",
+            "TF-P021",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-0d2142c62439af45",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › youtube › answer",
+    "url": "https://support.google.com/youtube/answer/2801895?hl=en",
+    "snippet": "google.com https://support.google.com › youtube › answer Protecting your identity - YouTube Help - Google Help We want you to feel safe when you're on YouTube, which is why we encourage you to let us know if videos or comments on the site … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0d2142c62439af45",
+            "AUTO-0f40fff67a372b5d",
+            "AUTO-1bbae53c7a892432",
+            "AUTO-1f71d73e57e8405e",
+            "AUTO-2a282f04592909d7",
+            "AUTO-2b77d10825c41ec9",
+            "AUTO-3b11c171ee9c2df2",
+            "AUTO-440d2ccdd9990536",
+            "AUTO-96e563ac1e16e8c1",
+            "AUTO-ada0ab611c52218d",
+            "AUTO-b2e7e70f503d1fac",
+            "AUTO-bfb3c295cf0357fb",
+            "AUTO-f35046be7b001d77",
+            "AUTO-f4b6582db2c278c8"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P021",
+            "TF-P024",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-4b8f1622c7ccc424",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › youtube › thread › why-do-i-have-to-sign-in-to-my...",
+    "url": "https://support.google.com/youtube/thread/352062971/why-do-i-have-to-sign-in-to-my-youtube-accounts-every-time-i-want-to-watch-tv-or-you-tube-videos?hl=en",
+    "snippet": "google.com https://support.google.com › youtube › thread › why-do-i-have-to-sign-in-to-my... Why do I have to sign in to my youtube accounts every time I want to ... 20 Jun, 2025 · Why do I need to sign in to my youtube accounts every time I want to watch TV or youtube videos? It is very … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b2e7e70f503d1fac",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › youtube › answer",
+    "url": "https://support.google.com/youtube/answer/1646861?hl=es",
+    "snippet": "google.com https://support.google.com › youtube › answer Crear un canal de YouTube - Ayuda de YouTube - Google Help Crear un canal personal Sigue estas instrucciones para crear un canal que solo tú puedas gestionar. Inicia sesión en YouTube … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0d2142c62439af45",
+            "AUTO-0f40fff67a372b5d",
+            "AUTO-1bbae53c7a892432",
+            "AUTO-1f71d73e57e8405e",
+            "AUTO-2a282f04592909d7",
+            "AUTO-2b77d10825c41ec9",
+            "AUTO-3b11c171ee9c2df2",
+            "AUTO-440d2ccdd9990536",
+            "AUTO-96e563ac1e16e8c1",
+            "AUTO-ada0ab611c52218d",
+            "AUTO-b2e7e70f503d1fac",
+            "AUTO-bfb3c295cf0357fb",
+            "AUTO-f35046be7b001d77",
+            "AUTO-f4b6582db2c278c8"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P021",
+            "TF-P024",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-f3a4e1a6e127ade7",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › youtubemusic › answer",
+    "url": "https://support.google.com/youtubemusic/answer/6308278?co=GENIE.Platform%3DDesktop&hl=en",
+    "snippet": "google.com https://support.google.com › youtubemusic › answer Cancel YouTube Premium or YouTube Music Premium You can cancel, pause, or resume your paid membership at any time as a YouTube Premium and YouTube Music Premium … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-911e347fb20b4a4b",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.xnxx.com",
+    "title": "xnxx.com https://forum.xnxx.com › threads",
+    "url": "https://forum.xnxx.com/threads/cock-sucking-sluts.643305/page-107",
+    "snippet": "xnxx.com https://forum.xnxx.com › threads Cock sucking sluts | Page 107 | XNXX Adult Forum 13 Aug, 2026 · [ATTACH] Big Changes Are Coming to the Forum! We’ve got some exciting news to share — the forum is moving to … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.xnxx.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-07113e295dc14ca7",
+            "AUTO-11eb05a9a4f29627",
+            "AUTO-1f23e145331574eb",
+            "AUTO-1f32ae741d3c6f19",
+            "AUTO-2cff339221b2fa97",
+            "AUTO-3b33ece89edf5769",
+            "AUTO-471cc0b1bb4937f6",
+            "AUTO-58e2a0d3914f168f",
+            "AUTO-6f26beceff4437a2",
+            "AUTO-7639e4ea232bb781",
+            "AUTO-911e347fb20b4a4b",
+            "AUTO-a97ac1fd737966ce",
+            "AUTO-ba77319b95cf76f2",
+            "AUTO-dc34579794fc9ac4",
+            "AUTO-f8f018228d690ce0"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P018",
+            "TF-P021"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-11eb05a9a4f29627",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.xnxx.com",
+    "title": "xnxx.com https://forum.xnxx.com › threads",
+    "url": "https://forum.xnxx.com/threads/good-morning-1.333474/page-2672",
+    "snippet": "xnxx.com https://forum.xnxx.com › threads GOOD MORNING 1 | Page 2672 | XNXX Adult Forum 28 Jul, 2025 · Good morning everyone! Hope you had a wonderful weekend!",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.xnxx.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-07113e295dc14ca7",
+            "AUTO-11eb05a9a4f29627",
+            "AUTO-1f23e145331574eb",
+            "AUTO-1f32ae741d3c6f19",
+            "AUTO-2cff339221b2fa97",
+            "AUTO-3b33ece89edf5769",
+            "AUTO-471cc0b1bb4937f6",
+            "AUTO-58e2a0d3914f168f",
+            "AUTO-6f26beceff4437a2",
+            "AUTO-7639e4ea232bb781",
+            "AUTO-911e347fb20b4a4b",
+            "AUTO-a97ac1fd737966ce",
+            "AUTO-ba77319b95cf76f2",
+            "AUTO-dc34579794fc9ac4",
+            "AUTO-f8f018228d690ce0"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P018",
+            "TF-P021"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-1f32ae741d3c6f19",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.xnxx.com",
+    "title": "xnxx.com https://forum.xnxx.com › threads",
+    "url": "https://forum.xnxx.com/threads/t-girls-crossdressers-shemales-sissys.610703/page-979",
+    "snippet": "xnxx.com https://forum.xnxx.com › threads T-Girls, Crossdressers, Shemales & Sissys - XNXX Adult Forum 20 Apr, 2026 · Hello, You can now get verified on forum. The way it's gonna work is that you can send me a PM with a verification … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.xnxx.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-07113e295dc14ca7",
+            "AUTO-11eb05a9a4f29627",
+            "AUTO-1f23e145331574eb",
+            "AUTO-1f32ae741d3c6f19",
+            "AUTO-2cff339221b2fa97",
+            "AUTO-3b33ece89edf5769",
+            "AUTO-471cc0b1bb4937f6",
+            "AUTO-58e2a0d3914f168f",
+            "AUTO-6f26beceff4437a2",
+            "AUTO-7639e4ea232bb781",
+            "AUTO-911e347fb20b4a4b",
+            "AUTO-a97ac1fd737966ce",
+            "AUTO-ba77319b95cf76f2",
+            "AUTO-dc34579794fc9ac4",
+            "AUTO-f8f018228d690ce0"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P018",
+            "TF-P021"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-3b33ece89edf5769",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.xnxx.com",
+    "title": "xnxx.com https://forum.xnxx.com › threads",
+    "url": "https://forum.xnxx.com/threads/how-many-mothers-should-i-make.726584",
+    "snippet": "xnxx.com https://forum.xnxx.com › threads How many mothers should I make? - XNXX Adult Forum 4 Jul, 2026 · So far, I have made seven kids with five women. Three of those children were with my wife but four were with other … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.xnxx.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-07113e295dc14ca7",
+            "AUTO-11eb05a9a4f29627",
+            "AUTO-1f23e145331574eb",
+            "AUTO-1f32ae741d3c6f19",
+            "AUTO-2cff339221b2fa97",
+            "AUTO-3b33ece89edf5769",
+            "AUTO-471cc0b1bb4937f6",
+            "AUTO-58e2a0d3914f168f",
+            "AUTO-6f26beceff4437a2",
+            "AUTO-7639e4ea232bb781",
+            "AUTO-911e347fb20b4a4b",
+            "AUTO-a97ac1fd737966ce",
+            "AUTO-ba77319b95cf76f2",
+            "AUTO-dc34579794fc9ac4",
+            "AUTO-f8f018228d690ce0"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P018",
+            "TF-P021"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-58e2a0d3914f168f",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "forum.xnxx.com",
+    "title": "xnxx.com https://forum.xnxx.com › threads",
+    "url": "https://forum.xnxx.com/threads/naked-housework.718757",
+    "snippet": "xnxx.com https://forum.xnxx.com › threads Naked housework | XNXX Adult Forum 5 Jan, 2026 · My wife is out at work, I have a day off and she’s asked me to clean…..so I have put on a pair of her panties and I’ve … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Non-basmati rice\" OR \"non basmati rice\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "forum.xnxx.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-07113e295dc14ca7",
+            "AUTO-11eb05a9a4f29627",
+            "AUTO-1f23e145331574eb",
+            "AUTO-1f32ae741d3c6f19",
+            "AUTO-2cff339221b2fa97",
+            "AUTO-3b33ece89edf5769",
+            "AUTO-471cc0b1bb4937f6",
+            "AUTO-58e2a0d3914f168f",
+            "AUTO-6f26beceff4437a2",
+            "AUTO-7639e4ea232bb781",
+            "AUTO-911e347fb20b4a4b",
+            "AUTO-a97ac1fd737966ce",
+            "AUTO-ba77319b95cf76f2",
+            "AUTO-dc34579794fc9ac4",
+            "AUTO-f8f018228d690ce0"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P018",
+            "TF-P021"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-81581fc72aa3961e",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Elemental fingerprinting and regional verification of Pakistani basmati and non-basmati rice varieties using ICP-MS and multivariate analysis.",
+    "url": "https://doi.org/10.1016/j.foodchem.2026.148075",
+    "snippet": "This study investigates the elemental composition of Basmati and non-Basmati rice cultivars grown across five different regions in Punjab, Pakistan using inductively coupled plasma mass spectrometry (ICP-MS). Distinct cultivar and regional variations in elemental concentrations were observed, with twelve key elements identified as regional classifiers. Basmati rice exhibited higher accumulation of essential macro and trace elements compared to non-Basmati varieties. Supervised classification methods (LDA) accurately separated rice cultivars and successfully classified their geographical origins with high accuracy. Environmental factors, including sunshine, precipitation, and temperature exhibited positive correlations with several elements, highlighting the influence of climate on nutrient distribution in rice grains. The spatial distribution of elements was heavily influenced by geographic location, reflecting distinct geochemical patterns for Basmati and non-Basmati growing zones. This comprehensive elemental fingerprinting approach provides a robust tool for rice cultivar discrimination and regional origin authentication, supporting efforts in food quality control and traceability of premium Pakistani Basmati rice.",
+    "publication_date": "2026-01-19",
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Non-basmati rice\" \"non basmati rice\"",
+    "matched_queries": [
+      "\"Non-basmati rice\" \"non basmati rice\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Non-basmati rice."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-81581fc72aa3961e",
+            "AUTO-d14bd788b16090d3"
+          ],
+          "product_ids": [
+            "TF-P008",
+            "TF-P021"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-81581fc72aa3961e",
+            "AUTO-d14bd788b16090d3"
+          ],
+          "product_ids": [
+            "TF-P008",
+            "TF-P021"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-75f0339d80b82507",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Bilateral Trade Welfare Impacts of India's Export Ban of Non-Basmati Rice Using the Global Partial Equilibrium Simulation Model (GSIM).",
+    "url": "https://doi.org/10.3390/foods13193124",
+    "snippet": "India, the world's leading rice exporter, banned the export of non-Basmati white rice, accounting for 25% of its total exports (or 10% of the global rice trade). The ban aims to ensure availability to domestic Indian consumers and reduce domestic market prices, impacting global rice market accessibility, consumers, and producers across twelve regions. The study utilized the global simulation model (GSIM) to analyze the effects of trade restrictions on industries. The model uses national product differentiation to assess trade policy changes at global, regional, or national scales. It examined importer and exporter effects on trade values, tariff revenues, exporter surplus, and importer surplus. It found that India's Voluntary Export Restraint (VER) ban on non-Basmati rice resulted in a higher local price and a negative global net welfare impact of USD 1.7 billion. The losses decreased to USD 1.4 billion when importing countries responded by reducing rice import tariffs by 25% and USD 1.1 billion when importing countries reduced tariffs by 75%. Sub-Saharan Africa, the Middle East, North Africa, and the Gulf Cooperation Council regions were most affected. The study also found minimal impact on consumer surplus in India due to inelastic rice demand.",
+    "publication_date": "2024-09-30",
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Non-basmati rice\" \"non basmati rice\"",
+    "matched_queries": [
+      "\"Non-basmati rice\" \"non basmati rice\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Non-basmati rice."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-1cab8e84d237489c",
+    "product_id": "TF-P021",
+    "product_name": "Non-basmati rice",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Genetic analysis on basmati rice varieties in Indian market using SSR markers",
+    "url": "https://doi.org/10.21203/rs.3.rs-3887847/v1",
+    "snippet": "In the world of rice, among the thousands of varieties that are available, inarguably Basmati rice occupies the prime position due to its accoladed traits such as grain morphology, quality, fragrance, taste, fluffy texture, and tenderness of cooked rice. Due to these unique traits, Basmati rice that is exported from India and Pakistan earns triplex price compared to domestic non-basmati rice varieties. Among the Basmati rice varieties, the Traditional Basmati rice varieties which are rich in nutrition values and aroma are considered as the premium class and hence most of these rice varieties are being exported to other countries. In the present study, three hundred and fifty (350) Basmati rice varieties were collected from various super markets and retail outlets across India which were evaluated for allelic behavior using 10 SSR markers. According to UK CoP, only 75 sample qualified out of 350 samples. A total of 77.12% of the rice were Basmati varieties including varieties like Pusa Basmati 52%, followed by 28% of Pusa Basmati 1121. Surprisingly, we could not detect any Traditional Basmati rice portions either partially or completely. Very limited number of brands have 100% Basmati rice, without any adulteration in them. Our findings demonstrate the absence of Traditional Basmati rice in the Indian market despite of being the largest producer of the same.",
+    "publication_date": "2024-02-02",
+    "retrieved_at": "2026-12-18T20:43:34.025306+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Non-basmati rice\" \"non basmati rice\"",
+    "matched_queries": [
+      "\"Non-basmati rice\" \"non basmati rice\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Non-basmati rice."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

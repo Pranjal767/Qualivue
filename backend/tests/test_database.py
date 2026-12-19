@@ -112,6 +112,53 @@ class CatalogDatabaseTests(unittest.TestCase):
             self.assertEqual(database.get_product(product.id), product)
         self.assertEqual([request.method for request in observed], ["POST", "GET"])
 
+    def test_curated_product_upsert_and_lookup_preserve_code_and_research_records(self):
+        product = sample_product(
+            source="talk4food_research", source_key="TF-P001", product_code="TF-P001",
+            category="dairy", category_name="Dairy", label={"name": "Paneer"},
+            research_data={
+                "standards": [], "evidence": [], "sources": [{
+                    "id": "S001", "title": "Official record", "url": "https://example.test/source",
+                    "source_verification_status": "VERIFIED_PRIMARY_SOURCE", "raw": {"id": "S001"},
+                }],
+            },
+        )
+
+        def provider(request):
+            if request.method == "POST":
+                self.assertEqual(request.url.params["on_conflict"], "source,source_key")
+                self.assertEqual(json.loads(request.content), [product_row(product)])
+                return httpx.Response(201)
+            self.assertEqual(request.url.params["source"], "eq.talk4food_research")
+            self.assertEqual(request.url.params["product_code"], "eq.TF-P001")
+            return httpx.Response(200, json=[product_row(product)])
+
+        database, http = mock_database(provider)
+        with http:
+            database.save_products([product])
+            self.assertEqual(database.get_product_by_code("TF-P001"), product)
+
+    def test_curated_seed_reads_existing_rows_and_inserts_without_upsert(self):
+        product = sample_product(
+            source="talk4food_research", source_key="TF-P001", product_code="TF-P001",
+            category="dairy", category_name="Dairy", label={"name": "Paneer"},
+        )
+
+        def provider(request):
+            if request.method == "GET":
+                self.assertEqual(request.url.params["source"], "eq.talk4food_research")
+                self.assertEqual(request.url.params["product_code"], "in.(TF-P001)")
+                return httpx.Response(200, json=[product_row(product)])
+            self.assertEqual(request.method, "POST")
+            self.assertNotIn("on_conflict", request.url.params)
+            self.assertEqual(json.loads(request.content), [product_row(product)])
+            return httpx.Response(201)
+
+        database, http = mock_database(provider)
+        with http:
+            self.assertEqual(database.find_research_products(["TF-P001"]), [product])
+            database.insert_products([product])
+
     def test_find_products_sends_literal_filters_and_paginates(self):
         products = [sample_product() for _ in range(251)]
         batches = [[product_row(product) for product in products[:250]], [product_row(products[-1])]]
@@ -191,7 +238,7 @@ class DatabaseApiTests(unittest.TestCase):
         self.enterContext(http)
         client = self.start_app(database)
         self.assertFalse(app.state.catalog.recent)
-        response = client.get(f"/api/v1/products/{product.id}")
+        response = client.get(f"/api/v1/archive/products/{product.id}")
         self.assertEqual(response.status_code, 200)
         result = response.json()["assessment"]
         self.assertEqual(result["rating"]["stars"], 2)
@@ -202,10 +249,10 @@ class DatabaseApiTests(unittest.TestCase):
         database, http = mock_database(lambda request: httpx.Response(200, json=[]))
         self.enterContext(http)
         client = self.start_app(database)
-        search = client.get("/api/v1/products", params={"q": "no matching catalog item"})
+        search = client.get("/api/v1/archive/products", params={"q": "no matching catalog item"})
         self.assertEqual(search.status_code, 200)
         self.assertEqual(search.json()["items"], [])
-        self.assertEqual(client.get(f"/api/v1/products/{uuid4()}").status_code, 404)
+        self.assertEqual(client.get(f"/api/v1/archive/products/{uuid4()}").status_code, 404)
 
     def test_database_read_failure_preserves_demo_and_reports_unknown_catalog_state(self):
         def provider(request):
@@ -215,13 +262,13 @@ class DatabaseApiTests(unittest.TestCase):
         self.enterContext(http)
         client = self.start_app(database)
         self.assertEqual(client.get("/health").json(), {"status": "ok"})
-        page = client.get("/api/v1/products", params={"category": "cereals"}).json()
+        page = client.get("/api/v1/archive/products", params={"category": "cereals"}).json()
         self.assertEqual(page["catalog_mode"], "cached")
         self.assertTrue(page["items"])
         demo_id = page["items"][0]["id"]
-        self.assertEqual(client.get(f"/api/v1/products/{demo_id}").status_code, 200)
-        self.assertEqual(client.get("/api/v1/products", params={"q": "no match"}).status_code, 503)
-        self.assertEqual(client.get(f"/api/v1/products/{uuid4()}").status_code, 503)
+        self.assertEqual(client.get(f"/api/v1/archive/products/{demo_id}").status_code, 200)
+        self.assertEqual(client.get("/api/v1/archive/products", params={"q": "no match"}).status_code, 503)
+        self.assertEqual(client.get(f"/api/v1/archive/products/{uuid4()}").status_code, 503)
 
     def test_failed_upsert_retries_on_next_live_attempt_and_keeps_demo(self):
         product = sample_product()
@@ -239,10 +286,10 @@ class DatabaseApiTests(unittest.TestCase):
         self.enterContext(http)
         client = self.start_app(database, live=True)
         with patch("app.open_food_facts.search", return_value=([product], False)):
-            first = client.get("/api/v1/products", params={"category": "cereals"})
+            first = client.get("/api/v1/archive/products", params={"category": "cereals"})
             self.assertEqual(first.json()["catalog_mode"], "cached")
             self.assertNotIn(product.id, app.state.catalog.recent)
-            second = client.get("/api/v1/products", params={"category": "cereals"})
+            second = client.get("/api/v1/archive/products", params={"category": "cereals"})
             self.assertEqual(second.json()["catalog_mode"], "live")
             self.assertIn(product.id, app.state.catalog.recent)
         self.assertEqual(attempts, ["POST", "POST"])
@@ -252,7 +299,7 @@ class DatabaseApiTests(unittest.TestCase):
         client = self.enterContext(TestClient(app))
         self.assertTrue(app.state.catalog.database_misconfigured)
         self.assertEqual(client.get("/health").status_code, 200)
-        demo = client.get("/api/v1/products", params={"category": "cereals", "catalog": "demo"})
+        demo = client.get("/api/v1/archive/products", params={"category": "cereals", "catalog": "demo"})
         self.assertEqual(demo.status_code, 200)
         self.assertTrue(demo.json()["items"])
-        self.assertEqual(client.get("/api/v1/products", params={"q": "no match"}).status_code, 503)
+        self.assertEqual(client.get("/api/v1/archive/products", params={"q": "no match"}).status_code, 503)

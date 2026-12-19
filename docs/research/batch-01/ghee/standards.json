@@ -1,0 +1,72 @@
+[
+  {
+    "id":"fssai-2-1-8-ghee",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011",
+    "section":"2.1.8 Standard for Milk Fat Products",
+    "document_version":"Version 2",
+    "compendium_date":"2024-11-04",
+    "effective_date":null,
+    "source_revision_id":"G-S001",
+    "parameters":[
+      {"parameter":"moisture","unit":"% m/m","basis":"as_received","operator":"lte","limit_numeric":0.5},
+      {"parameter":"milk_fat","unit":"% m/m","basis":"as_received","operator":"gte","limit_numeric":99.5},
+      {"parameter":"butyro_refractometer_reading","unit":"BR reading","basis":"at_40_c","operator":"range","lower_limit":40.0,"upper_limit":44.0},
+      {"parameter":"reichert_meissl_value","unit":"value","basis":"fat","operator":"gte","limit_numeric":24.0},
+      {"parameter":"polenske_value","unit":"value","basis":"fat","operator":"range","lower_limit":0.5,"upper_limit":2.0},
+      {"parameter":"free_fatty_acids","unit":"% as oleic acid","basis":"fat","operator":"lte","limit_numeric":2.0},
+      {"parameter":"iodine_value","unit":"value","basis":"fat","operator":"range","lower_limit":25.0,"upper_limit":38.0},
+      {"parameter":"saponification_value","unit":"value","basis":"fat","operator":"range","lower_limit":205.0,"upper_limit":235.0},
+      {"parameter":"baudouin_test","unit":"result","basis":"fat","operator":"eq","text_limit":"negative"},
+      {"parameter":"beta_sitosterol","unit":"presence","basis":"fat","operator":"eq","text_limit":"absent"},
+      {"parameter":"fatty_acid_composition","unit":"% total fatty acids","basis":"fat","operator":"table","source_document":"FSSAI Table 1"}
+    ]
+  },
+  {
+    "id":"fssai-2-1-8-ghee-2025",
+    "issuer":"FSSAI",
+    "document_title":"Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011",
+    "section":"2.1.8 Standard for Milk Fat Products",
+    "document_version":"Version 3",
+    "compendium_date":"2025-05-07",
+    "effective_date":null,
+    "source_revision_id":"G-S002",
+    "parameters":[
+      {"parameter":"moisture","unit":"% m/m","basis":"as_received","operator":"<=","limit_numeric":0.5},
+      {"parameter":"milk_fat","unit":"% m/m","basis":"as_received","operator":">=","limit_numeric":99.5},
+      {"parameter":"butyro_refractometer_reading","unit":"BR reading","basis":"at_40_c","operator":"range","lower_limit":40.0,"upper_limit":44.0},
+      {"parameter":"reichert_meissl_value","unit":"value","basis":"fat","operator":">=","limit_numeric":24.0},
+      {"parameter":"polenske_value","unit":"value","basis":"fat","operator":"range","lower_limit":0.5,"upper_limit":2.0},
+      {"parameter":"free_fatty_acids","unit":"% as oleic acid","basis":"fat","operator":"<=","limit_numeric":2.0},
+      {"parameter":"iodine_value","unit":"value","basis":"fat","operator":"range","lower_limit":25.0,"upper_limit":38.0},
+      {"parameter":"saponification_value","unit":"value","basis":"fat","operator":"range","lower_limit":205.0,"upper_limit":235.0},
+      {"parameter":"baudouin_test","unit":"result","basis":"fat","operator":"eq","text_limit":"negative"},
+      {"parameter":"beta_sitosterol","unit":"presence","basis":"fat","operator":"eq","text_limit":"absent"},
+      {"parameter":"fatty_acid_composition","unit":"% total fatty acids","basis":"fat","operator":"table","analytical_method":"GLC","requirements":[
+        {"fatty_acid":"C4:0 butyric","group":"saturated","lower_limit":1.0,"upper_limit":5.0},
+        {"fatty_acid":"C6:0 hexanoic/caproic","group":"saturated","lower_limit":0.5,"upper_limit":2.2},
+        {"fatty_acid":"C8:0 octanoic/caprylic","group":"saturated","lower_limit":0.4,"upper_limit":1.5},
+        {"fatty_acid":"C10:0 decanoic/capric","group":"saturated","lower_limit":0.8,"upper_limit":5.0},
+        {"fatty_acid":"C12:0 dodecanoic/lauric","group":"saturated","lower_limit":1.5,"upper_limit":4.0},
+        {"fatty_acid":"C14:0 tetradecanoic/myristic","group":"saturated","lower_limit":6.0,"upper_limit":13.0},
+        {"fatty_acid":"C16:0 hexadecanoic/palmitic","group":"saturated","lower_limit":22.0,"upper_limit":38.0},
+        {"fatty_acid":"C18:0 octadecanoic/stearic","group":"saturated","lower_limit":8.0,"upper_limit":19.0},
+        {"fatty_acid":"C16:1 cis-9 palmitoleic","group":"monounsaturated","lower_limit":0.9,"upper_limit":2.8},
+        {"fatty_acid":"C18:1 cis-9 oleic","group":"monounsaturated","lower_limit":19.0,"upper_limit":32.0},
+        {"fatty_acid":"C18:2 cis-9,12 linoleic","group":"polyunsaturated","lower_limit":0.5,"upper_limit":3.5},
+        {"fatty_acid":"C18:3 cis-9,12,15","group":"polyunsaturated","lower_limit":0.3,"upper_limit":1.0}
+      ]}
+    ],
+    "notes":"Peroxide value is not specified for ghee in this 2.1.8 composition table.",
+    "amendments":[
+      {
+        "title":"Food Safety and Standards (Food Products Standards and Food Additives) Sixth Amendment Regulations, 2021",
+        "gazette_date":"2021-12-27",
+        "effective_date":"2021-12-27",
+        "compliance_date":"2022-07-01",
+        "fatty_acid_composition_compliance_date":"2023-12-27",
+        "source_revision_id":"G-S003"
+      }
+    ]
+  }
+]

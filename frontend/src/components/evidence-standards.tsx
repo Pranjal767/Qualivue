@@ -1,3 +1,4 @@
+import { SourceLink } from './source-link'
 import { basisNames, categories, type StandardComparison } from '@/lib/api'
 import { Card } from '@/components/ui/primitives'
 
@@ -42,7 +43,7 @@ export function EvidenceStandards({ comparisons }: { comparisons: StandardCompar
           </div>
         </dl>
         <p className="text-sm">{item.explanation}</p>
-        <a href={item.reference.url} className="text-link text-sm">{item.reference.title} · {item.reference.locator}</a>
+        <SourceLink href={item.reference.url} className="text-link text-sm">{item.reference.title} · {item.reference.locator}</SourceLink>
       </section>)}
     </div>
   </Card>

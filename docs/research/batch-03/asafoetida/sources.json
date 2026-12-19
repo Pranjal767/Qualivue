@@ -1,0 +1,1925 @@
+[
+  {
+    "id": "AUTO-69460689014dd198",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/432897175",
+    "snippet": "zhihu.com https://www.zhihu.com › question 如何看待gin-vue-admin作者工作时间写开源项目？ - 知乎 如何看待gin-vue-admin作者工作时间写开源项目？ 如何看待gin-vue-admin作者为了，众多开源伸手党，为了用爱发电，用上班时间 …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:16.338675+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-84d41d523af01fd9",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/1893635708096329570",
+    "snippet": "zhihu.com https://www.zhihu.com › question 做个web服务器，gin框架和go-zero怎么选？ - 知乎 10 Apr, 2025 · 如果你使用过 fastapi springboot，你绝对不想用 gin 开发，这也是为什么这么多 java 开发者拒绝使用 golang 开发的原 …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:16.745348+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-770994d32cae0838",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/3826829320",
+    "snippet": "zhihu.com https://www.zhihu.com › question 基于golang的gin框架开发的Web项目，标准目录结构应该是怎样的？ 很多 Gin 项目出问题，往往是目录一开始就抄错了，后面业务一长起来，问题一起冒出来。 最常见的两种抄法，一种是把 Spring Boot …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:17.058721+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-60c200bb8ccbd8e0",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/636118134",
+    "snippet": "zhihu.com https://www.zhihu.com › question gin框架有什么好的练手项目？ - 知乎 go-gin-api 这是一个基于 Gin 的 API 框架，它提供了 WEB 界面一键安装的方式，让你可以快速启动一个开箱即用的 Go 项目。无论你 …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:17.359673+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-508aa94c0f013106",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/616556462",
+    "snippet": "zhihu.com https://www.zhihu.com › question gin框架项目结构怎么搭建最好？ - 知乎 比较常见的完整项目代码目录结构如下所示，为了方便开发项目，基于gin设计了一个工具，连接mysql后，可以一键生成下面目录和 …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "HTTP Error 403: Forbidden",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-50dc81e92a3b8130",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https:// www.youtube.com › watch",
+    "url": "https://www.youtube.com/watch?v=ebRFBGqeGWo",
+    "snippet": "youtube.com https:// www.youtube.com › watch zxcvbnm - YouTube 24 Jul, 2021 · The official YouTube channel for zxcvbnm, featuring music videos and audio tracks.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-50dc81e92a3b8130",
+            "AUTO-7eee9e2e911b3ee5",
+            "AUTO-94ddcd01ed9c9fa3"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-94ddcd01ed9c9fa3",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https:// www.youtube.com › watch",
+    "url": "https://www.youtube.com/watch?v=1sgfODcZm6s",
+    "snippet": "youtube.com https:// www.youtube.com › watch qwertzuiopasdfghjklyxcvbnm song - YouTube 10 Oct, 2019 · qwertzuiopasdfghjklyxcvbnmqwertzuiopasdfghjklyxcvbnm … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-50dc81e92a3b8130",
+            "AUTO-7eee9e2e911b3ee5",
+            "AUTO-94ddcd01ed9c9fa3"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-daccb41caa9d4d1d",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "streetslang.com",
+    "title": "streetslang.com https://streetslang.com › glossary › zxcvbnm",
+    "url": "https://streetslang.com/glossary/zxcvbnm",
+    "snippet": "streetslang.com https://streetslang.com › glossary › zxcvbnm Zxcvbnm Meaning ZXCVBNM is keyboard-smash slang used as a nonsense reaction, usually to show boredom, confusion, chaos, or that you have … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "streetslang.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-b2029a45dd8649da",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "learn.microsoft.com",
+    "title": "microsoft.com https://learn.microsoft.com › en-us › answers › questions › keyboard...",
+    "url": "https://learn.microsoft.com/en-us/answers/questions/4019963/keyboard-keeps-on-typing-zxcvbnm-when-ever-i-try-t",
+    "snippet": "microsoft.com https://learn.microsoft.com › en-us › answers › questions › keyboard... Keyboard keeps on typing “| ZXCVBNM <>?” when ever I try to type on … 16 May, 2024 · Hello, I ran into a problem with my keyboard and the problem is that whenever I type any of bottom row keys such as … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "learn.microsoft.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-62bd489c5823cccb",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.urbandictionary.com",
+    "title": "urbandictionary.com https://www. urbandictionary .com › define.php",
+    "url": "https://www.urbandictionary.com/define.php?term=zxcvbnm",
+    "snippet": "urbandictionary.com https://www. urbandictionary .com › define.php zxcvbnm - Urban Dictionary 4 Dec, 2018 · zxcvbnm: An instance of extraordinary boredom and curiosity that appears when one already has searched for what … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.urbandictionary.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-9d85f216ec3a7098",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https://www.youtube.com",
+    "url": "https://www.youtube.com/?gl=IN",
+    "snippet": "youtube.com https://www.youtube.com YouTube Enjoy the videos and music you love, upload original content and share it all with friends, family and the world on YouTube.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-0a763251fb742a81",
+            "AUTO-38b29aed5fbe04a0",
+            "AUTO-61967e823ed47e97",
+            "AUTO-790d3b34c5d64467",
+            "AUTO-7e33d4cf36df9658",
+            "AUTO-8c129120a4dfd39d",
+            "AUTO-9d85f216ec3a7098"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0a763251fb742a81",
+            "AUTO-1b457b06f6d96107",
+            "AUTO-38b29aed5fbe04a0",
+            "AUTO-61967e823ed47e97",
+            "AUTO-790d3b34c5d64467",
+            "AUTO-7e33d4cf36df9658",
+            "AUTO-8c129120a4dfd39d",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-9d85f216ec3a7098",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P019",
+            "TF-P021",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-aecffeb2e3018168",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https:// www.youtube.com",
+    "url": "https://www.youtube.com/",
+    "snippet": "youtube.com https:// www.youtube.com YouTube Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-1b457b06f6d96107",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P021",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0a763251fb742a81",
+            "AUTO-1b457b06f6d96107",
+            "AUTO-38b29aed5fbe04a0",
+            "AUTO-61967e823ed47e97",
+            "AUTO-790d3b34c5d64467",
+            "AUTO-7e33d4cf36df9658",
+            "AUTO-8c129120a4dfd39d",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-9d85f216ec3a7098",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P019",
+            "TF-P021",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-2b23b813332dfbe2",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "about.youtube",
+    "title": "about.youtube https://about. youtube",
+    "url": "https://about.youtube/",
+    "snippet": "about.youtube https://about. youtube About YouTube - YouTube YouTube's mission is to give everyone a voice and show them the world. Learn about our brand, community, careers and more.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "about.youtube",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-2b23b813332dfbe2",
+            "AUTO-470c96717fb8b89d",
+            "AUTO-e16ef8cea54efc35"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2b23b813332dfbe2",
+            "AUTO-470c96717fb8b89d",
+            "AUTO-e16ef8cea54efc35"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-1104342713bb4fff",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org › wiki › YouTube _( YouTube _channel)",
+    "url": "https://en.wikipedia.org/wiki/YouTube_(YouTube_channel)",
+    "snippet": "wikipedia.org https:// en.wikipedia.org › wiki › YouTube _( YouTube _channel) YouTube ( YouTube channel) - Wikipedia YouTube, formerly named YouTube Spotlight, [1] is the official YouTube channel for the American video-sharing platform of the …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-1104342713bb4fff",
+            "AUTO-916b5cd81bfae191"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-1104342713bb4fff",
+            "AUTO-916b5cd81bfae191"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-abe743ea3e738ae9",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "en.wikipedia.org",
+    "title": "wikipedia.org https:// en.wikipedia.org › wiki › YouTube",
+    "url": "https://en.wikipedia.org/wiki/YouTube",
+    "snippet": "wikipedia.org https:// en.wikipedia.org › wiki › YouTube YouTube - Wikipedia On November 13, 2006, YouTube was purchased by Google for 1.65 billion USD (equivalent to $ 2.44 billion in 2025). Google …",
+    "publication_date": "November 13, 2006",
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "en.wikipedia.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-abe743ea3e738ae9",
+            "AUTO-ff9ed245030d59c0"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-abe743ea3e738ae9",
+            "AUTO-ff9ed245030d59c0"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-c5c8a768b4cddfac",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.microsoft.com",
+    "title": "microsoft.com https://support.microsoft.com › en-us › windows",
+    "url": "https://support.microsoft.com/en-us/windows/how-to-get-help-in-windows-711b6492-0435-0038-8706-7c6b0feb200a",
+    "snippet": "microsoft.com https://support.microsoft.com › en-us › windows How to get help in Windows - Microsoft Support Here are a few different ways to find help for Windows Search for help - Enter a question or keywords in the search box on the … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.microsoft.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-2ed16e424e7d21cd",
+            "AUTO-57d92f8d0104bfee",
+            "AUTO-5873fd4b86edf092",
+            "AUTO-790f89fb4d4bd80c",
+            "AUTO-c5c8a768b4cddfac"
+          ],
+          "product_ids": [
+            "TF-P008",
+            "TF-P010",
+            "TF-P017",
+            "TF-P019",
+            "TF-P039"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2ed16e424e7d21cd",
+            "AUTO-57d92f8d0104bfee",
+            "AUTO-5873fd4b86edf092",
+            "AUTO-790f89fb4d4bd80c",
+            "AUTO-c5c8a768b4cddfac"
+          ],
+          "product_ids": [
+            "TF-P008",
+            "TF-P010",
+            "TF-P017",
+            "TF-P019",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-a32b5976d957eea2",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.microsoft.com",
+    "title": "microsoft.com https://support.microsoft.com › en-us › support › get-help › about-get-help",
+    "url": "https://support.microsoft.com/en-us/support/get-help/about-get-help",
+    "snippet": "microsoft.com https://support.microsoft.com › en-us › support › get-help › about-get-help About Get Help | Microsoft Support The Windows Get Help app is a centralized hub for accessing a wide range of resources, including tutorials, FAQs, community … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.microsoft.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-0b85807bc5078a35",
+            "AUTO-a32b5976d957eea2",
+            "AUTO-c5fd4d945309dee3"
+          ],
+          "product_ids": [
+            "TF-P017",
+            "TF-P018",
+            "TF-P019"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0b85807bc5078a35",
+            "AUTO-a32b5976d957eea2",
+            "AUTO-c5fd4d945309dee3"
+          ],
+          "product_ids": [
+            "TF-P017",
+            "TF-P018",
+            "TF-P019"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-6b7623e096fe9171",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.elevenforum.com",
+    "title": "elevenforum.com https://www.elevenforum.com",
+    "url": "https://www.elevenforum.com/t/change-start-menu-size-in-windows-11.47135",
+    "snippet": "elevenforum.com https://www.elevenforum.com Change Start Menu Size in Windows 11 | Windows 11 Forum 29 May, 2026 · This tutorial will show you how to change the size of the Start Menu for your account in Windows 11. The Start menu … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.elevenforum.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2cae572ef0c15924",
+            "AUTO-4acb9c5e18e194d0",
+            "AUTO-4d316f056f3d300b",
+            "AUTO-6243ea58adcabda3",
+            "AUTO-6b7623e096fe9171",
+            "AUTO-9855c12c91e03d7a",
+            "AUTO-9cf75881d73615e9",
+            "AUTO-e5ed838155febd6c"
+          ],
+          "product_ids": [
+            "TF-P008",
+            "TF-P018",
+            "TF-P019"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-9855c12c91e03d7a",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.elevenforum.com",
+    "title": "elevenforum.com https://www.elevenforum.com",
+    "url": "https://www.elevenforum.com/t/enable-or-disable-lock-screen-in-windows-11.1287",
+    "snippet": "elevenforum.com https://www.elevenforum.com Enable or Disable Lock Screen in Windows 11 11 Sept, 2021 · This tutorial will show you how to enable or disable the lock screen for all users in Windows 10 and Windows 11. The … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.elevenforum.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2cae572ef0c15924",
+            "AUTO-4acb9c5e18e194d0",
+            "AUTO-4d316f056f3d300b",
+            "AUTO-6243ea58adcabda3",
+            "AUTO-6b7623e096fe9171",
+            "AUTO-9855c12c91e03d7a",
+            "AUTO-9cf75881d73615e9",
+            "AUTO-e5ed838155febd6c"
+          ],
+          "product_ids": [
+            "TF-P008",
+            "TF-P018",
+            "TF-P019"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-a853b07ea10933bc",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.microsoft.com",
+    "title": "microsoft.com https://support.microsoft.com › ja-jp › support › get-help › about-get-help",
+    "url": "https://support.microsoft.com/ja-jp/support/get-help/about-get-help",
+    "snippet": "microsoft.com https://support.microsoft.com › ja-jp › support › get-help › about-get-help ヘルプについて | Microsoft Support Get Helpで問題を検索する方法 Windows 問い合わせアプリは、チュートリアル、FAQ、コミュニティ フォーラム、Microsoft サ … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.microsoft.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-1d83824cdc45319f",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https:// www.youtube.com › @ Thedesidude ss › featured",
+    "url": "https://www.youtube.com/@Thedesidudess/featured",
+    "snippet": "youtube.com https:// www.youtube.com › @ Thedesidude ss › featured Thedesidude - YouTube Welcome to Thedesidude - your source for hilarious comedy content! Join Thedesidudes as he brings you the funniest sketches, … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.668042+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-07a93a104112e9bb",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "desihub.sh",
+    "title": "desihub.sh https://desihub.sh › dmca",
+    "url": "https://desihub.sh/dmca",
+    "snippet": "desihub.sh https://desihub.sh › dmca DMCA Content Removal | Desihub Learn about Desihub's DMCA policy and how to submit a content removal request.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "desihub.sh",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-8a1d7dda925f8d50",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "manufacturer",
+    "source_classification": "manufacturer",
+    "classification_rationale": "Likely manufacturer-hosted or declared content; self-declared information.",
+    "organization": "the-dev432.itch.io",
+    "title": "itch.io https://the-dev432.itch.io",
+    "url": "https://the-dev432.itch.io/",
+    "snippet": "itch.io https://the-dev432.itch.io TheDevDude - itch.io FNAF but it was made in 24 hours from memory.... Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "the-dev432.itch.io",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-9355df25f4811351",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.instagram.com",
+    "title": "instagram.com https://www.instagram.com › popular › thedesidude",
+    "url": "https://www.instagram.com/popular/thedesidude",
+    "snippet": "instagram.com https://www.instagram.com › popular › thedesidude Thedesidude • 900+ reels on Instagram Born Devin Copeland, he released his debut solo album \"The Dude\" in 1998 and built a cult following with albums like \"Waiting to … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.instagram.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-fe410aa2fa2d0200",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.instagram.com",
+    "title": "instagram.com https://www.instagram.com › thedesidude ._",
+    "url": "https://www.instagram.com/thedesidude._",
+    "snippet": "instagram.com https://www.instagram.com › thedesidude ._ ᴊᴀʏᴇꜱʜ ᴄʜᴀᴜᴅʜᴀʀʏ (@ thedesidude ._) • Instagram photos and videos Follow thedesidude._ in the app to see their photos and videos. ~कृष्णाय वासुदेवाय हरये परमात्मने। 🕉️273 followers · 298 … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Asafoetida\" OR \"hing\" OR \"asafoetida\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.instagram.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-c10f080964d69ceb",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Therapeutic effects of Asafoetida (<i>Ferula foetida</i> oleo-gum-resin) on lung function tests, clinical symptoms, and blood parameters in asthmatic patients.",
+    "url": "https://doi.org/10.22038/ajp.2025.26965",
+    "snippet": "<h4>Objective</h4>Asthma is a common chronic disease with a wide global prevalence. In this disease, airway inflammation causes multiple attacks of wheezing. Treatment of asthma with chemical drugs has many complications. Therefore, researchers have recently focused on the use of medicinal plants for the treatment of asthma. So, the present study investigates the therapeutic effects of Asafoetida (<i>Ferula foetida</i> oleo-gum-resin) on asthma.<h4>Materials and methods</h4>The present study was done in two groups of stable severe asthmatic patients: one group was treated with Asafoetida (n=39, 300 mg capsules daily, oral) and the other with placebo (n=35, 300 mg capsules daily, oral) for one month. Respiratory symptoms, pulmonary function tests (PFT), Asthma control test (ACT) score, total and differential blood cell counts, and blood biochemical factors, were examined before and at the end of the 30-day treatment with asafoetida or placebo consumption.<h4>Results</h4>The results indicated no statistically significant difference in the incidence of complications between the two groups. The mean ACT score in the both treated groups one month after initiation of the treatment was significantly increased compared to baseline (p<0.001 for both cases). The percent change of ACT score was significantly higher in the asafoetida group compared to the placebo group (p<0.05). Treatment with asafoetida also significantly improved wheezing (p<0.001) and decreased forced vital capacity (FVC) (p<0.001). Consumption of asafoetida did not affect serum lactate dehydrogenase (LDH) level or serum leukocyte level.<h4>Conclusion</h4>According to these results, treatment with asafoetida improved respiratory symptoms and ACT score in patients with stable severe asthma. However, further clini",
+    "publication_date": "2026-01-01",
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Asafoetida\" \"hing\" \"asafoetida\"",
+    "matched_queries": [
+      "\"Asafoetida\" \"hing\" \"asafoetida\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Asafoetida."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-3f4b990ec9215dc5",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Synergistic effects of <i>Ferula asafoetida</i> extract and condensed tannins from raisin pomace on <i>in vitro</i> cecal fermentation kinetics and nutrient digestibility in horses.",
+    "url": "https://doi.org/10.14202/vetworld.2026.905-919",
+    "snippet": "<h4>Background and aim</h4>The equine hindgut depends on microbial fermentation for efficient nutrient utilization but remains vulnerable to dysbiosis, hindgut acidosis, and suboptimal fiber digestion. Growing restrictions on antibiotic and synthetic feed additives have increased interest in natural phytogenic compounds. Medicinal plant extracts and condensed tannins are promising candidates to modulate microbial activity, improve fermentation efficiency, and enhance nutrient digestibility. This study aimed to investigate the individual and combined effects of hydroalcoholic extract of <i>Ferula asafoetida</i> and condensed tannins extracted from raisin pomace on equine cecal fermentation parameters and nutrient utilization using <i>in vitro</i> gas production and batch culture techniques.<h4>Materials and methods</h4>A 2 × 2 factorial <i>in vitro</i> design was used with four treatments: control (C; basal diet only), <i>F. asafoetida</i> extract (A; 30 mg), condensed tannins from raisin pomace (G; 50 mg), and their combination (A × G). Fecal inoculum was collected from four healthy 14-month-old Arabian geldings adapted for 14 days to a forage-based maintenance diet. Fermentation kinetics were evaluated over 120 h using the <i>in vitro</i> gas production technique and fitted to the Gompertz model. Parallel batch cultures measured pH, ammonia-nitrogen (NH<sub>3</sub>-N), and apparent disappearances of dry matter (DM), crude protein (CP), acid detergent fiber (ADF), and neutral detergent fiber (NDF). Data were analyzed using PROC GLM in SAS with Tukey-Kramer post-hoc tests (p < 0.05).<h4>Results</h4>Cumulative gas production at 120 h was significantly higher in G (340.5 mL) and A × G (340.3 mL) than in C (228.8 mL) (p < 0.01), with faster fermentation rates and shorter la",
+    "publication_date": "2026-03-13",
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Asafoetida\" \"hing\" \"asafoetida\"",
+    "matched_queries": [
+      "\"Asafoetida\" \"hing\" \"asafoetida\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Asafoetida."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-7060802b585c31f9",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Osteo-inductive potential of homoeopathy potencies of Asafoetida on multipotent mesenchymal stem cells in vitro.",
+    "url": "https://doi.org/10.1007/s13205-025-04245-1",
+    "snippet": "The musculoskeletal system is the main framework of the human system. Poor osteogenesis is related to poor diet, improper exercise, autoimmune diseases, or age-related conditions. This tends to compromise the quality of human life, especially gait and mobility. Calcium, magnesium, and vitamin D supplements are the prescriptions that address the issues above. Moreover, various natural products in alternative medicines have also been found to have applications in improving bone health. One such finding in our study is the homeopathy potency of Asafoetida, 200CH, which has exhibited a promising osteo-inductive potential in vitro for murine multipotent mesenchymal stem cell line C3H10T1/2. <i>Ferula asafoetida</i> is otherwise a known herb for addressing gastric issues. In this work, the homoeopathy clinician (first author) first repurposed the <i>F. asafoetida</i> potency (dilution) to ameliorate bone disorders such as avascular necrosis and loose body dissolution. Following clinical success, we have proven the osteo-inductive properties of this particular homoeopathy potency of the drug in vitro. Most importantly, the osteo-inductive (osteogenesis) properties of homoeopathy potency 200CH are more pronounced than the native compound combinations in the Mother tincture (Q) of the drug. This homoeopathy drug, hence, can be used for treating osteoarthritis alone or else as an adjuvant with conventional treatment.<h4>Supplementary information</h4>The online version contains supplementary material available at 10.1007/s13205-025-04245-1.",
+    "publication_date": "2025-04-12",
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Asafoetida\" \"hing\" \"asafoetida\"",
+    "matched_queries": [
+      "\"Asafoetida\" \"hing\" \"asafoetida\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Asafoetida."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-a19b6e0d87bfb363",
+    "product_id": "TF-P019",
+    "product_name": "Asafoetida",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Asafoetida gum-wrapped ZnO nanoparticles: Synthesis, characterization, and anticancer potential against gastric carcinoma.",
+    "url": "https://doi.org/10.1016/j.ijbiomac.2025.147597",
+    "snippet": "In recent years, gastric cancer was the fifth most prevalent cancer worldwide and responsible for thousands of deaths worldwide. Despite advances in early detection and treatment, high mortality rates persist due to resistance to conventional chemotherapy and disease recurrence. Green-synthesized zinc oxide nanoparticles (ZnO NPs) have arisen as promising candidates for anticancer therapy because of their biocompatibility and targeted cytotoxicity. This study presents a cost-effective, green synthesis of ZnO NPs using asafoetida gum as a stabilizing agent. The chemical composition of asafoetida gum was analyzed using gas chromatography/mass spectrometry (GC/MS).GC/MS analysis found the principal constituents of asafoetida gum as follows: cis-4-Decenal (92.8 %), 2-Methoxy-4-vinylphenol (91.6 %), 2-Decenal (E) (89.5 %), 10,12-Octadecadiynoic acid (84.6 %), 8-epi-gamma-eudesmol (81.3 %), and Eudesma-5,11(13)-dien-8,12-olide (80.2 %).The resulting AS-ZnO NPs, with a quasi-spherical morphology and an average size of 98.42 nm, appeared as a milky-white powder. Cytotoxicity analysis (MTT assay) demonstrated that AS-ZnO NPs significantly decreased the viability of human gastric cancer (AGS) cells at 100 μg/mL, while exhibiting no cytotoxicity in normal mouse embryonic fibroblast (NIH3T3) cells. The anticancer activity was linked to increased production of reactive oxygen species (ROS), which produces mitochondrial dysfunction and nuclear damage, as confirmed by ROS assays, mitochondrial membrane potential analysis, and DAPI staining. Apoptotic evaluation by acridine orange/ethidium bromide (AO/EtBr) staining and flow cytometry further corroborated that AS-ZnO NPs induced apoptosis in AGS cells. The double staining of Annexin V / FITC revealed both apoptotic and necrotic cell de",
+    "publication_date": "2025-09-10",
+    "retrieved_at": "2026-12-18T20:43:18.669032+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Asafoetida\" \"hing\" \"asafoetida\"",
+    "matched_queries": [
+      "\"Asafoetida\" \"hing\" \"asafoetida\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: Asafoetida."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

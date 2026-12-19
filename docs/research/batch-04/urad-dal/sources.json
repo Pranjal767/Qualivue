@@ -1,0 +1,1608 @@
+[
+  {
+    "id": "AUTO-280c4e2a1d494095",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "www.cmkamal.up.gov.in",
+    "title": "up.gov.in http://www.cmkamal.up.gov.in › Default.aspx",
+    "url": "http://www.cmkamal.up.gov.in/Default.aspx",
+    "snippet": "up.gov.in http://www.cmkamal.up.gov.in › Default.aspx मुख्य पृष्ठ — CM-KAMAL महिलाओं के स्वावलंबन की नई पहल आधार eKYC से पूरी तरह काग़ज़-रहित ऑनलाइन पंजीकरण।",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:05.972643+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.cmkamal.up.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-7fb4c13275488e3b",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "www.cmkamal.up.gov.in",
+    "title": "up.gov.in http://www.cmkamal.up.gov.in › Account › Login.aspx",
+    "url": "http://www.cmkamal.up.gov.in/Account/Login.aspx",
+    "snippet": "up.gov.in http://www.cmkamal.up.gov.in › Account › Login.aspx अधिकारी लॉगिन — CM-KAMAL © 2026 CM-KAMAL Yojana Portal | उत्तर प्रदेश सरकार गोपनीयता नीति · नियम एवं शर्तें ...",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:06.747251+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.cmkamal.up.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-5301d3ff06ab9c72",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "cmkamalyojanaa.com",
+    "title": "cmkamalyojanaa.com https://cmkamalyojanaa.com",
+    "url": "https://cmkamalyojanaa.com/",
+    "snippet": "cmkamalyojanaa.com https://cmkamalyojanaa.com CM KAMAL YOJANA - सीएम कमल योजना — स्वावलंबन एवं … CM Kamal Yojana (cmkamalyojanaa.com) एक स्वतंत्र सूचना वेबसाइट है, जिसका किसी भी सरकारी विभाग या …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:07.166444+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "fssai_standards",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") FSSAI standards regulations amendments",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") FSSAI standards regulations amendments"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "retrieval_error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "fetch_error",
+      "review_basis": "The prior retrieval attempt failed; no source-page content is available for relevance verification.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cmkamalyojanaa.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-0a763251fb742a81",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https://www.youtube.com",
+    "url": "https://www.youtube.com/?gl=IN",
+    "snippet": "youtube.com https://www.youtube.com YouTube Enjoy the videos and music you love, upload original content and share it all with friends, family and the world on YouTube.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-0a763251fb742a81",
+            "AUTO-38b29aed5fbe04a0",
+            "AUTO-61967e823ed47e97",
+            "AUTO-790d3b34c5d64467",
+            "AUTO-7e33d4cf36df9658",
+            "AUTO-8c129120a4dfd39d",
+            "AUTO-9d85f216ec3a7098"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0a763251fb742a81",
+            "AUTO-1b457b06f6d96107",
+            "AUTO-38b29aed5fbe04a0",
+            "AUTO-61967e823ed47e97",
+            "AUTO-790d3b34c5d64467",
+            "AUTO-7e33d4cf36df9658",
+            "AUTO-8c129120a4dfd39d",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-9d85f216ec3a7098",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P019",
+            "TF-P021",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-9d69e1939f3091be",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.youtube.com",
+    "title": "youtube.com https:// www.youtube.com",
+    "url": "https://www.youtube.com/",
+    "snippet": "youtube.com https:// www.youtube.com YouTube Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-1b457b06f6d96107",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P021",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-0a763251fb742a81",
+            "AUTO-1b457b06f6d96107",
+            "AUTO-38b29aed5fbe04a0",
+            "AUTO-61967e823ed47e97",
+            "AUTO-790d3b34c5d64467",
+            "AUTO-7e33d4cf36df9658",
+            "AUTO-8c129120a4dfd39d",
+            "AUTO-9d69e1939f3091be",
+            "AUTO-9d85f216ec3a7098",
+            "AUTO-aecffeb2e3018168",
+            "AUTO-b592b651f093ed82"
+          ],
+          "product_ids": [
+            "TF-P007",
+            "TF-P010",
+            "TF-P012",
+            "TF-P019",
+            "TF-P021",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-1450f555464566d5",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "studio.youtube.com",
+    "title": "youtube.com https://studio. youtube .com",
+    "url": "https://studio.youtube.com/",
+    "snippet": "youtube.com https://studio. youtube .com YouTube Share your videos with friends, family, and the world.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "studio.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-ea7c78504f183fc0",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "music.youtube.com",
+    "title": "youtube.com https:// music.youtube.com › channel",
+    "url": "https://music.youtube.com/channel/UCBR8-60-B28hp2BmDPdntcQ",
+    "snippet": "youtube.com https:// music.youtube.com › channel YouTube 12 Sept, 2024 · Celebrate 50 years of Hip-Hop with 50 Deep Playlist • YouTube • 1.1M views Synth sensations Playlist • YouTube • …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "music.youtube.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-e16ef8cea54efc35",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "about.youtube",
+    "title": "about.youtube https://about. youtube",
+    "url": "https://about.youtube/",
+    "snippet": "about.youtube https://about. youtube About YouTube - YouTube YouTube's mission is to give everyone a voice and show them the world. Learn about our brand, community, careers and more.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "adulteration_contaminants",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") adulteration contaminants quality India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "about.youtube",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-2b23b813332dfbe2",
+            "AUTO-470c96717fb8b89d",
+            "AUTO-e16ef8cea54efc35"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-2b23b813332dfbe2",
+            "AUTO-470c96717fb8b89d",
+            "AUTO-e16ef8cea54efc35"
+          ],
+          "product_ids": [
+            "TF-P019",
+            "TF-P025",
+            "TF-P026"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-c19fc10155621f83",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "github.com",
+    "title": "github.com https://github.com › Insta-Info-Bot",
+    "url": "https://github.com/Anon4You/Insta-Info-Bot",
+    "snippet": "github.com https://github.com › Insta-Info-Bot GitHub - Anon4You/Insta-Info-Bot: Telegram bot that fetches detailed ... Insta-Info-Bot is a Telegram bot that allows users to fetch detailed information about any public Instagram profile. By simply sending … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "github.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-66458c22345c5402",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "github.com",
+    "title": "github.com https://github.com › rahul-codes-insta › better-tab",
+    "url": "https://github.com/rahul-codes-insta/better-tab",
+    "snippet": "github.com https://github.com › rahul-codes-insta › better-tab GitHub - rahul-codes-insta/better-tab: BetterTab: a calm, TV-style new ... 8 Dec, 2026 · Code cursoragent and rahul-codes-insta Set the release version to 1.0.1 1d36196 · 3 days ago 36 Commits",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "github.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-93b2272dff537bed",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/609212308",
+    "snippet": "zhihu.com https://www.zhihu.com › question 大疆，gopro，insta360怎么选？ - 知乎 28 Jun, 2023 · 其实主要看自己需求，比如是要全景还是不是全景的，比如insta 360 配备了是前后两个鱼眼镜头，录出来的视频就是 … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-aa58dd8b3c81de68",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.zhihu.com",
+    "title": "zhihu.com https://www.zhihu.com › question",
+    "url": "https://www.zhihu.com/question/9491690562",
+    "snippet": "zhihu.com https://www.zhihu.com › question 有人用PR剪辑insta 360全景视频吗？或者说就应该用360的insta studio … 有人用PR剪辑insta 360全景视频吗？ 或者说就应该用360的insta studio剪辑？ 入手了一个insta 360 x4，但是使用pr剪辑遇到了坎： … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.zhihu.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-00eb2fec4daafe97",
+            "AUTO-0740c9c40b3567e7",
+            "AUTO-07c845768a2bb87b",
+            "AUTO-08fe907136104c39",
+            "AUTO-2475f1fce48aa689",
+            "AUTO-2836f44dc2c4bee0",
+            "AUTO-2a4c394dd73c36e4",
+            "AUTO-2a91030ece5d5b5a",
+            "AUTO-328ad9ab10b1840d",
+            "AUTO-41dc1293afe37f4d",
+            "AUTO-42176d0792dc82ff",
+            "AUTO-49025e62edb30de4",
+            "AUTO-508aa94c0f013106",
+            "AUTO-555ab65a5191654e",
+            "AUTO-57fcb8b4093e3cd1",
+            "AUTO-599c96f04296489c",
+            "AUTO-59e5da45bd25596c",
+            "AUTO-60c200bb8ccbd8e0",
+            "AUTO-649425e80a2a875f",
+            "AUTO-6686ee24f09faa73",
+            "AUTO-66fcdc6999d68216",
+            "AUTO-6859a85783729248",
+            "AUTO-69460689014dd198",
+            "AUTO-70771864179b3103",
+            "AUTO-744533e4c23d3eb8",
+            "AUTO-770994d32cae0838",
+            "AUTO-7a7c4dbf3de6a94a",
+            "AUTO-83e429e10825ff9b",
+            "AUTO-84d41d523af01fd9",
+            "AUTO-882d0c0c2454b71b",
+            "AUTO-8a2993ff201c80e2",
+            "AUTO-8e3257968c9d28a3",
+            "AUTO-93b2272dff537bed",
+            "AUTO-9ec97df7922e9b0c",
+            "AUTO-a05b1e22d99989f0",
+            "AUTO-aa58dd8b3c81de68",
+            "AUTO-b934ae31b5275bda",
+            "AUTO-ba1fc33bb6c9ff44",
+            "AUTO-c18164789b7dcead",
+            "AUTO-c256e49137832ee3",
+            "AUTO-ce04cbc5d89ac270",
+            "AUTO-d9f85838e51fa950",
+            "AUTO-e5ca334592d7ce06",
+            "AUTO-f797099c49991794",
+            "AUTO-fdbfcd76adac3a32"
+          ],
+          "product_ids": [
+            "TF-P001",
+            "TF-P007",
+            "TF-P008",
+            "TF-P010",
+            "TF-P012",
+            "TF-P017",
+            "TF-P019",
+            "TF-P024",
+            "TF-P025",
+            "TF-P026",
+            "TF-P027",
+            "TF-P034",
+            "TF-P039"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-3ef1b6159e69e6d1",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "support.google.com",
+    "title": "google.com https://support.google.com › chromeosflex › answer",
+    "url": "https://support.google.com/chromeosflex/answer/11552529?hl=en",
+    "snippet": "google.com https://support.google.com › chromeosflex › answer Prepare for installation - ChromeOS Flex Help Windows, Mac, or Linux device to install ChromeOS Flex on—your target device Google only guarantees ChromeOS Flex … Read more",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158352+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "laboratory_reports",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") laboratory testing report results India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "support.google.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-f7a8e8d917a79104",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "web.whatsapp.com",
+    "title": "whatsapp.com https:// web . whatsapp .com",
+    "url": "https://web.whatsapp.com/",
+    "snippet": "whatsapp.com https:// web . whatsapp .com WhatsApp Web Log in to WhatsApp Web for simple, reliable and private messaging on your desktop. Send and receive messages and files with …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158860+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "web.whatsapp.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-4528331052973865",
+            "AUTO-f7a8e8d917a79104"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-4528331052973865",
+            "AUTO-f7a8e8d917a79104"
+          ],
+          "product_ids": [
+            "TF-P009",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-94e5d41ccd8df52c",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.whatsapp.com",
+    "title": "whatsapp.com https:// www.whatsapp.com",
+    "url": "https://www.whatsapp.com/",
+    "snippet": "whatsapp.com https:// www.whatsapp.com WhatsApp | Secure and Reliable Free Private Messaging and Calling Use WhatsApp Messenger to stay in touch with friends and family. WhatsApp is free and offers simple, secure, reliable messaging …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158860+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.whatsapp.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-9cb5a3f3e1000c72",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.whatsapp.com",
+    "title": "whatsapp.com https:// www.whatsapp.com › download",
+    "url": "https://www.whatsapp.com/download",
+    "snippet": "whatsapp.com https:// www.whatsapp.com › download Download WhatsApp Download WhatsApp on your mobile device, tablet or desktop and stay connected with reliable private messaging and calling. …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158860+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.whatsapp.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-d4ccfe053571360c",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "wa.me",
+    "title": "wa.me https://wa.me",
+    "url": "https://wa.me/",
+    "snippet": "wa.me https://wa.me HOUSAB - WhatsApp Hosted by WhatsApp 2026 © WhatsApp LLC Privacy & Terms",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158860+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "wa.me",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-dd2ba903648f4551",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "faq.whatsapp.com",
+    "title": "whatsapp.com https://faq. whatsapp .com",
+    "url": "https://faq.whatsapp.com/497209988909970",
+    "snippet": "whatsapp.com https://faq. whatsapp .com Get Started | WhatsApp Help Center To use WhatsApp Web , you must install WhatsApp on a phone with an active phone number and then link your devices.",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158860+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "government_enforcement",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") government FSSAI enforcement recall testing India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "faq.whatsapp.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-862283737d5243f4",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "cmkamal.up.gov.in",
+    "title": "up.gov.in https:// cmkamal .up.gov.in › Default.aspx",
+    "url": "https://cmkamal.up.gov.in/Default.aspx",
+    "snippet": "up.gov.in https:// cmkamal .up.gov.in › Default.aspx मुख्य पृष्ठ — CM - KAMAL महिलाओं के स्वावलंबन की नई पहल आधार eKYC से पूरी तरह काग़ज़-रहित ऑनलाइन पंजीकरण। स्वयं आवेदन …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158860+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cmkamal.up.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-4eab740f529135c9",
+            "AUTO-862283737d5243f4",
+            "AUTO-a14639435192912f"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-4eab740f529135c9",
+            "AUTO-862283737d5243f4",
+            "AUTO-a14639435192912f"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-7d49ccf7e1b417d0",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "official",
+    "source_classification": "official",
+    "classification_rationale": "Government or accreditation-domain URL; record and applicability require review.",
+    "organization": "www.cmkamal.up.gov.in",
+    "title": "up.gov.in http://www. cmkamal .up.gov.in",
+    "url": "http://www.cmkamal.up.gov.in/",
+    "snippet": "up.gov.in http://www. cmkamal .up.gov.in मुख्य पृष्ठ — CM - KAMAL 4 days ago · © 2026 CM-KAMAL Yojana Portal | उत्तर प्रदेश सरकार गोपनीयता नीति · नियम एवं शर्तें · सुगम्यता · …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.158860+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.cmkamal.up.gov.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-28d92337bb911472",
+            "AUTO-7d49ccf7e1b417d0",
+            "AUTO-a3d0db727025e776"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-28d92337bb911472",
+            "AUTO-7d49ccf7e1b417d0",
+            "AUTO-a3d0db727025e776"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-5c64ad38ac413aa9",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "cm-kamal.com",
+    "title": "cm-kamal.com https:// cm - kamal .com",
+    "url": "https://cm-kamal.com/",
+    "snippet": "cm-kamal.com https:// cm - kamal .com CM - KAMAL – सीएम कमल योजना 2026, ऑनलाइन आवेदन CM-KAMAL सीएम कमल योजना 2026 की जानकारी। जानें ₹10,000 की सहायता, पात्रता, जरूरी दस्तावेज, …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.159167+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cm-kamal.com",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-5c64ad38ac413aa9",
+            "AUTO-6e14aefdb05e4bfb"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-5c64ad38ac413aa9",
+            "AUTO-6e14aefdb05e4bfb"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-b836313c20076448",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "www.cm-kamal.up.in",
+    "title": "up.in https://www. cm - kamal .up.in",
+    "url": "https://www.cm-kamal.up.in/",
+    "snippet": "up.in https://www. cm - kamal .up.in CM Kamal Yojana 2027 Website ( cm kamal .up.gov.in) Welcome to UP CM Kamal Yojana 2027 Portal – your trusted source for the latest updates on news, online apply, last date, …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.159167+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "www.cm-kamal.up.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-b836313c20076448",
+            "AUTO-d44f142a4ba5e79e"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-b836313c20076448",
+            "AUTO-d44f142a4ba5e79e"
+          ],
+          "product_ids": [
+            "TF-P010",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-881cd18dc4012c80",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "news",
+    "source_classification": "news",
+    "classification_rationale": "Unclassified public result; retained as a secondary/news lead for human review.",
+    "organization": "cmkamalup.up.in",
+    "title": "up.in https:// cmkamal up.up.in",
+    "url": "https://cmkamalup.up.in/",
+    "snippet": "up.in https:// cmkamal up.up.in CM Kamal UP - Kamal Yojana Up 1 day ago · ★ CM Kamal Yojana UP ★ Cmkamal.up.gov.in CM Kamal Yojna ★ Cmkamal.up.gov.in CM Kamal Yojana 2026 Online …",
+    "publication_date": null,
+    "retrieved_at": "2026-12-18T20:44:08.159167+00:00",
+    "provider": "Bing public search page",
+    "search_topic": "scientific_studies",
+    "search_query": "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India",
+    "matched_queries": [
+      "(\"Urad dal\" OR \"urad dal\" OR \"black gram\") scientific study analysis food safety India"
+    ],
+    "product_match": {
+      "confidence": "low",
+      "rationale": "Query is product-specific but result text lacks a direct product match."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "cmkamalup.up.in",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NO_DATE_RECORDED_NOT_INFERRED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": [
+        {
+          "type": "same_canonical_source_url",
+          "record_ids": [
+            "AUTO-881cd18dc4012c80",
+            "AUTO-9a44b70fc661beba"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "retained_by_product_association; verify applicability separately"
+        },
+        {
+          "type": "exact_normalized_search_title",
+          "record_ids": [
+            "AUTO-881cd18dc4012c80",
+            "AUTO-9a44b70fc661beba"
+          ],
+          "product_ids": [
+            "TF-P021",
+            "TF-P025"
+          ],
+          "disposition": "possible duplicate article only; title match is not proof"
+        }
+      ]
+    }
+  },
+  {
+    "id": "AUTO-a567f07f2a516162",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Epidemiological Investigation of Food Poisoning in a Mass Gathering.",
+    "url": "https://doi.org/10.4103/ijcm.ijcm_444_23",
+    "snippet": "Mass gatherings, frequently organized during festivals, put a strain on the local administration and are always a threat for an outbreak of diseases (communicable/foodborne/waterborne). This study was done to assess approaches to an outbreak of food poisoning which occurred during a mass gathering. This is a cross-sectional study in which interview-based data of items consumed during the feast and symptoms suffered by the participants were collected. Attack rates were calculated, and significance of association was ascertained between food items consumed and development of symptoms. Inspection of the cooking area was done keeping in mind the possible sources of contamination. 277 persons were interviewed, and 180 individuals were identified as cases. The mean age in years was 23.6 (standard deviation 14.1). There were 163 (58.8%) females and 114 (41.2%) males. Epidemic curve showed a classic pattern of point source outbreak. Patients had vomiting (79.44%), pain abdomen (97.22%), and diarrhea (93.33%) with pain abdomen being the most common symptom. The odds ratio calculated was significant for Aloo Chhole 2.70 (confidence interval [CI] 1.28-5.71), Urad Dal 2.80 (CI 1.42-5.50), and Chane ka Choliya 2.08 (CI 1.22-3.53). A good approach toward outbreak investigation can lead to finding out the factors leading to the outbreak. The factors responsible can be prevented in future similar events preventing morbidity and sometimes mortality. An epidemiological approach to an outbreak of food poisoning in a mass gathering is discussed.",
+    "publication_date": "2025-11-10",
+    "retrieved_at": "2026-12-18T20:44:08.159167+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Urad dal\" \"urad dal\" \"black gram\"",
+    "matched_queries": [
+      "\"Urad dal\" \"urad dal\" \"black gram\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Urad dal."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-72ac57689784fb46",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Solid-State Fermentation of Black Gram: Improvement of Protein Digestibility and Functional Properties for Composite Flour Applications.",
+    "url": "https://doi.org/10.3390/foods15142559",
+    "snippet": "This study evaluated the effect of solid-state fermentation (SSF) using <i>Aspergillus awamori</i> on the nutritional, functional, antioxidant, structural, and protein-digestibility properties of black gram (<i>Vigna mungo</i>) flour and its application in wheat-based composite flour. Black gram was fermented for 0-12 days, and the 6-day fermented sample was selected for flour fortification based on improved nutritional and functional responses. SSF reduced tannin and phytic acid contents while increasing total phenolic content from 2.69 to 3.37 mg GAE/g, total flavonoid content from 0.83 to 1.65 mg QE/g, and DPPH radical-scavenging activity from 2.13 to 4.09 mg AAE/g by day 6. Protein content increased from 24.14% to 27.11%, and in vitro protein digestibility improved from 70.86% to 82.89%. Total amino acid content also increased from 88.71 to 98.24 g/100 g protein by day 6, followed by a decline during prolonged fermentation. Mineral contents, including iron, zinc, and calcium, were also improved after fermentation. Incorporation of 6-day fermented black gram flour into wheat flour enhanced the protein, crude fiber, water-holding capacity, oil-holding capacity, and in vitro protein digestibility of the composite flour. Overall, SSF with <i>A. awamori</i> improved the nutritional and functional quality of black gram and demonstrated its potential as a protein-rich ingredient for fortified cereal-legume composite flour development.",
+    "publication_date": "2026-07-21",
+    "retrieved_at": "2026-12-18T20:44:08.159167+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Urad dal\" \"urad dal\" \"black gram\"",
+    "matched_queries": [
+      "\"Urad dal\" \"urad dal\" \"black gram\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: black gram."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-63c867383c09c095",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Microscopic appearances of commonly implanted food particles.",
+    "url": "https://doi.org/10.4103/jomfp.jomfp_117_21",
+    "snippet": "<h4>Background</h4>Pathologists come across various structures in the microscopic sections that are unrelated to the tissues. Artifacts can occur in the tissue from the time the area is prepared for biopsy, during fixation, grossing, processing, sectioning and staining of the specimen. Food substances may get entrapped into the oral tissues and can lead to misdiagnosis. The aim of this study was to observe the microscopic appearances of commonly implanted food particles.<h4>Methods</h4>Fourteen food samples were procured from a local market in Chennai, India. This included guava, chilli, chickpeas, channa dal (split chickpeas), cucumber, brinjal, carrot, capsicum, cabbage and urad dal and brown chickpea. The food samples were fixed in 10% formalin for 24 h and were subsequently processed. Hematoxylin and eosin staining was performed, and the sections were observed under the microscope.<h4>Results</h4>Each specimen revealed unique, distinct histology of each food type. Channa dal microscopically in hematoxylin- and eosin-stained sections revealed round-to-oval structures with central pale eosinophilic lobulation. Capsicum showed round-to-polygonal structures of different shapes and sizes with clear central areas. Urad dal microscopically showed cluster of 5-6 eosinophilic structures separated by regular partitions.<h4>Conclusion</h4>It is important to study the microscopic appearances of commonly implanted food particles to prevent any diagnostic dilemmas. Further studies are required involving various other food particles and their microscopic appearances.",
+    "publication_date": "2022-07-01",
+    "retrieved_at": "2026-12-18T20:44:08.159167+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Urad dal\" \"urad dal\" \"black gram\"",
+    "matched_queries": [
+      "\"Urad dal\" \"urad dal\" \"black gram\""
+    ],
+    "product_match": {
+      "confidence": "medium",
+      "rationale": "Product name or alias appears in snippet: Urad dal."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  },
+  {
+    "id": "AUTO-58a17514dfbb0198",
+    "product_id": "TF-P025",
+    "product_name": "Urad dal",
+    "source_type": "scientific",
+    "source_classification": "scientific",
+    "classification_rationale": "Indexed scientific or journal source; article itself still requires review.",
+    "organization": "doi.org",
+    "title": "Validation and fine mapping of qVmunBr6.2 locus reveal a gene encoding hevamine-A, a defense protein with chitinase activity, is associated with bruchid (Callosobruchus maculatus) resistance in black gram (Vigna mungo).",
+    "url": "https://doi.org/10.1038/s41598-026-40341-9",
+    "snippet": "Callosobruchus maculatus (cowpea weevil) is an insect pest that causes significant yield loss in cultivated black gram (Vigna mungo var. mungo) during storage. A previous study showed that seed resistance to C. maculatus in wild black gram (V. mungo var. silvestris) accession 'TC2210' is controlled by two linked QTLs, qVmunBr6.1 and qVmunBr6.2. However, none of these QTL have been validated, and the molecular basis of these QTLs is not yet known. The objectives of this study are to validate qVmunBr6.2 and identify candidate gene(s) for bruchid resistance at this locus using wild black gram accession 'TVNu1076' as the source of resistance. QTL mapping using an F<sub>2</sub> population of the cross 'Chai Nat 80' (cultivated black gram) × TVNu1076 showed that qVmunBr6.2 controls the resistance in TVNu1076. Fine mapping using a large F<sub>2:3</sub> population of 1,144 plants located the qVmunBr6.2 to the marker interval VmBru-SSR74 and VmBru-SSR98. The markers VmBru-SSR74 and VmBru-SSR98 corresponded to a genome region of 9.27 Kb containing two genes including VmunHev encoding hevamine-A, a known enzyme involved biotic stress resistance. Compared with the wild black gram TVNu1076, sequence alignment of VmunHev revealed two one-base pair substitutions that cause amino acid changes in hevamine-A in the cultivated black grams. Gene expression analysis revealed that VmunHev expressed in the seeds. These results showed that VmunHev is a strong candidate gene conferring seed resistance to C. maculatus in wild black gram. The results present in this study provide insight into the genetic basis of C. maculatus resistance in wild black gram.",
+    "publication_date": "2026-02-18",
+    "retrieved_at": "2026-12-18T20:44:08.159167+00:00",
+    "provider": "Europe PMC",
+    "search_topic": "scientific_studies",
+    "search_query": "\"Urad dal\" \"urad dal\" \"black gram\"",
+    "matched_queries": [
+      "\"Urad dal\" \"urad dal\" \"black gram\""
+    ],
+    "product_match": {
+      "confidence": "high",
+      "rationale": "Product name or alias appears in title: black gram."
+    },
+    "source_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "evidence_verification_status": "SOURCE_FOUND_NOT_FULLY_VERIFIED",
+    "publication_status": "not_published",
+    "retrieval": null,
+    "notes": "Automated discovery candidate; inspect original source. No standard, laboratory result, or verification status is inferred.",
+    "candidate_classification": "UNAVAILABLE",
+    "candidate_review": {
+      "classification_scope": "product_relevance_only_not_source_or_evidence_authentication",
+      "reviewed_on": "2026-12-19",
+      "page_access_status": "not_attempted",
+      "review_basis": "No page retrieval is stored (not attempted under the earlier per-product cap); URL and search metadata alone do not verify relevance.",
+      "product_form_terms_in_page_text": [],
+      "related_terms_in_page_text": [],
+      "publisher_domain_observed": "doi.org",
+      "publisher_verification_status": "NOT_INDEPENDENTLY_VERIFIED_DOMAIN_ONLY",
+      "source_type_verification_status": "NOT_INDEPENDENTLY_VERIFIED_EXISTING_LABEL_IS_HEURISTIC",
+      "publication_date_verification_status": "NOT_CORROBORATED_AGAINST_ORIGINAL_PAGE_EXISTING_VALUE_PRESERVED",
+      "claim_support_assessment": "NOT_ASSESSED_NO_CLAIM_OR_STANDARD_LINKED_TO_RECORD",
+      "duplicate_flags": []
+    }
+  }
+]

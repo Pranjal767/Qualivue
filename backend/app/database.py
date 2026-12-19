@@ -9,7 +9,7 @@ from postgrest import APIError
 from pydantic import ValidationError
 from supabase import Client, ClientOptions, SupabaseException, create_client
 
-from .schemas import CategorySlug, ProductSnapshot, Recipe
+from .schemas import CatalogCategorySlug, CategorySlug, ProductSnapshot, Recipe
 
 DATABASE_ERRORS = (APIError, httpx.HTTPError, ValidationError)
 BATCH_SIZE = 250
@@ -94,6 +94,46 @@ class CatalogDatabase:
         except DATABASE_ERRORS:
             raise DatabaseUnavailable("Could not save catalog products.") from None
 
+    def insert_products(self, products: list[ProductSnapshot]) -> None:
+        if not products:
+            return
+        try:
+            self.client.table("products").insert(
+                [self._product_row(product) for product in products],
+                returning="minimal",
+            ).execute()
+        except DATABASE_ERRORS:
+            raise DatabaseUnavailable("Could not insert catalog products.") from None
+
+    def curated_products(self) -> list[ProductSnapshot]:
+        # Unique product codes give stable pagination even with a low PostgREST row cap.
+        products = []
+        try:
+            while True:
+                query = self.client.table("products").select("*").eq("source", "talk4food_research")
+                if products:
+                    query = query.gt("product_code", products[-1].product_code)
+                rows = query.order("product_code").limit(BATCH_SIZE).execute().data
+                if not rows:
+                    return products
+                products.extend(self._product_from_row(row) for row in rows)
+        except DATABASE_ERRORS:
+            raise DatabaseUnavailable("Could not read the curated catalogue.") from None
+
+    def find_research_products(self, product_codes: list[str]) -> list[ProductSnapshot]:
+        if not product_codes:
+            return []
+        try:
+            response = (
+                self.client.table("products").select("*")
+                .eq("source", "talk4food_research")
+                .in_("product_code", product_codes)
+                .execute()
+            )
+            return [self._product_from_row(row) for row in response.data]
+        except DATABASE_ERRORS:
+            raise DatabaseUnavailable("Could not read curated research products.") from None
+
     def get_product(self, product_id: UUID) -> ProductSnapshot | None:
         try:
             response = self.client.table("products").select("*").eq("id", str(product_id)).limit(1).execute()
@@ -101,8 +141,20 @@ class CatalogDatabase:
         except DATABASE_ERRORS:
             raise DatabaseUnavailable("Could not read a catalog product.") from None
 
+    def get_product_by_code(self, product_code: str) -> ProductSnapshot | None:
+        try:
+            response = (
+                self.client.table("products").select("*")
+                .eq("source", "talk4food_research")
+                .eq("product_code", product_code)
+                .limit(1).execute()
+            )
+            return self._product_from_row(response.data[0]) if response.data else None
+        except DATABASE_ERRORS:
+            raise DatabaseUnavailable("Could not read a curated research product.") from None
+
     def find_products(
-        self, *, category: CategorySlug | None = None, terms: tuple[str, ...] = (),
+        self, *, category: CatalogCategorySlug | None = None, terms: tuple[str, ...] = (),
         brand: str = "", barcode: str | None = None, limit: int,
     ) -> list[ProductSnapshot]:
         rows = []
